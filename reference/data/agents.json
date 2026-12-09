@@ -1,0 +1,1729 @@
+{
+ "_meta": {
+  "source": "契约战域·联机版 dist/online.js 特工数据（行 19612–30288）",
+  "notes": [
+   "键位：c = 基本技能，q = 付费技能，e = 招牌技能，x = 大招",
+   "cost = 每个充能的购买价格；max = 最多可持有的充能数；ult = 大招所需点数",
+   "free / freeMax = 免费招牌技能每回合的充能数；killRefresh = 每击杀多少人刷新一次充能",
+   "cast = 施放方式，pv / pvRange / pvRadius = 预览（放置预览）的类型与范围"
+  ]
+ },
+ "count": 30,
+ "missing": [],
+ "extra": [],
+ "agents": [
+  {
+   "id": "jett",
+   "name": "捷风",
+   "en": "Jett",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#8fd8ff",
+   "desc": "敏捷的决斗者，能够利用风的力量打乱敌人节奏、抢占枪线。",
+   "look": {
+    "skin": 15255720,
+    "hair": 15659250,
+    "hairStyle": "bun",
+    "top": 2832981,
+    "bottom": 2304570,
+    "accent": 8378111
+   },
+   "abilities": {
+    "c": {
+     "name": "瞬云",
+     "en": "Cloudburst",
+     "cost": 200,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 3.2,
+     "icon": "smoke",
+     "desc": "投掷一枚云雾弹，触碰后展开成阻挡视线的烟雾（2.5 秒）。"
+    },
+    "q": {
+     "name": "凌空",
+     "en": "Updraft",
+     "cost": 150,
+     "max": 1,
+     "icon": "updraft",
+     "desc": "乘风而起，瞬间把自己推向空中。"
+    },
+    "e": {
+     "name": "逐风",
+     "en": "Tailwind",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "icon": "dash",
+     "desc": "免费招牌技能。按下后蓄风 1 秒，之后 7.5 秒内再按一次向移动方向突进。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "飓刃",
+     "en": "Blade Storm",
+     "ult": 8,
+     "icon": "knives",
+     "desc": "装备 5 把飞刀，爆头 150、身体 50、腿部 42。击杀后飞刀全部恢复。"
+    }
+   }
+  },
+  {
+   "id": "phoenix",
+   "name": "不死鸟",
+   "en": "Phoenix",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#ff9a3c",
+   "desc": "依靠火焰战斗的决斗者，可以自愈、致盲敌人，甚至死而复生。",
+   "look": {
+    "skin": 9067068,
+    "hair": 1710618,
+    "hairStyle": "short",
+    "top": 14246954,
+    "bottom": 2763310,
+    "accent": 16761402
+   },
+   "abilities": {
+    "c": {
+     "name": "火冒三丈",
+     "en": "Blaze",
+     "cost": 150,
+     "max": 1,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 10,
+     "icon": "firewall",
+     "desc": "向前铺出一道火墙（8 秒），阻挡视野并每秒造成 30 点伤害；不死鸟自己站在火里会回血（每个技能最多回 50）。"
+    },
+    "q": {
+     "name": "火热手感",
+     "en": "Hot Hands",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 4.5,
+     "icon": "molly",
+     "desc": "投掷火球，落地后燃烧约 4 秒，每秒造成 60 点伤害；自己站在火里会回血（最多 50）。"
+    },
+    "e": {
+     "name": "闪光曲球",
+     "en": "Curveball",
+     "free": true,
+     "freeMax": 1,
+     "cost": 250,
+     "max": 2,
+     "killRefresh": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "flash",
+     "desc": "招牌技能：每回合第一枚免费，第二枚 250。装备后左键投出左曲球（按住右键再点左键为右曲球），爆炸时所有看向它的人被致盲（最长 1.5 秒）。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "再火一回",
+     "en": "Run It Back",
+     "ult": 7,
+     "icon": "phoenix",
+     "desc": "标记当前位置。10 秒内若被击杀或计时结束，将在该位置以满血重生。"
+    }
+   }
+  },
+  {
+   "id": "raze",
+   "name": "雷兹",
+   "en": "Raze",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#ffb52e",
+   "desc": "火力凶猛的决斗者，用爆炸物把敌人赶出掩体。",
+   "look": {
+    "skin": 12157530,
+    "hair": 14710314,
+    "hairStyle": "cap",
+    "hair2": 2759188,
+    "top": 14246954,
+    "bottom": 4864554,
+    "accent": 16765498
+   },
+   "abilities": {
+    "c": {
+     "name": "花车巡游",
+     "en": "Boom Bot",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "bot",
+     "desc": "放出机器人（60 生命，5 秒），它会追踪最近的敌人并在接触时爆炸：2 米内 80 伤害，6 米处衰减到 30。"
+    },
+    "q": {
+     "name": "惊喜翻腾",
+     "en": "Blast Pack",
+     "cost": 200,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 5,
+     "icon": "satchel",
+     "desc": "投出炸药包，部署 1.5 秒后再按一次 Q 引爆（20–50 伤害并把范围内的人炸飞，自己不受伤害）。部署完成前引爆只有击退没有伤害——可以立刻用来弹跳。5 秒后自动爆炸。"
+    },
+    "e": {
+     "name": "彩雷飞溅",
+     "en": "Paint Shells",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 5.5,
+     "icon": "grenade",
+     "desc": "免费招牌技能。投掷手雷，爆炸后分裂出 4 颗子弹雷，范围伤害（合计最高约 55）。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "晚安焰火",
+     "en": "Showstopper",
+     "ult": 8,
+     "icon": "rocket",
+     "desc": "装备火箭发射器 10 秒，一发火箭造成大范围爆炸伤害：4 米内 150，7 米处衰减到 30。"
+    }
+   }
+  },
+  {
+   "id": "sage",
+   "name": "贤者",
+   "en": "Sage",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#7fe3c4",
+   "desc": "团队的守护者，能治疗队友、筑起冰墙，也能让倒下的队友复活。",
+   "look": {
+    "skin": 15255720,
+    "hair": 1842210,
+    "hairStyle": "long",
+    "top": 4165498,
+    "bottom": 3104597,
+    "accent": 12580320
+   },
+   "abilities": {
+    "c": {
+     "name": "玉城",
+     "en": "Barrier Orb",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 9,
+     "icon": "wall",
+     "desc": "在准星落点（15 米内）横着升起一道冰墙（40 秒），阻挡移动与子弹。每段立起时 400 生命，约 2 秒后加固到 600。"
+    },
+    "q": {
+     "name": "薄冰",
+     "en": "Slow Orb",
+     "cost": 200,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "slow",
+     "desc": "投出冰霜宝珠，落地后形成减速区域（7 秒）：范围内所有人移动速度降低 50%，跳跃高度也降低。"
+    },
+    "e": {
+     "name": "逢春",
+     "en": "Healing Orb",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 12,
+     "icon": "heal",
+     "desc": "免费招牌技能。为准星指向的队友（或自己）5 秒内恢复 100 点生命，受伤会中断。冷却 45 秒。"
+    },
+    "x": {
+     "name": "再起",
+     "en": "Resurrection",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 12,
+     "icon": "revive",
+     "desc": "引导约 3 秒，让一名阵亡的队友在原地满血复活。"
+    }
+   }
+  },
+  {
+   "id": "killjoy",
+   "name": "奇乐",
+   "en": "Killjoy",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#f2d544",
+   "desc": "用炮台、警报机器人和纳米蜂群守住关键位置的天才工程师。",
+   "look": {
+    "skin": 15255720,
+    "hair": 15254842,
+    "hairStyle": "beanie",
+    "hair2": 6962986,
+    "top": 14266938,
+    "bottom": 3817286,
+    "accent": 8380576
+   },
+   "abilities": {
+    "c": {
+     "name": "纳米蜂群",
+     "en": "Nanoswarm",
+     "cost": 200,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 4,
+     "icon": "swarm",
+     "desc": "投掷纳米蜂群，释放后 5 秒内对范围内敌人每秒造成 45 点伤害。"
+    },
+    "q": {
+     "name": "自动哨兵",
+     "en": "Alarmbot",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 1,
+     "icon": "alarm",
+     "desc": "放出机器人（20 生命）高速追踪敌人，靠近后爆炸并施加【易伤】4 秒（受到伤害翻倍）。场上已有哨兵时再按 Q 收回：返还充能，20 秒后才能重新部署。"
+    },
+    "e": {
+     "name": "哨戒炮台",
+     "en": "Turret",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 1,
+     "icon": "turret",
+     "desc": "免费招牌技能。部署自动炮台（100 生命），自动三连发射击视野内的敌人。场上已有炮台时再按 E 收回（不限距离）：返还充能，20 秒后才能重新部署；被摧毁后 45 秒回充。"
+    },
+    "x": {
+     "name": "全面封锁",
+     "en": "Lockdown",
+     "ult": 9,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 8,
+     "icon": "lockdown",
+     "desc": "部署封锁装置（200 生命），13 秒后范围内的所有敌人将被禁锢 8 秒。装置可被摧毁。"
+    }
+   }
+  },
+  {
+   "id": "sova",
+   "name": "猎枭",
+   "en": "Sova",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#6fb6ff",
+   "desc": "来自北方的猎手，用侦察箭和电击箭为团队撕开防线。",
+   "look": {
+    "skin": 14727316,
+    "hair": 14270576,
+    "hairStyle": "long",
+    "top": 3099258,
+    "bottom": 2764602,
+    "accent": 7321343,
+    "cape": 2374240
+   },
+   "abilities": {
+    "c": {
+     "name": "枭型无人机",
+     "en": "Owl Drone",
+     "cost": 400,
+     "max": 1,
+     "icon": "drone",
+     "desc": "放出侦察无人机（100 生命，续航 7 秒）并进入它的第一人称视角：WASD 沿视线飞行，持续揭露它看到的敌人；左键发射标记镖（无人机周围 30 米内视线可及的敌人被标记 2 次，镖冷却 5 秒）；再按 C 或右键收回无人机。操控期间你的本体留在原地，会被击杀。"
+    },
+    "q": {
+     "name": "雷击箭",
+     "en": "Shock Bolt",
+     "cost": 150,
+     "max": 2,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 40,
+     "icon": "shock",
+     "desc": "射出电击箭，命中后爆炸：中心 1.5 米内 75 伤害，向外衰减到 4 米处的 1 点。"
+    },
+    "e": {
+     "name": "寻敌箭",
+     "en": "Recon Bolt",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 40,
+     "icon": "recon",
+     "desc": "免费招牌技能。射出寻敌箭，命中后发出 2 次声波，标记 30 米内视线可及的敌人。冷却 50 秒。"
+    },
+    "x": {
+     "name": "狂猎之怒",
+     "en": "Hunter's Fury",
+     "ult": 8,
+     "icon": "fury",
+     "desc": "射出 3 道可穿墙的能量光束，每道 80 伤害，并标记被命中的敌人。6 秒内可再按 X 提前结束。"
+    }
+   }
+  },
+  {
+   "id": "omen",
+   "name": "幽影",
+   "en": "Omen",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#9a7cff",
+   "desc": "行走在阴影中的控场者，能在地图各处投射烟雾并瞬移。",
+   "look": {
+    "skin": 1711138,
+    "hair": 1447965,
+    "hairStyle": "hood",
+    "top": 2303533,
+    "bottom": 1711138,
+    "accent": 8019199,
+    "glow": true
+   },
+   "abilities": {
+    "c": {
+     "name": "践影",
+     "en": "Shrouded Step",
+     "cost": 100,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "teleport",
+     "desc": "短暂引导后，瞬移到准星所指的位置（约 15 米）。"
+    },
+    "q": {
+     "name": "暗魇",
+     "en": "Paranoia",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 25,
+     "icon": "paranoia",
+     "desc": "向前放出一团穿墙的暗影（飞行 25 米），7 米内的敌人视野收缩并致聋 2 秒。"
+    },
+    "e": {
+     "name": "黑瘴",
+     "en": "Dark Cover",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "recharge": 40,
+     "icon": "darkcover",
+     "desc": "招牌技能：每回合第一团免费，第二团 150。打开战术地图，在任意位置投射一团烟雾（15 秒，可穿墙）。冷却 40 秒。"
+    },
+    "x": {
+     "name": "离魂",
+     "en": "From the Shadows",
+     "ult": 7,
+     "icon": "shadow",
+     "desc": "打开战术地图选点，引导 1.5 秒后瞬移到该位置，并使落点附近的敌人视野收缩。落点会留下一团可被打掉的影子 2.5 秒：影子被打掉，或你在 2.5 秒内再按一次 X，都会被拉回原地。"
+    }
+   }
+  },
+  {
+   "id": "brimstone",
+   "name": "布雷姆",
+   "en": "Brimstone",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#ff8a3c",
+   "desc": "经验老到的控场者，精准投放烟雾、燃烧弹和轨道打击。",
+   "look": {
+    "skin": 13146740,
+    "hair": 14246954,
+    "hairStyle": "beret",
+    "hair2": 5913122,
+    "top": 13197866,
+    "bottom": 3817286,
+    "accent": 16753210
+   },
+   "abilities": {
+    "c": {
+     "name": "振奋信标",
+     "en": "Stim Beacon",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "stim",
+     "desc": "放置信标（12 秒），范围内的友军移动速度与射速提升 10%。"
+    },
+    "q": {
+     "name": "燃烧榴弹",
+     "en": "Incendiary",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 3.5,
+     "icon": "molly",
+     "desc": "投掷燃烧榴弹，落地后形成燃烧区域：7 秒，每秒 60 伤害。"
+    },
+    "e": {
+     "name": "空投烟幕",
+     "en": "Sky Smoke",
+     "free": true,
+     "freeMax": 1,
+     "cost": 100,
+     "max": 3,
+     "icon": "skysmoke",
+     "desc": "招牌技能：每回合第一团免费，另外两团各 100。打开战术地图，在 55 米内的任意位置投放烟雾（19 秒，可穿墙）。"
+    },
+    "x": {
+     "name": "天基光束",
+     "en": "Orbital Strike",
+     "ult": 8,
+     "icon": "orbital",
+     "desc": "呼叫轨道光束，短暂延迟后对范围内敌人造成持续高额伤害。"
+    }
+   }
+  },
+  {
+   "id": "reyna",
+   "name": "芮娜",
+   "en": "Reyna",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#c06cff",
+   "desc": "以魂珠为食的决斗者：每次击杀都会留下魂珠，用来回复生命或瞬移突进；邪眼能夺走所有看向它的敌人的视野。",
+   "abilities": {
+    "c": {
+     "name": "睨视",
+     "en": "Leer",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 28,
+     "icon": "reyna_leer",
+     "desc": "放出穿墙飞行的邪眼，到达落点后展开约 3.2 秒：所有看得到它的敌人视野收缩 1.6 秒。邪眼可被打掉（60 生命）。"
+    },
+    "q": {
+     "name": "噬尽",
+     "en": "Devour",
+     "cost": 200,
+     "max": 2,
+     "icon": "reyna_devour",
+     "desc": "消耗 12 米内最近的魂珠：3 秒内恢复 50 点生命，超过 100 的部分算超量治疗（最多到 150，保持 10 秒后衰减）。与逐生共用 2 个充能。"
+    },
+    "e": {
+     "name": "逐生",
+     "en": "Dismiss",
+     "cost": 200,
+     "max": 2,
+     "icon": "reyna_dismiss",
+     "desc": "消耗 12 米内最近的魂珠，瞬移到它的位置，并进入 1.5 秒的隐身 + 无敌：敌人看不到你、也打不到你。开火或被侦察会立刻显形。与噬尽共用 2 个充能。没有魂珠时无法施放。"
+    },
+    "x": {
+     "name": "女皇旨令",
+     "en": "Empress",
+     "ult": 7,
+     "icon": "reyna_empress",
+     "desc": "直到阵亡或回合结束：噬尽不再需要魂珠、击杀后自动吸取魂珠回血、换弹与射速提升 10%、超量治疗不会衰减。"
+    }
+   }
+  },
+  {
+   "id": "viper",
+   "name": "蝰蛇",
+   "en": "Viper",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#5fd35a",
+   "desc": "用化学武器封锁战场的控场者：毒雾遮蔽视线、毒墙切割战场，敌人在她的毒里会被持续腐蚀。",
+   "abilities": {
+    "c": {
+     "name": "蛇吻",
+     "en": "Snake Bite",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 3.5,
+     "icon": "viper_bite",
+     "desc": "投出毒液瓶，落地形成毒雾（6.5 秒）：范围内敌人每秒 12.5 伤害，离开后还会被腐蚀 2 秒（受到伤害翻倍）。"
+    },
+    "q": {
+     "name": "毒云",
+     "en": "Poison Cloud",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 4.5,
+     "icon": "viper_cloud",
+     "desc": "投出发射器，落地展开半径约 4.5 米的毒烟。发射器留在场上：再按 Q 关闭、再按一次重新开启（不消耗充能，关掉后要等 1 秒）。毒烟和毒墙共用燃料（100 点，开一个约 12 秒耗尽，全关时每秒回 3.3%，低于 30% 不能开启）。"
+    },
+    "e": {
+     "name": "剧毒帷幕",
+     "en": "Toxic Screen",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 90,
+     "icon": "viper_screen",
+     "desc": "免费招牌技能。沿准星方向铺出一道约 90 米长、横跨半张图的毒墙，阻挡视线；穿过它的敌人受到少量伤害并被腐蚀。毒墙铺好后可以再按 E 关闭 / 重新开启（共用燃料）。"
+    },
+    "x": {
+     "name": "蝰蛇腹地",
+     "en": "Viper's Pit",
+     "ult": 9,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 25,
+     "pvRadius": 9,
+     "icon": "viper_pit",
+     "desc": "在准星落点生成半径约 9 米的毒雾区：范围内敌人视野收缩并持续腐蚀，蝰蛇自己视野正常。蝰蛇在腹地内时它不会消失；离开后还能维持 8 秒。再按一次 X 可以提前收掉。"
+    }
+   }
+  },
+  {
+   "id": "cypher",
+   "name": "零",
+   "en": "Cypher",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#7fd0ff",
+   "desc": "摩洛哥的情报贩子，用绊线、囚笼和摄像头把敌人的一举一动都变成情报。",
+   "abilities": {
+    "c": {
+     "name": "陷阱绊线",
+     "en": "Trapwire",
+     "cost": 200,
+     "max": 2,
+     "cast": "fire",
+     "pv": "wire",
+     "icon": "cypher_trap",
+     "desc": "在准星落点拉出一条约 15 米的绊线（20 生命，放下后一直有效）。敌人穿过时立刻减速 50%，0.7 秒后被电击：5 伤害 + 减速并揭露 1 秒；电击后 2 秒可再次触发。对准一条已放好的绊线再按 C 收回（返还充能）。"
+    },
+    "q": {
+     "name": "赛博囚笼",
+     "en": "Cyber Cage",
+     "cost": 100,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 3.72,
+     "icon": "cypher_cage",
+     "desc": "投出囚笼，落地后生成半径约 3.7 米的深色烟雾 7.25 秒。穿过或站在里面的敌人会被揭露 2 秒。"
+    },
+    "e": {
+     "name": "监控摄像头",
+     "en": "Spycam",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 14,
+     "icon": "cypher_cam",
+     "desc": "免费招牌技能。在准星所指的墙面安装摄像头（1 生命，放下后一直有效），它看到的敌人会被持续揭露。摄像头存在时再按 E：把它当前看到的敌人标记 4 秒（标记冷却 6 秒）。对准摄像头再按 E 收回（返还充能，20 秒后才能重新安装）；被打掉后 45 秒回充。"
+    },
+    "x": {
+     "name": "神经取骇",
+     "en": "Neural Theft",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "cypher_neural",
+     "desc": "对 18 米内准星对准的敌人尸体使用：引导 2 秒后揭露所有存活敌人 3 秒，4 秒时再揭露一次。"
+    }
+   }
+  },
+  {
+   "id": "skye",
+   "name": "斯凯",
+   "en": "Skye",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#7bd88f",
+   "desc": "来自澳大利亚的守护者，用飞狐、导引之眼和追猎之魂为团队撕开防线，也能治疗队友。",
+   "abilities": {
+    "c": {
+     "name": "育灵",
+     "en": "Regrowth",
+     "cost": 150,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "skye_regrowth",
+     "desc": "引导 5 秒，为准星指向的队友（18 米内、需视线）每秒恢复 20 点生命，合计 100。不能治疗自己。目标满血时不会施放。"
+    },
+    "q": {
+     "name": "飞狐",
+     "en": "Trailblazer",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "skye_fox",
+     "desc": "放出一只狐狸（80 生命，可被打掉），追踪 30 米内最近的敌人，碰到第一个敌人时震荡：3.5 米内视野收缩并减速（中心 4 秒、边缘 2.5 秒），直接撞到的人再受 30 伤害。存在期间再按 Q 可提前引爆。"
+    },
+    "e": {
+     "name": "导引之眼",
+     "en": "Guiding Light",
+     "free": true,
+     "freeMax": 1,
+     "cost": 250,
+     "max": 2,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "skye_hawk",
+     "desc": "招牌技能：每回合第一只免费，第二只 250，冷却 50 秒。放出一只鹰，向前飞 2 秒后闪光（最长致盲 2.25 秒，队友和自己也会被闪）；飞行中再按 E 可让它立刻闪光。"
+    },
+    "x": {
+     "name": "追猎之魂",
+     "en": "Seekers",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "skye_seekers",
+     "desc": "放出 3 个追踪者（各 120 生命，可被打掉），各自追击最近的存活敌人。碰到时敌人视野收缩 3 秒并减速 5 秒；追踪者会被墙挡住，寿命 15 秒。"
+    }
+   }
+  },
+  {
+   "id": "kayo",
+   "name": "KAY/O",
+   "en": "KAY/O",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#ff8f3a",
+   "desc": "为战争而造的机器人。脉冲手雷与匕首能压制敌人的技能，无效命令更是让整片战场暂时失去技能。",
+   "abilities": {
+    "c": {
+     "name": "碎片溢出",
+     "en": "FRAG/ment",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 4,
+     "icon": "kayo_frag",
+     "desc": "投掷脉冲手雷，落地后每秒产生 1 次脉冲爆炸，共 4 次（半径 4 米，不需要视线）。每次中心 1 米内 60 伤害，边缘衰减到 25。"
+    },
+    "q": {
+     "name": "闪存弹",
+     "en": "FLASH/drive",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "kayo_flash",
+     "desc": "投出闪光弹，飞行约 1.6 秒后爆闪：所有看得到它的人（包括你和队友）被致盲，最长 2.25 秒。"
+    },
+    "e": {
+     "name": "零点嗅探",
+     "en": "ZERO/point",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 15,
+     "icon": "kayo_zero",
+     "desc": "免费招牌技能，冷却 50 秒。投出匕首，插住 1 秒后发出脉冲：15 米内视线可及的敌人被揭露 1.5 秒，并被压制 8 秒（无法使用任何技能）。"
+    },
+    "x": {
+     "name": "无效命令",
+     "en": "NULL/cmd",
+     "ult": 8,
+     "icon": "kayo_null",
+     "desc": "过载 12 秒：每 3 秒发出一道穿墙脉冲（42.5 米），每次让范围内的敌人被压制 4 秒；同时自身移动速度与射速提升 10%。"
+    }
+   }
+  },
+  {
+   "id": "fade",
+   "name": "黑梦",
+   "en": "Fade",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#8f7bea",
+   "desc": "来自伊斯坦布尔的赏金猎人，用噩梦追踪猎物。她的幽影会缠住敌人、揭露位置，并让他们看不清眼前的一切。",
+   "abilities": {
+    "c": {
+     "name": "幽爪",
+     "en": "Prowler",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "fade_prowler",
+     "desc": "放出一只追踪幽影（60 生命，可被击落），朝 30 米内最近的敌人飞去。命中后敌人视野收缩 2.75 秒并被揭露。"
+    },
+    "q": {
+     "name": "幽瞳",
+     "en": "Seize",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6.6,
+     "icon": "fade_seize",
+     "desc": "投出幽瞳，落地后把 6.6 米内的敌人束缚 4.5 秒：可以在圈内走动和开枪，但出不去；同时被揭露，并被夺走最多 75 点生命（不会致死）。"
+    },
+    "e": {
+     "name": "诡眼",
+     "en": "Haunt",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 20,
+     "icon": "fade_haunt",
+     "desc": "免费招牌技能，冷却 50 秒。投出诡眼（1 生命，可被击落），落地后揭露 20 米内视线可及的敌人 2 秒；碰到诡眼的敌人会留下 12 秒的幽影轨迹。"
+    },
+    "x": {
+     "name": "夜幕",
+     "en": "Nightfall",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 40,
+     "icon": "fade_nightfall",
+     "desc": "向前方放出一片 40 米长、20 米宽的噩梦波（穿墙）。被波及的敌人视野收缩并被揭露 8 秒。"
+    }
+   }
+  },
+  {
+   "id": "chamber",
+   "name": "尚博勒",
+   "en": "Chamber",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#e8c36a",
+   "desc": "来自法国的设计师，用招牌重型手枪、扫描陷阱和传送锚点把战场变成他的秀场。",
+   "abilities": {
+    "c": {
+     "name": "商标",
+     "en": "Trademark",
+     "cost": 200,
+     "max": 1,
+     "icon": "chamber_trap",
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 10,
+     "pvRadius": 1,
+     "desc": "在准星落点放一个扫描陷阱：敌人进入 7.5 米（有视线）即触发减速领域 2.5 秒，陷阱随之消耗。再按 C 可收回并返还充能。"
+    },
+    "q": {
+     "name": "猎头",
+     "en": "Headhunter",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "icon": "chamber_pistol",
+     "desc": "招牌技能。装备一把 8 发重型手枪（爆头必杀、身体 55、腿部 46）。打空后手枪消失，进入 45 秒冷却。"
+    },
+    "e": {
+     "name": "赴约",
+     "en": "Rendezvous",
+     "cost": 200,
+     "max": 2,
+     "icon": "chamber_tp",
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 0.8,
+     "desc": "放第一个传送锚点；再按 E 放第二个；两个都在时按 E 在两者之间传送（不消耗充能）。锚点 30 秒后消失。"
+    },
+    "x": {
+     "name": "孤高火力",
+     "en": "Tour de Force",
+     "ult": 8,
+     "icon": "chamber_ult",
+     "desc": "装备一把一击必杀的重型狙击枪（5 发，12 秒，可开镜）。用它击杀会在原地留下减速领域。"
+    }
+   }
+  },
+  {
+   "id": "breach",
+   "name": "铁臂",
+   "en": "Breach",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#ff8a3c",
+   "desc": "来自北欧的生化改造人，用定向爆破与动能冲击从敌阵中强行打开一条通道。",
+   "abilities": {
+    "c": {
+     "name": "剧震余波",
+     "en": "Aftershock",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 14,
+     "icon": "breach_aftershock",
+     "desc": "透过墙壁在准星落点连续引发两次延时爆破（0.55 秒 / 1.1 秒），每次 3.6 米内最高 60 伤害，无视墙体，敌我不分。"
+    },
+    "q": {
+     "name": "闪点爆破",
+     "en": "Flashpoint",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "breach_flash",
+     "desc": "在墙壁另一侧引发一次爆破，致盲所有看得到爆点的人（最长 2 秒）。"
+    },
+    "e": {
+     "name": "山崩地陷",
+     "en": "Fault Line",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 2,
+     "icon": "breach_fault",
+     "desc": "免费招牌技能。1.2 秒后沿准星方向 14 米、宽 4.6 米的直线爆裂，震荡范围内的敌人 2.5 秒。"
+    },
+    "x": {
+     "name": "惊雷卷地",
+     "en": "Rolling Thunder",
+     "ult": 9,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 26,
+     "pvRadius": 8,
+     "icon": "breach_thunder",
+     "desc": "向前方锥形范围依次推出三道地震波（每道 9 米），击飞并震荡敌人 3 秒。"
+    }
+   }
+  },
+  {
+   "id": "yoru",
+   "name": "夜露",
+   "en": "Yoru",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#4a7dff",
+   "desc": "来自东亚的决斗者，能够撕裂现实空间，用分身与传送制造混乱，在敌人反应过来之前突袭。",
+   "abilities": {
+    "c": {
+     "name": "出其不意",
+     "en": "Fakeout",
+     "cost": 100,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 1,
+     "icon": "yoru_fakeout",
+     "desc": "放出一个与你一模一样的回声镜像（60 生命），向前跑 12 米并发出脚步声。被敌人打掉时会朝对方放出一发锥形闪光。"
+    },
+    "q": {
+     "name": "攻其不备",
+     "en": "Blindside",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "yoru_blindside",
+     "desc": "掷出一块空间碎片，碰到坚硬表面后变成闪光弹，致盲所有看向它的人（最长 1.75 秒）。"
+    },
+    "e": {
+     "name": "不请自来",
+     "en": "Gatecrash",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 0.8,
+     "icon": "yoru_gatecrash",
+     "desc": "免费招牌技能。射出裂隙锚索，碰到墙或飞满 20 米后停住（存在 15 秒）；再按 E 传送到锚点位置。"
+    },
+    "x": {
+     "name": "神鬼不觉",
+     "en": "Dimensional Drift",
+     "ult": 7,
+     "icon": "yoru_drift",
+     "desc": "进入夜露的位面 8 秒：不会被敌人看见，也不会受到任何伤害（期间不能开枪）。"
+    }
+   }
+  },
+  {
+   "id": "astra",
+   "name": "星礈",
+   "en": "Astra",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#9a6cff",
+   "desc": "来自非洲大陆的控场者，操控宇宙能量重塑战场：引力陷阱、震荡脉冲、全图烟雾与一道挡子弹的宇宙裂隙。",
+   "abilities": {
+    "c": {
+     "name": "重力之阱",
+     "en": "Gravity Well",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 5.5,
+     "icon": "astra_gravity",
+     "desc": "在落点放一颗星体，0.9 秒后把 5.5 米内的敌人拉向中心，随后引爆并施加【易伤】3 秒（受到伤害翻倍）。"
+    },
+    "q": {
+     "name": "新星脉冲",
+     "en": "Nova Pulse",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "astra_nova",
+     "desc": "在落点放一颗星体，1.1 秒后爆发，震荡 6 米内的所有敌人 2.5 秒。"
+    },
+    "e": {
+     "name": "星云",
+     "en": "Nebula",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "recharge": 30,
+     "icon": "astra_nebula",
+     "desc": "招牌技能：每回合第一团免费，第二团 150，冷却 30 秒。透过墙体在 30 米外投射一团烟雾（15 秒）。"
+    },
+    "x": {
+     "name": "宇宙分裂",
+     "en": "Cosmic Divide",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 20,
+     "icon": "astra_divide",
+     "desc": "在准星方向撕开一道 20 米长的宇宙裂隙（12 秒）：挡子弹、挡视线，但人可以穿过。"
+    }
+   }
+  },
+  {
+   "id": "neon",
+   "name": "霓虹",
+   "en": "Neon",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#4ad8ff",
+   "desc": "来自西太平洋群岛的决斗者，拥有惊人的速度：奔跑、滑行、静电墙与一道精准的闪电光束。",
+   "abilities": {
+    "c": {
+     "name": "高速通道",
+     "en": "Fast Lane",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 1.6,
+     "icon": "neon_lane",
+     "desc": "向前发射两道 14 米长的静电墙（5.5 秒），阻挡视线。"
+    },
+    "q": {
+     "name": "闪电弹球",
+     "en": "Relay Bolt",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "neon_bolt",
+     "desc": "掷出一枚可反弹一次的能量箭，每次击中表面都会震荡 4.5 米内的敌人 1.5 秒。"
+    },
+    "e": {
+     "name": "充能疾驰",
+     "en": "High Gear",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "icon": "neon_gear",
+     "desc": "免费招牌技能。6 秒内移动速度提升 35%、射速提升 10%。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "超限暴走",
+     "en": "Overdrive",
+     "ult": 7,
+     "icon": "neon_overdrive",
+     "desc": "蓄力 0.5 秒后沿准星射出一道 32 米的闪电光束，命中造成 150 伤害；随后 3 秒内移速提升 20%。"
+    }
+   }
+  },
+  {
+   "id": "harbor",
+   "name": "海神",
+   "en": "Harbor",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#3ad8d0",
+   "desc": "来自印度洋沿岸的控场者，借助古代科技操控水的形态：激流、水盾、水墙与喷泉。",
+   "abilities": {
+    "c": {
+     "name": "瀑流",
+     "en": "Cascade",
+     "cost": 150,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 2.2,
+     "icon": "harbor_cascade",
+     "desc": "向前推出一道可以穿墙的波浪（18 米），被命中的敌人减速 50%，持续 2.5 秒。"
+    },
+    "q": {
+     "name": "海盾",
+     "en": "Cove",
+     "cost": 350,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 3,
+     "icon": "harbor_cove",
+     "desc": "掷出护盾水球，落地后生成一道 6 米宽的水盾（8 秒，500 生命）：挡子弹，但人可以穿过。"
+    },
+    "e": {
+     "name": "狂潮",
+     "en": "High Tide",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 16,
+     "icon": "harbor_tide",
+     "desc": "免费招牌技能。向前铺出一道 16 米长的水墙（7 秒），阻挡视线并减速穿过的敌人。"
+    },
+    "x": {
+     "name": "爆泉",
+     "en": "Geyser",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "harbor_geyser",
+     "desc": "在落点召唤一片喷泉领域（12 秒，半径 6 米），每 2.2 秒喷发一次，震荡范围内的敌人 1.5 秒。"
+    }
+   }
+  },
+  {
+   "id": "gekko",
+   "name": "盖可",
+   "en": "Gekko",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#9dff5a",
+   "desc": "来自西海岸的先锋，带着一群调皮的小怪兽冲在战斗最前方：爆炸、震荡、闪光与一头会束缚敌人的鲨鱼。",
+   "abilities": {
+    "c": {
+     "name": "嗨爆全场",
+     "en": "Mosh Pit",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 6,
+     "icon": "gekko_mosh",
+     "desc": "掷出嗨宝，落地 1.3 秒后在一大片区域（6 米）内爆炸，中心 75 伤害并向外衰减。"
+    },
+    "q": {
+     "name": "顽皮搭档",
+     "en": "Wingman",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 1,
+     "icon": "gekko_wingman",
+     "desc": "派出皮蛋（80 生命）向前搜寻敌人，碰到第一个敌人时震荡 3 秒并造成 30 伤害。再按 Q 可提前收回。"
+    },
+    "e": {
+     "name": "炫晕光波",
+     "en": "Dizzy",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 16,
+     "icon": "gekko_dizzy",
+     "desc": "免费招牌技能，冷却 45 秒。丢丢飞向天空，0.9 秒后对视线范围内的所有人放出电浆闪光（最长 2 秒）。"
+    },
+    "x": {
+     "name": "无敌超鲨",
+     "en": "Thrash",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 5,
+     "icon": "gekko_thrash",
+     "desc": "放出鲨鲨向前冲刺（可追击 14 米内的敌人），碰到敌人或再按 X 时爆炸：束缚 5 米内的敌人 3 秒并造成 40 伤害。"
+    }
+   }
+  },
+  {
+   "id": "deadlock",
+   "name": "钢锁",
+   "en": "Deadlock",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#9fd8ff",
+   "desc": "来自北欧的哨卫，用纳米纤维武器监听战场、阻碍对手移动，并把命中的敌人裹进茧里拖走。",
+   "abilities": {
+    "c": {
+     "name": "重力捕网",
+     "en": "GravNet",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 6,
+     "icon": "deadlock_net",
+     "desc": "掷出重力捕网，落地后强制 6 米内的敌人蹲下并减速 3 秒。"
+    },
+    "q": {
+     "name": "声感陷阱",
+     "en": "Sonic Sensor",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 1,
+     "icon": "deadlock_sensor",
+     "desc": "部署声感陷阱（40 生命）。12 米内有敌人跑动或开枪时触发，震荡 8 米内的所有敌人 2.5 秒。"
+    },
+    "e": {
+     "name": "阻域屏障",
+     "en": "Barrier Mesh",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 3.4,
+     "icon": "deadlock_mesh",
+     "desc": "免费招牌技能。掷出屏障网生成器，在落点周围生成一圈无法摧毁的屏障（12 秒），阻挡所有角色移动。"
+    },
+    "x": {
+     "name": "断魂索道",
+     "en": "Annihilation",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "deadlock_ult",
+     "desc": "发出一道纳米纤维脉冲，把命中的首个敌人裹进茧里（束缚 6 秒）。茧有 150 生命，6 秒内没被打掉则直接击败目标。"
+    }
+   }
+  },
+  {
+   "id": "iso",
+   "name": "壹决",
+   "en": "Iso",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#b48cff",
+   "desc": "来自华夏的决斗者，枪斗的艺术家：重构环境中的能量挡住子弹，进入心流后用护盾与对手一决高下。",
+   "abilities": {
+    "c": {
+     "name": "绝对屏障",
+     "en": "Contingency",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 6,
+     "pvRadius": 4,
+     "icon": "iso_wall",
+     "desc": "向前推出一道 8 米宽的能量墙（6 秒），阻挡所有子弹，但人可以穿过。"
+    },
+    "q": {
+     "name": "稳态剥离",
+     "en": "Undercut",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "iso_undercut",
+     "desc": "掷出一支可穿墙的能量箭，碰到的所有敌人被施加【易伤】4 秒（受到伤害翻倍）。"
+    },
+    "e": {
+     "name": "战斗心流",
+     "en": "Double Tap",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "icon": "iso_flow",
+     "desc": "招牌技能：每回合第一次免费。12 秒内被你击败的敌人会留下一颗能量球，靠近或射击它即可获得一道护盾，抵消下一次受到的伤害。"
+    },
+    "x": {
+     "name": "决斗通牒",
+     "en": "Kill Contract",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 25,
+     "icon": "iso_ult",
+     "desc": "发出一道能量矩阵，把命中的首名敌人拉到你面前 7 米处决斗：目标被揭露 8 秒，你获得 8 秒的射速与移速加成。"
+    }
+   }
+  },
+  {
+   "id": "clove",
+   "name": "暮蝶",
+   "en": "Clove",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#ff7ab8",
+   "desc": "来自不列颠群岛北部的永生者，用恶作剧捉弄敌人；即便被击败，也能返场再战。",
+   "abilities": {
+    "c": {
+     "name": "虹吸",
+     "en": "Pick-Me-Up",
+     "cost": 200,
+     "max": 1,
+     "icon": "clove_siphon",
+     "desc": "吸收被你造成伤害的敌人的生命能量：获得 50 点过量治疗与 15% 移速加成，持续 10 秒。"
+    },
+    "q": {
+     "name": "整蛊",
+     "en": "Meddle",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 4,
+     "icon": "clove_meddle",
+     "desc": "掷出一块不朽精华碎片，触地 0.75 秒后爆炸：4 米内的敌人被施加【腐坏】，5 秒内损失最多 90 点生命（不会致死）。"
+    },
+    "e": {
+     "name": "霞染",
+     "en": "Ruse",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "recharge": 40,
+     "icon": "clove_ruse",
+     "desc": "招牌技能：每回合第一团免费，第二团 150，冷却 40 秒。透过墙体在 30 米外投射一团烟雾（13.5 秒）。"
+    },
+    "x": {
+     "name": "化蝶",
+     "en": "Not Dead Yet",
+     "ult": 8,
+     "icon": "clove_ult",
+     "desc": "大招点数充满时若被击败，1.5 秒后原地满血复活；复活后必须在 10 秒内完成一次击杀或助攻，否则再次倒下。"
+    }
+   }
+  },
+  {
+   "id": "vyse",
+   "name": "维斯",
+   "en": "Vyse",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#c8d0dc",
+   "desc": "高智商的金属能力者，自由操纵液态金属：隐形陷阱、升起金属墙、藏起来的闪光，以及让敌人只能拿手枪的荆棘领域。",
+   "abilities": {
+    "c": {
+     "name": "剃刀藤蔓",
+     "en": "Razorvine",
+     "cost": 150,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 5,
+     "icon": "vyse_vine",
+     "desc": "掷出一个落地后隐形的陷阱（20 生命）。敌人进入 3 米时自动激活，6 秒内对 5 米范围内穿行的敌人每秒造成 8 伤害并减速 15%。"
+    },
+    "q": {
+     "name": "裁断",
+     "en": "Shear",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 2.5,
+     "icon": "vyse_shear",
+     "desc": "布置一道隐藏的隔断陷阱。敌人经过后，其身后会升起一道无法摧毁的金属墙（6 秒）。"
+    },
+    "e": {
+     "name": "弧光玫瑰",
+     "en": "Arc Rose",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 20,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 14,
+     "icon": "vyse_rose",
+     "desc": "免费招牌技能，冷却 20 秒。把弧光玫瑰贴在准星指向的墙面上；再按 E 即可致盲所有看向它的人（2 秒）。"
+    },
+    "x": {
+     "name": "铁棘禁园",
+     "en": "Steel Garden",
+     "ult": 8,
+     "icon": "vyse_ult",
+     "desc": "蓄力 2.5 秒后向四周展开荆棘领域：28 米内的所有敌人 8 秒内无法使用主武器。"
+    }
+   }
+  },
+  {
+   "id": "tejo",
+   "name": "钛狐",
+   "en": "Tejo",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#ff8a3c",
+   "desc": "来自南美洲的资深情报顾问，用弹道制导系统向敌人施压：侦察爬虫、震荡榴弹、制导导弹与地毯式空袭。",
+   "abilities": {
+    "c": {
+     "name": "潜袭爬虫",
+     "en": "Stealth Drone",
+     "cost": 400,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 1,
+     "icon": "tejo_drone",
+     "desc": "放出潜袭爬虫（150 生命）沿地面向前爬行 15 秒。存在期间再按 C 释放脉冲：16 米内视线可及的敌人被揭露 3 秒并被压制 6 秒（无法使用技能）。"
+    },
+    "q": {
+     "name": "特快专递",
+     "en": "Special Delivery",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "tejo_grenade",
+     "desc": "发射粘性榴弹，碰到任意表面后爆炸：5 米内造成 20–35 伤害并震荡 2.5 秒。"
+    },
+    "e": {
+     "name": "精准投放",
+     "en": "Guided Salvo",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "icon": "tejo_salvo",
+     "desc": "招牌技能：每回合第一发免费。向 45 米外的目标点发射制导导弹，1.6 秒内连续爆炸 3 次，每次 5 米内最高 60 伤害。"
+    },
+    "x": {
+     "name": "末日审判",
+     "en": "Armageddon",
+     "ult": 9,
+     "icon": "tejo_ult",
+     "desc": "沿准星方向 30 米进行地毯式空袭：每 2.5 米一次爆炸（半径 4 米，最高 60 伤害），持续约 2 秒。"
+    }
+   }
+  },
+  {
+   "id": "waylay",
+   "name": "幻棱",
+   "en": "Waylay",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#7ad8ff",
+   "desc": "来自暹罗湾北岸的决斗者，拥有棱晶能力：把自己变成光在战场上穿梭，用棱光碎片击倒敌人后迅速撤回安全区。",
+   "abilities": {
+    "c": {
+     "name": "光棱闪爆",
+     "en": "Saturate",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 5,
+     "icon": "waylay_refract",
+     "desc": "投出一道光簇，触地爆炸：5 米内造成 50 伤害，并【干扰】敌人 3 秒（移动与武器速度大幅降低）。"
+    },
+    "q": {
+     "name": "光速飞跃",
+     "en": "Lightspeed",
+     "cost": 300,
+     "max": 1,
+     "icon": "waylay_dash",
+     "desc": "向前冲刺两次（第一次会升空），每次约 7 米。"
+    },
+    "e": {
+     "name": "溯流回光",
+     "en": "Refract",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "icon": "waylay_return",
+     "desc": "免费招牌技能。在脚下留下一道光束（8 秒）；再按 E 立即化光回到光束位置。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "时光修罗场",
+     "en": "Convergent Paths",
+     "ult": 8,
+     "icon": "waylay_ult",
+     "desc": "获得 7 秒加速（移速 +15%），同时向前展开一片光域：6 秒内 12 米范围内的敌人被持续干扰（减速 50%）。"
+    }
+   }
+  },
+  {
+   "id": "veto",
+   "name": "禁灭",
+   "en": "Veto",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#5aff9a",
+   "desc": "来自西非的压制型哨卫，因基因突变获得超凡力量：传送、困住敌人、摧毁敌方的一切装置，并在进化形态下百毒不侵。",
+   "abilities": {
+    "c": {
+     "name": "涡流折跃",
+     "en": "Vortex",
+     "cost": 150,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 0.8,
+     "icon": "veto_vortex",
+     "desc": "在落点放一个漩涡能量球（20 生命）。站在 15 米内再按 C 即可传送到最近的能量球位置（消耗它）。"
+    },
+    "q": {
+     "name": "裂变残片",
+     "en": "Fission",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 3,
+     "icon": "veto_fission",
+     "desc": "掷出一块粘液碎片，落地后变为隐形陷阱。敌人进入 3 米时触发：束缚 3 秒、致聋，并施加【腐坏】4.5 秒内损失 75 点生命。"
+    },
+    "e": {
+     "name": "噬源体",
+     "en": "Phage",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 1,
+     "icon": "veto_phage",
+     "desc": "免费招牌技能。在落点部署噬源体（20 生命）；再按 E 激活 9 秒：摧毁 15 米内视线可及的敌方装置、陷阱与飞行道具。"
+    },
+    "x": {
+     "name": "完全进化",
+     "en": "Complete Evolution",
+     "ult": 7,
+     "icon": "veto_ult",
+     "desc": "进入完全变异形态 40 秒：免疫所有减益状态，射速与移速提升 10%，脱战 2 秒后每秒回复 35 点生命。"
+    }
+   }
+  },
+  {
+   "id": "miks",
+   "name": "迷核",
+   "en": "Miks",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#5ad8ff",
+   "desc": "来自克罗地亚的控场者，操控纯粹的声波能量：震荡或治疗队友、给队友上增益、投放烟雾，并用一道音波击退敌人。",
+   "abilities": {
+    "c": {
+     "name": "电音脉冲",
+     "en": "Pulse",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 6,
+     "icon": "miks_pulse",
+     "desc": "掷出电音脉冲，落地后每 2 秒放出一次声波（共 3 次），6 米内敌我不分。施放时准星对准队友 = 治疗模式（每次 20 生命），否则为震荡模式（每次 2 秒）。"
+    },
+    "q": {
+     "name": "共振谐律",
+     "en": "Harmonize",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "miks_harmony",
+     "desc": "为一名队友（准星指向；没有队友时为自己）和你同时激活【作战强化】8 秒：移速、射速、换弹全面提升 10%，击杀后刷新。"
+    },
+    "e": {
+     "name": "声波帷幕",
+     "en": "Wavefront",
+     "cost": 100,
+     "max": 2,
+     "icon": "miks_wave",
+     "desc": "透过墙体在 30 米外投射一团声波烟雾（16.75 秒）。"
+    },
+    "x": {
+     "name": "音脉强袭",
+     "en": "Subsonic",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 8,
+     "icon": "miks_ult",
+     "desc": "向前释放一道扇形音波（18 米）：击退敌人，并使其减速 40%、视野收缩 2 秒。"
+    }
+   }
+  },
+  {
+   "id": "hush",
+   "name": "遐思",
+   "en": "Hush",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#ff7ab8",
+   "desc": "来自岭南的决斗者，身怀念力异能：让道具在半空中转向，把敌人从掩体里拉出来，甚至令对手悬空失去抵抗。",
+   "abilities": {
+    "c": {
+     "name": "身随念动",
+     "en": "Flow",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 25,
+     "icon": "hush_flow",
+     "desc": "在准星落点（25 米内）创造一个锚点，0.75 秒后朝它飞过去；空中使用时先在原地悬浮片刻。"
+    },
+    "q": {
+     "name": "灵光一念",
+     "en": "Flashbulb",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "hush_flash",
+     "desc": "掷出灵光一念，碰到任何表面或 3 秒后爆炸，致盲所有看向它的人（1.5 秒）。"
+    },
+    "e": {
+     "name": "念落星移",
+     "en": "Displacement",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "hush_displace",
+     "desc": "免费招牌技能。掷出念落星移，爆炸时把 6 米内的敌人拉向中心并震荡 1.4 秒。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "万念皆空",
+     "en": "Suspension",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "hush_ult",
+     "desc": "放出一枚可引导的念力球（最多 2 秒）；再按 X 或它停下时引爆：6 米内的所有敌人悬浮 4 秒（无法移动）。"
+    }
+   }
+  }
+ ]
+}

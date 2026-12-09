@@ -1,0 +1,314 @@
+{
+ "_meta": {
+  "source": "道具构建器（行 30300–30548）与通用散布器 tn()（行 30743–30778）",
+  "notes": [
+   "label（中文名）是按几何形状与材质读出来的，不是本作里的叫法",
+   "参数里的颜色为 0xRRGGBB 整数",
+   "每张地图实际放置的道具见 maps/<id>.json 的 props"
+  ]
+ },
+ "scatter": {
+  "seed": "每张地图在 props 方法里传入，各图不同（见各地图 props.scatter）",
+  "rules": [
+   "按区域 id 首次出现的顺序逐个处理",
+   "取该区域 id 下面积最大的矩形的中心，在其周围 ±3 米内用随机数取 8 个候选点",
+   "候选点周围 clear 半径内（默认 2.2 米，按 0.5 米步长采样）必须全部可行走，且与已放置的道具相距不小于 minGap（默认 5.5 米）；取第一个满足的候选点，都不满足则该区域不放",
+   "包点：木箱 1.5 米，并在 (+1.7, +0.2) 处再放一个 1.3 米的木箱（该处可行走时）",
+   "出生点：50% 木箱 1.4 米，50% 木桶",
+   "A / B / C 区：30% 棚摊（3.2 × 1.6）、20% 长椅、25% 木箱 1.4 米、25% 木桶",
+   "其它区域：40% 石柱（1.2 米宽、与墙同高）、30% 木箱 1.4 米、30% 木桶"
+  ]
+ },
+ "builders": {
+  "io": {
+   "label": "木箱",
+   "params": [
+    "x",
+    "z",
+    "size=1.3",
+    "y0=0",
+    "color"
+   ],
+   "solid": true,
+   "note": "正方体木箱；可以被子弹穿透"
+  },
+  "ao": {
+   "label": "木桶",
+   "params": [
+    "x",
+    "z",
+    "color"
+   ],
+   "solid": true,
+   "note": "圆柱木桶 + 两道铁箍"
+  },
+  "Ln": {
+   "label": "石柱",
+   "params": [
+    "x",
+    "z",
+    "size=1.4",
+    "height=墙高",
+    "color"
+   ],
+   "solid": true,
+   "note": "带基座与柱头的方形石柱；高度取墙高时是一根顶到墙顶的柱子"
+  },
+  "su": {
+   "label": "矮台",
+   "params": [
+    "x0",
+    "z0",
+    "x1",
+    "z1",
+    "height=1.2",
+    "color"
+   ],
+   "solid": true,
+   "note": "灰泥台 + 石台面"
+  },
+  "Hi": {
+   "label": "棚摊",
+   "params": [
+    "x",
+    "z",
+    "width=3.4",
+    "depth=1.7",
+    "color"
+   ],
+   "solid": true,
+   "note": "市集摊位：柜台 + 四根立柱 + 遮阳棚 + 货物；只有高 1.05 米的柜台挡人挡子弹"
+  },
+  "ps": {
+   "label": "喷泉",
+   "params": [
+    "x",
+    "z",
+    "radius=2.6"
+   ],
+   "solid": true,
+   "note": "石砌圆形水池 + 中央石柱，池沿高 0.7 米"
+  },
+  "A0": {
+   "label": "金属货柜",
+   "params": [
+    "x0",
+    "z0",
+    "x1",
+    "z1",
+    "height=2.5"
+   ],
+   "solid": true,
+   "note": "带警示灯与面板的金属柜体，底面离地 0.25 米"
+  },
+  "fs": {
+   "label": "金属箱",
+   "params": [
+    "x0",
+    "z0",
+    "x1",
+    "z1",
+    "height=2.6",
+    "color",
+    "y0=0"
+   ],
+   "solid": true,
+   "note": "带包边的金属箱体"
+  },
+  "us": {
+   "label": "吊塔",
+   "params": [
+    "x0",
+    "z0",
+    "x1",
+    "z1",
+    "height=18",
+    "color",
+    "dir=1"
+   ],
+   "solid": true,
+   "note": "装卸吊车：四根立柱 + 顶台 + 驾驶室 + 吊臂 + 吊钩；只有立柱挡人挡子弹"
+  },
+  "Fg": {
+   "label": "石堆",
+   "params": [
+    "x",
+    "z",
+    "radius=2",
+    "height=1.1",
+    "collide=true"
+   ],
+   "solid": true,
+   "note": "圆锥形碎石堆 + 旁边一块小石"
+  },
+  "Hg": {
+   "label": "水池",
+   "params": [
+    "x0",
+    "z0",
+    "x1",
+    "z1",
+    "y=0.04"
+   ],
+   "solid": false,
+   "note": "贴地的玻璃水面，不挡人"
+  },
+  "Gg": {
+   "label": "纪念碑",
+   "params": [
+    "x",
+    "z",
+    "size=1.6"
+   ],
+   "solid": true,
+   "note": "石基座 + 灰泥碑身 + 顶饰"
+  },
+  "Qt": {
+   "label": "吊灯",
+   "params": [
+    "x",
+    "y",
+    "z"
+   ],
+   "solid": false,
+   "note": "挂在空中的小灯，不挡人"
+  },
+  "Vg": {
+   "label": "长木台",
+   "params": [
+    "x",
+    "z",
+    "width=6.5",
+    "depth=2.2"
+   ],
+   "solid": true,
+   "note": "宽大的木台，两侧各带一条长凳"
+  },
+  "Wg": {
+   "label": "长椅",
+   "params": [
+    "x",
+    "z",
+    "rotated=false"
+   ],
+   "solid": true,
+   "note": "带腿的长椅；rotated 为真时长边沿 Z 方向"
+  },
+  "so": {
+   "label": "路灯",
+   "params": [
+    "x",
+    "z",
+    "height=3.6",
+    "color",
+    "collide=true"
+   ],
+   "solid": true,
+   "note": "石灯座 + 灯罩；灯座高 0.5 米"
+  },
+  "S0": {
+   "label": "门架",
+   "params": [
+    "x",
+    "z",
+    "span=6",
+    "height=6.5",
+    "color"
+   ],
+   "solid": true,
+   "note": "两根立柱 + 顶梁 + 灯；只有立柱挡人挡子弹"
+  },
+  "It": {
+   "label": "长木箱",
+   "params": [
+    "x",
+    "z",
+    "width=2.2",
+    "color"
+   ],
+   "solid": true,
+   "note": "进深 1.2 米的长条木箱，高 1 米"
+  },
+  "E0": {
+   "label": "石阶",
+   "params": [
+    "x",
+    "z",
+    "size=3.4",
+    "color",
+    "y0=0"
+   ],
+   "solid": true,
+   "note": "三层圆形石阶；只有最下层挡人挡子弹"
+  },
+  "ro": {
+   "label": "水渠",
+   "params": [
+    "x0",
+    "z0",
+    "x1",
+    "z1",
+    "color",
+    "y=0.045"
+   ],
+   "solid": false,
+   "note": "贴地玻璃水面 + 两条石沿，不挡人"
+  },
+  "T0": {
+   "label": "发光标牌",
+   "params": [
+    "x",
+    "y",
+    "z",
+    "width=3.2",
+    "height=1.1",
+    "color",
+    "axis=z"
+   ],
+   "solid": false,
+   "note": "挂在墙上的发光板，不挡人"
+  },
+  "qg": {
+   "label": "棕榈树",
+   "params": [
+    "x",
+    "z",
+    "height=8"
+   ],
+   "solid": false,
+   "note": "树干 + 两层树冠，不挡人"
+  },
+  "box": {
+   "label": "自定义方块",
+   "params": [
+    "材质",
+    "x0",
+    "y0",
+    "z0",
+    "x1",
+    "y1",
+    "z1",
+    "color",
+    "{collide, surf, pen}"
+   ],
+   "solid": true,
+   "note": "直接调用构建器的方块接口"
+  },
+  "cyl": {
+   "label": "自定义圆柱",
+   "params": [
+    "材质",
+    "x",
+    "y",
+    "z",
+    "rBottom",
+    "rTop",
+    "height",
+    "color",
+    "{collide, surf, pen}"
+   ],
+   "solid": true,
+   "note": "直接调用构建器的圆柱接口；碰撞盒按最大半径 × 0.86 取方"
+  }
+ }
+}

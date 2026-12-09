@@ -1,0 +1,2371 @@
+{
+ "_meta": {
+  "source": "契约战域·联机版 dist/online.js 武器表（行 23370–23998）",
+  "notes": [
+   "dmg = [爆头, 身体, 腿部]；falloff = [[距离阈值(米), 爆头, 身体, 腿], ...]，取距离 ≥ 阈值的最后一段；无 falloff 表示无距离衰减",
+   "rpm = 每分钟射速；rpmMax = 机枪持续射击时升到的最高射速",
+   "speed = 持该武器时的移动速度（米/秒）",
+   "spread 单位为度：stand/walk/run/jump 按移动状态取值，crouchMul 为下蹲倍率，spray/sprayMax 为连射累积散布及其上限，unscoped 为狙击不开镜散布",
+   "recoil 由原算法按种子生成：前 2 发垂直为 v*0.35，第 3–9 发为 v*(0.75+随机*0.35)，之后 v*0.18；水平前 4 发为 h*0.15*(随机-0.5)，之后为正弦摆动",
+   "pen = 穿透等级（0–3），决定能穿透的墙厚上限（0 / 0.8 / 1.5 / 3 米）和最多可穿的墙数（等于等级，最多 3 面）；penMul = 每穿一面墙后的伤害倍率",
+   "ads = 开镜：zoom 倍率（zoom2 为第二档）、spreadMul 散布倍率、rpmMul 射速倍率、moveMul 移速倍率、scope 是否显示狙击镜",
+   "derived 为本数据集推算的派生值，原表中不存在"
+  ]
+ },
+ "spreadProfiles": {
+  "rifle": {
+   "stand": 0,
+   "walk": 1.1,
+   "run": 5,
+   "jump": 8.5,
+   "crouchMul": 0.72,
+   "spray": 0.11,
+   "sprayMax": 1.3
+  },
+  "smg": {
+   "stand": 0,
+   "walk": 1.2,
+   "run": 3,
+   "jump": 6.5,
+   "crouchMul": 0.8,
+   "spray": 0.1,
+   "sprayMax": 1.6
+  },
+  "sidearm": {
+   "stand": 0,
+   "walk": 1,
+   "run": 3.6,
+   "jump": 7.5,
+   "crouchMul": 0.8,
+   "spray": 0.18,
+   "sprayMax": 1.6
+  },
+  "sniper": {
+   "stand": 0,
+   "walk": 2.6,
+   "run": 7,
+   "jump": 10,
+   "crouchMul": 1,
+   "spray": 0,
+   "sprayMax": 0,
+   "unscoped": 5.5
+  },
+  "shotgun": {
+   "stand": 0,
+   "walk": 0.4,
+   "run": 1.2,
+   "jump": 2,
+   "crouchMul": 1,
+   "spray": 0,
+   "sprayMax": 0
+  },
+  "lmg": {
+   "stand": 0,
+   "walk": 2.2,
+   "run": 6.5,
+   "jump": 9,
+   "crouchMul": 0.65,
+   "spray": 0.05,
+   "sprayMax": 1.6
+  }
+ },
+ "categories": {
+  "sidearm": [
+   "classic",
+   "shorty",
+   "frenzy",
+   "ghost",
+   "sheriff"
+  ],
+  "smg": [
+   "stinger",
+   "spectre"
+  ],
+  "shotgun": [
+   "bucky",
+   "judge"
+  ],
+  "rifle": [
+   "bulldog",
+   "guardian",
+   "phantom",
+   "vandal"
+  ],
+  "sniper": [
+   "marshal",
+   "outlaw",
+   "operator"
+  ],
+  "lmg": [
+   "ares",
+   "odin"
+  ]
+ },
+ "armor": [
+  {
+   "id": "light",
+   "name": "轻型护甲",
+   "shield": 25,
+   "cost": 400
+  },
+  {
+   "id": "heavy",
+   "name": "重型护甲",
+   "shield": 50,
+   "cost": 1000
+  }
+ ],
+ "weapons": [
+  {
+   "id": "classic",
+   "name": "经典",
+   "en": "Classic",
+   "cls": "sidearm",
+   "cost": 0,
+   "dmg": [
+    78,
+    26,
+    22
+   ],
+   "range": 30,
+   "rpm": 405,
+   "auto": false,
+   "mag": 12,
+   "reserve": 36,
+   "reload": 1.75,
+   "equip": 0.6,
+   "speed": 5.73,
+   "pen": 1,
+   "penMul": 0.45,
+   "burst": 3,
+   "burstRpm": 540,
+   "sound": {
+    "g": 0.55,
+    "p": 1.25,
+    "d": 0.14,
+    "lp": 5200,
+    "boom": 150
+   },
+   "desc": "免费配枪。右键三连发。",
+   "group": "buyable",
+   "penetrationLabel": "低",
+   "spread": {
+    "profile": "sidearm",
+    "stand": 0,
+    "walk": 1,
+    "run": 3.6,
+    "jump": 7.5,
+    "crouchMul": 0.8,
+    "spray": 0.18,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.245,
+     0.245,
+     0.6191,
+     0.5871,
+     0.6304,
+     0.6172,
+     0.6433,
+     0.7578,
+     0.7013,
+     0.126,
+     0.126,
+     0.126
+    ],
+    "horizontal": [
+     -0.0148,
+     0.0228,
+     0.0083,
+     0.0243,
+     0,
+     -0.0569,
+     -0.175,
+     -0.1757,
+     0.0408,
+     0.2881,
+     0.3395,
+     0.16
+    ],
+    "v": 0.7,
+    "h": 0.35,
+    "n": 12,
+    "seed": 3
+   },
+   "derived": {
+    "fireIntervalSec": 0.1481,
+    "bodyDps": 175.5,
+    "headDps": 526.5,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 2
+   }
+  },
+  {
+   "id": "shorty",
+   "name": "短炮",
+   "en": "Shorty",
+   "cls": "sidearm",
+   "cost": 200,
+   "dmg": [
+    36,
+    12,
+    10
+   ],
+   "falloff": [
+    [
+     0,
+     36,
+     12,
+     10
+    ],
+    [
+     7,
+     18,
+     6,
+     5
+    ],
+    [
+     15,
+     9,
+     3,
+     2
+    ]
+   ],
+   "range": 30,
+   "rpm": 200,
+   "auto": false,
+   "mag": 2,
+   "reserve": 10,
+   "reload": 1.75,
+   "equip": 0.6,
+   "speed": 5.73,
+   "cone": 3,
+   "pellets": 15,
+   "pen": 0,
+   "penMul": 0,
+   "sound": {
+    "g": 0.85,
+    "p": 0.8,
+    "d": 0.26,
+    "lp": 3600,
+    "boom": 95
+   },
+   "desc": "近距离双管霰弹枪。",
+   "group": "buyable",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": "shotgun",
+    "stand": 0,
+    "walk": 0.4,
+    "run": 1.2,
+    "jump": 2,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     1.225,
+     1.225,
+     3.6221,
+     3.0903,
+     2.8144,
+     3.8291
+    ],
+    "horizontal": [
+     0.0467,
+     0.0029,
+     0.0061,
+     -0.0575,
+     0,
+     -0.084
+    ],
+    "v": 3.5,
+    "h": 0.8,
+    "n": 6,
+    "seed": 5
+   },
+   "derived": {
+    "fireIntervalSec": 0.3,
+    "bodyDps": 40,
+    "headDps": 120,
+    "bodyShotsToKill100": 9,
+    "headShotsToKill100": 3
+   }
+  },
+  {
+   "id": "frenzy",
+   "name": "狂徒",
+   "en": "Frenzy",
+   "cls": "sidearm",
+   "cost": 450,
+   "dmg": [
+    78,
+    26,
+    22
+   ],
+   "range": 30,
+   "rpm": 600,
+   "auto": true,
+   "mag": 13,
+   "reserve": 39,
+   "reload": 1.5,
+   "equip": 0.6,
+   "speed": 5.73,
+   "pen": 1,
+   "penMul": 0.45,
+   "sound": {
+    "g": 0.5,
+    "p": 1.35,
+    "d": 0.12,
+    "lp": 5600,
+    "boom": 170
+   },
+   "desc": "全自动手枪，近距离泼水。",
+   "group": "buyable",
+   "penetrationLabel": "低",
+   "spread": {
+    "profile": "sidearm",
+    "stand": 0,
+    "walk": 1,
+    "run": 3.6,
+    "jump": 7.5,
+    "crouchMul": 0.8,
+    "spray": 0.18,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.2625,
+     0.2625,
+     0.6265,
+     0.6954,
+     0.7932,
+     0.7172,
+     0.6703,
+     0.6372,
+     0.7676,
+     0.135,
+     0.135,
+     0.135,
+     0.135,
+     0.135,
+     0.135,
+     0.135
+    ],
+    "horizontal": [
+     0.0046,
+     -0.0288,
+     -0.0043,
+     -0.0316,
+     0,
+     0.125,
+     0.1657,
+     -0.0468,
+     -0.4139,
+     -0.4839,
+     -0.2248,
+     0.1871,
+     0.4718,
+     0.4357,
+     0.1032,
+     -0.2994
+    ],
+    "v": 0.75,
+    "h": 0.5,
+    "n": 16,
+    "seed": 7
+   },
+   "derived": {
+    "fireIntervalSec": 0.1,
+    "bodyDps": 260,
+    "headDps": 780,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 2
+   }
+  },
+  {
+   "id": "ghost",
+   "name": "鬼魅",
+   "en": "Ghost",
+   "cls": "sidearm",
+   "cost": 500,
+   "dmg": [
+    105,
+    30,
+    25
+   ],
+   "range": 30,
+   "rpm": 405,
+   "auto": false,
+   "mag": 15,
+   "reserve": 45,
+   "reload": 1.5,
+   "equip": 0.6,
+   "speed": 5.73,
+   "pen": 1,
+   "penMul": 0.5,
+   "silenced": true,
+   "sound": {
+    "g": 0.34,
+    "p": 1.1,
+    "d": 0.1,
+    "lp": 2400,
+    "boom": 120
+   },
+   "desc": "消音手枪，精准稳定。",
+   "group": "buyable",
+   "penetrationLabel": "低",
+   "spread": {
+    "profile": "sidearm",
+    "stand": 0,
+    "walk": 1,
+    "run": 3.6,
+    "jump": 7.5,
+    "crouchMul": 0.8,
+    "spray": 0.18,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.28,
+     0.28,
+     0.7887,
+     0.7772,
+     0.7689,
+     0.6549,
+     0.705,
+     0.7265,
+     0.8274,
+     0.144,
+     0.144,
+     0.144
+    ],
+    "horizontal": [
+     -0.012,
+     0.0093,
+     -0.0074,
+     -0.0163,
+     0,
+     -0.0309,
+     -0.1435,
+     -0.1913,
+     -0.0497,
+     0.1895,
+     0.2998,
+     0.2062
+    ],
+    "v": 0.8,
+    "h": 0.3,
+    "n": 12,
+    "seed": 9
+   },
+   "derived": {
+    "fireIntervalSec": 0.1481,
+    "bodyDps": 202.5,
+    "headDps": 708.8,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "sheriff",
+   "name": "正义",
+   "en": "Sheriff",
+   "cls": "sidearm",
+   "cost": 800,
+   "dmg": [
+    159,
+    55,
+    46
+   ],
+   "range": 30,
+   "rpm": 240,
+   "auto": false,
+   "mag": 6,
+   "reserve": 24,
+   "reload": 2.25,
+   "equip": 0.7,
+   "speed": 5.73,
+   "pen": 2,
+   "penMul": 0.6,
+   "sound": {
+    "g": 0.95,
+    "p": 0.85,
+    "d": 0.24,
+    "lp": 4200,
+    "boom": 105
+   },
+   "desc": "大威力左轮，一枪头。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 1.3,
+    "run": 5.5,
+    "jump": 9,
+    "crouchMul": 0.75,
+    "spray": 0.5,
+    "sprayMax": 2.5
+   },
+   "recoil": {
+    "vertical": [
+     0.91,
+     0.91,
+     2.0447,
+     2.6411,
+     2.248,
+     2.6802,
+     2.2583,
+     2.5131
+    ],
+    "horizontal": [
+     0.0364,
+     -0.0182,
+     -0.0245,
+     -0.0275,
+     0,
+     -0.0985,
+     0.04,
+     0.3746
+    ],
+    "v": 2.6,
+    "h": 0.6,
+    "n": 8,
+    "seed": 11
+   },
+   "derived": {
+    "fireIntervalSec": 0.25,
+    "bodyDps": 220,
+    "headDps": 636,
+    "bodyShotsToKill100": 2,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "stinger",
+   "name": "蜂刺",
+   "en": "Stinger",
+   "cls": "smg",
+   "cost": 1100,
+   "dmg": [
+    67,
+    27,
+    23
+   ],
+   "falloff": [
+    [
+     0,
+     67,
+     27,
+     23
+    ],
+    [
+     20,
+     57,
+     23,
+     19
+    ]
+   ],
+   "range": 50,
+   "rpm": 960,
+   "auto": true,
+   "mag": 30,
+   "reserve": 90,
+   "reload": 2.25,
+   "equip": 0.7,
+   "speed": 5.73,
+   "pen": 1,
+   "penMul": 0.45,
+   "sound": {
+    "g": 0.5,
+    "p": 1.3,
+    "d": 0.11,
+    "lp": 5400,
+    "boom": 160
+   },
+   "desc": "射速极快，贴脸压制。",
+   "group": "buyable",
+   "penetrationLabel": "低",
+   "spread": {
+    "profile": "smg",
+    "stand": 0,
+    "walk": 1.2,
+    "run": 3,
+    "jump": 6.5,
+    "crouchMul": 0.8,
+    "spray": 0.1,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.175,
+     0.175,
+     0.4685,
+     0.5301,
+     0.3841,
+     0.4466,
+     0.428,
+     0.5126,
+     0.5279,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09,
+     0.09
+    ],
+    "horizontal": [
+     0.0063,
+     0.0321,
+     -0.0313,
+     -0.0204,
+     0,
+     0.1319,
+     0.2326,
+     0.0649,
+     -0.351,
+     -0.5498,
+     -0.3747,
+     0.0552,
+     0.4475,
+     0.5356,
+     0.2594,
+     -0.1932,
+     -0.5144,
+     -0.4858,
+     -0.1269,
+     0.3183,
+     0.5471,
+     0.4038,
+     -0.0141,
+     -0.4224
+    ],
+    "v": 0.5,
+    "h": 0.55,
+    "n": 24,
+    "seed": 13
+   },
+   "derived": {
+    "fireIntervalSec": 0.0625,
+    "bodyDps": 432,
+    "headDps": 1072,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 2
+   }
+  },
+  {
+   "id": "spectre",
+   "name": "骇灵",
+   "en": "Spectre",
+   "cls": "smg",
+   "cost": 1600,
+   "dmg": [
+    78,
+    26,
+    22
+   ],
+   "falloff": [
+    [
+     0,
+     78,
+     26,
+     22
+    ],
+    [
+     20,
+     66,
+     22,
+     18
+    ]
+   ],
+   "range": 50,
+   "rpm": 800,
+   "auto": true,
+   "mag": 30,
+   "reserve": 90,
+   "reload": 2.25,
+   "equip": 0.7,
+   "speed": 5.73,
+   "pen": 1,
+   "penMul": 0.5,
+   "silenced": true,
+   "sound": {
+    "g": 0.36,
+    "p": 1.05,
+    "d": 0.1,
+    "lp": 2300,
+    "boom": 120
+   },
+   "desc": "消音冲锋枪，中近距离全能。",
+   "group": "buyable",
+   "penetrationLabel": "低",
+   "spread": {
+    "profile": "smg",
+    "stand": 0,
+    "walk": 1.2,
+    "run": 3,
+    "jump": 6.5,
+    "crouchMul": 0.8,
+    "spray": 0.1,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.168,
+     0.168,
+     0.522,
+     0.3621,
+     0.4904,
+     0.3626,
+     0.4048,
+     0.5201,
+     0.512,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864,
+     0.0864
+    ],
+    "horizontal": [
+     -0.017,
+     -0.0014,
+     -0.0329,
+     -0.0128,
+     0,
+     -0.0159,
+     -0.1884,
+     -0.3252,
+     -0.1956,
+     0.1754,
+     0.4271,
+     0.3883,
+     0.0855,
+     -0.2755,
+     -0.4491,
+     -0.3174,
+     0.0302,
+     0.3573,
+     0.4413,
+     0.2253,
+     -0.144,
+     -0.4153,
+     -0.4042,
+     -0.1183
+    ],
+    "v": 0.48,
+    "h": 0.45,
+    "n": 24,
+    "seed": 15
+   },
+   "derived": {
+    "fireIntervalSec": 0.075,
+    "bodyDps": 346.7,
+    "headDps": 1040,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 2
+   }
+  },
+  {
+   "id": "bucky",
+   "name": "獠犬",
+   "en": "Bucky",
+   "cls": "shotgun",
+   "cost": 850,
+   "dmg": [
+    40,
+    20,
+    17
+   ],
+   "falloff": [
+    [
+     0,
+     40,
+     20,
+     17
+    ],
+    [
+     8,
+     26,
+     13,
+     11
+    ],
+    [
+     16,
+     18,
+     9,
+     7
+    ]
+   ],
+   "range": 30,
+   "rpm": 66,
+   "auto": false,
+   "mag": 5,
+   "reserve": 10,
+   "reload": 2.5,
+   "equip": 0.8,
+   "speed": 5.06,
+   "cone": 2.6,
+   "pellets": 15,
+   "pen": 0,
+   "penMul": 0,
+   "sound": {
+    "g": 1,
+    "p": 0.72,
+    "d": 0.3,
+    "lp": 3200,
+    "boom": 85
+   },
+   "desc": "泵动霰弹枪，卡点利器。",
+   "group": "buyable",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": "shotgun",
+    "stand": 0,
+    "walk": 0.4,
+    "run": 1.2,
+    "jump": 2,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     1.47,
+     1.47,
+     3.7295,
+     3.3545,
+     3.8855,
+     4.0641
+    ],
+    "horizontal": [
+     0.0504,
+     -0.0515,
+     0.0487,
+     -0.0157,
+     0,
+     -0.1682
+    ],
+    "v": 4.2,
+    "h": 0.8,
+    "n": 6,
+    "seed": 17
+   },
+   "derived": {
+    "fireIntervalSec": 0.9091,
+    "bodyDps": 22,
+    "headDps": 44,
+    "bodyShotsToKill100": 5,
+    "headShotsToKill100": 3
+   }
+  },
+  {
+   "id": "judge",
+   "name": "判官",
+   "en": "Judge",
+   "cls": "shotgun",
+   "cost": 1850,
+   "dmg": [
+    34,
+    17,
+    14
+   ],
+   "falloff": [
+    [
+     0,
+     34,
+     17,
+     14
+    ],
+    [
+     10,
+     26,
+     13,
+     11
+    ],
+    [
+     20,
+     20,
+     10,
+     8
+    ]
+   ],
+   "range": 30,
+   "rpm": 210,
+   "auto": true,
+   "mag": 7,
+   "reserve": 21,
+   "reload": 2.2,
+   "equip": 0.8,
+   "speed": 5.06,
+   "cone": 3,
+   "pellets": 12,
+   "pen": 0,
+   "penMul": 0,
+   "sound": {
+    "g": 0.9,
+    "p": 0.78,
+    "d": 0.22,
+    "lp": 3400,
+    "boom": 95
+   },
+   "desc": "全自动霰弹枪，守小道神器。",
+   "group": "buyable",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": "shotgun",
+    "stand": 0,
+    "walk": 0.4,
+    "run": 1.2,
+    "jump": 2,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     0.84,
+     0.84,
+     2.4924,
+     2.0232,
+     1.9887,
+     1.9918,
+     1.9637,
+     2.0416,
+     2.6119,
+     0.432
+    ],
+    "horizontal": [
+     0.0096,
+     0.017,
+     0.0313,
+     -0.0076,
+     0,
+     0.1473,
+     0.3364,
+     0.2242,
+     -0.2783,
+     -0.6662
+    ],
+    "v": 2.4,
+    "h": 0.7,
+    "n": 10,
+    "seed": 19
+   },
+   "derived": {
+    "fireIntervalSec": 0.2857,
+    "bodyDps": 59.5,
+    "headDps": 119,
+    "bodyShotsToKill100": 6,
+    "headShotsToKill100": 3
+   }
+  },
+  {
+   "id": "bulldog",
+   "name": "斗牛犬",
+   "en": "Bulldog",
+   "cls": "rifle",
+   "cost": 2050,
+   "dmg": [
+    115,
+    35,
+    30
+   ],
+   "range": 50,
+   "rpm": 600,
+   "auto": true,
+   "mag": 24,
+   "reserve": 72,
+   "reload": 2.5,
+   "equip": 0.9,
+   "speed": 5.4,
+   "pen": 2,
+   "penMul": 0.55,
+   "ads": {
+    "zoom": 1.25,
+    "spreadMul": 0.9,
+    "rpmMul": 1,
+    "moveMul": 0.76
+   },
+   "sound": {
+    "g": 0.75,
+    "p": 1,
+    "d": 0.18,
+    "lp": 4600,
+    "boom": 120
+   },
+   "desc": "性价比步枪，可开镜。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": "rifle",
+    "stand": 0,
+    "walk": 1.1,
+    "run": 5,
+    "jump": 8.5,
+    "crouchMul": 0.72,
+    "spray": 0.11,
+    "sprayMax": 1.3
+   },
+   "recoil": {
+    "vertical": [
+     0.217,
+     0.217,
+     0.5202,
+     0.5501,
+     0.6709,
+     0.6462,
+     0.4995,
+     0.5637,
+     0.6814,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116
+    ],
+    "horizontal": [
+     -0.0149,
+     -0.0156,
+     0.012,
+     -0.0009,
+     0,
+     0.0148,
+     -0.1367,
+     -0.315,
+     -0.2809,
+     0.0491,
+     0.3458,
+     0.4073,
+     0.1918,
+     -0.1541,
+     -0.3952,
+     -0.3676,
+     -0.09,
+     0.2488,
+     0.4184,
+     0.3035,
+     -0.0178,
+     -0.327,
+     -0.4138,
+     -0.2192
+    ],
+    "v": 0.62,
+    "h": 0.42,
+    "n": 24,
+    "seed": 21
+   },
+   "derived": {
+    "fireIntervalSec": 0.1,
+    "bodyDps": 350,
+    "headDps": 1150,
+    "bodyShotsToKill100": 3,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "guardian",
+   "name": "戍卫",
+   "en": "Guardian",
+   "cls": "rifle",
+   "cost": 2250,
+   "dmg": [
+    195,
+    65,
+    49
+   ],
+   "range": 50,
+   "rpm": 315,
+   "auto": true,
+   "mag": 12,
+   "reserve": 36,
+   "reload": 2.5,
+   "equip": 0.9,
+   "speed": 5.4,
+   "pen": 2,
+   "penMul": 0.6,
+   "ads": {
+    "zoom": 1.5,
+    "spreadMul": 0.85,
+    "rpmMul": 1,
+    "moveMul": 0.76
+   },
+   "sound": {
+    "g": 0.85,
+    "p": 0.92,
+    "d": 0.2,
+    "lp": 4300,
+    "boom": 110
+   },
+   "desc": "高伤害半自动步枪，一枪头。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 1.4,
+    "run": 5.5,
+    "jump": 9,
+    "crouchMul": 0.7,
+    "spray": 0.25,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.4025,
+     0.4025,
+     1.138,
+     1.0713,
+     1.1335,
+     1.0401,
+     0.9119,
+     1.1128,
+     0.8739,
+     0.207,
+     0.207,
+     0.207,
+     0.207,
+     0.207
+    ],
+    "horizontal": [
+     0.0229,
+     0.0181,
+     0.0044,
+     0.0023,
+     0,
+     -0.0839,
+     -0.0734,
+     0.1064,
+     0.334,
+     0.299,
+     0.0607,
+     -0.2189,
+     -0.3496,
+     -0.2426
+    ],
+    "v": 1.15,
+    "h": 0.35,
+    "n": 14,
+    "seed": 23
+   },
+   "derived": {
+    "fireIntervalSec": 0.1905,
+    "bodyDps": 341.3,
+    "headDps": 1023.8,
+    "bodyShotsToKill100": 2,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "phantom",
+   "name": "幻象",
+   "en": "Phantom",
+   "cls": "rifle",
+   "cost": 2900,
+   "dmg": [
+    156,
+    39,
+    33
+   ],
+   "falloff": [
+    [
+     0,
+     156,
+     39,
+     33
+    ],
+    [
+     15,
+     140,
+     35,
+     29
+    ],
+    [
+     30,
+     124,
+     31,
+     26
+    ]
+   ],
+   "range": 50,
+   "rpm": 660,
+   "auto": true,
+   "mag": 30,
+   "reserve": 90,
+   "reload": 2.5,
+   "equip": 0.9,
+   "speed": 5.4,
+   "pen": 2,
+   "penMul": 0.55,
+   "silenced": true,
+   "ads": {
+    "zoom": 1.25,
+    "spreadMul": 0.9,
+    "rpmMul": 0.9,
+    "moveMul": 0.76
+   },
+   "sound": {
+    "g": 0.42,
+    "p": 0.95,
+    "d": 0.11,
+    "lp": 2100,
+    "boom": 115
+   },
+   "desc": "消音步枪，射速快、距离衰减。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": "rifle",
+    "stand": 0,
+    "walk": 1.1,
+    "run": 5,
+    "jump": 8.5,
+    "crouchMul": 0.72,
+    "spray": 0.11,
+    "sprayMax": 1.3
+   },
+   "recoil": {
+    "vertical": [
+     0.217,
+     0.217,
+     0.4898,
+     0.605,
+     0.5513,
+     0.4754,
+     0.4838,
+     0.6362,
+     0.4778,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116,
+     0.1116
+    ],
+    "horizontal": [
+     0.0058,
+     -0.0035,
+     -0.0013,
+     0.0055,
+     0,
+     0.0592,
+     0.18,
+     0.1789,
+     -0.0451,
+     -0.2981,
+     -0.3484,
+     -0.1617,
+     0.1349,
+     0.3398,
+     0.3136,
+     0.0742,
+     -0.2157,
+     -0.3589,
+     -0.258,
+     0.0183,
+     0.2822,
+     0.3542,
+     0.1853,
+     -0.1096
+    ],
+    "v": 0.62,
+    "h": 0.36,
+    "n": 24,
+    "seed": 25
+   },
+   "derived": {
+    "fireIntervalSec": 0.0909,
+    "bodyDps": 429,
+    "headDps": 1716,
+    "bodyShotsToKill100": 3,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "vandal",
+   "name": "暴徒",
+   "en": "Vandal",
+   "cls": "rifle",
+   "cost": 2900,
+   "dmg": [
+    160,
+    40,
+    34
+   ],
+   "range": 50,
+   "rpm": 585,
+   "auto": true,
+   "mag": 25,
+   "reserve": 75,
+   "reload": 2.5,
+   "equip": 0.9,
+   "speed": 5.4,
+   "pen": 2,
+   "penMul": 0.55,
+   "ads": {
+    "zoom": 1.25,
+    "spreadMul": 0.9,
+    "rpmMul": 0.9,
+    "moveMul": 0.76
+   },
+   "sound": {
+    "g": 0.85,
+    "p": 0.95,
+    "d": 0.2,
+    "lp": 4500,
+    "boom": 115
+   },
+   "desc": "无距离衰减，任何距离一枪头。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": "rifle",
+    "stand": 0,
+    "walk": 1.1,
+    "run": 5,
+    "jump": 8.5,
+    "crouchMul": 0.72,
+    "spray": 0.11,
+    "sprayMax": 1.3
+   },
+   "recoil": {
+    "vertical": [
+     0.252,
+     0.252,
+     0.6772,
+     0.7345,
+     0.5707,
+     0.7049,
+     0.5528,
+     0.781,
+     0.5627,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296,
+     0.1296
+    ],
+    "horizontal": [
+     -0.0146,
+     -0.0313,
+     -0.0087,
+     0.0106,
+     0,
+     0.0453,
+     -0.0908,
+     -0.3157,
+     -0.374,
+     -0.0727,
+     0.2781,
+     0.4397,
+     0.3023,
+     -0.0406,
+     -0.356,
+     -0.4292,
+     -0.2106,
+     0.1512,
+     0.4102,
+     0.3903,
+     0.1049,
+     -0.2518,
+     -0.4373,
+     -0.3254
+    ],
+    "v": 0.72,
+    "h": 0.44,
+    "n": 24,
+    "seed": 27
+   },
+   "derived": {
+    "fireIntervalSec": 0.1026,
+    "bodyDps": 390,
+    "headDps": 1560,
+    "bodyShotsToKill100": 3,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "marshal",
+   "name": "飞将",
+   "en": "Marshal",
+   "cls": "sniper",
+   "cost": 950,
+   "dmg": [
+    202,
+    101,
+    85
+   ],
+   "range": 50,
+   "rpm": 90,
+   "auto": false,
+   "mag": 5,
+   "reserve": 15,
+   "reload": 2.5,
+   "equip": 1,
+   "speed": 5.4,
+   "pen": 2,
+   "penMul": 0.6,
+   "ads": {
+    "zoom": 2.5,
+    "spreadMul": 0,
+    "rpmMul": 1,
+    "moveMul": 0.76,
+    "scope": true
+   },
+   "sound": {
+    "g": 1,
+    "p": 0.8,
+    "d": 0.3,
+    "lp": 3800,
+    "boom": 90
+   },
+   "desc": "轻便狙击枪，打身一枪。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": "sniper",
+    "stand": 0,
+    "walk": 2.6,
+    "run": 7,
+    "jump": 10,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0,
+    "unscoped": 5.5
+   },
+   "recoil": {
+    "vertical": [
+     1.12,
+     1.12,
+     3.4915,
+     3.4063
+    ],
+    "horizontal": [
+     0.027,
+     0.007,
+     -0.0144,
+     0.0131
+    ],
+    "v": 3.2,
+    "h": 0.4,
+    "n": 4,
+    "seed": 29
+   },
+   "derived": {
+    "fireIntervalSec": 0.6667,
+    "bodyDps": 151.5,
+    "headDps": 303,
+    "bodyShotsToKill100": 1,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "outlaw",
+   "name": "莽侠",
+   "en": "Outlaw",
+   "cls": "sniper",
+   "cost": 2400,
+   "dmg": [
+    202,
+    101,
+    85
+   ],
+   "range": 50,
+   "rpm": 165,
+   "auto": false,
+   "mag": 2,
+   "reserve": 10,
+   "reload": 2.34,
+   "equip": 1,
+   "speed": 5.4,
+   "pen": 2,
+   "penMul": 0.6,
+   "ads": {
+    "zoom": 2.5,
+    "spreadMul": 0,
+    "rpmMul": 1,
+    "moveMul": 0.76,
+    "scope": true
+   },
+   "sound": {
+    "g": 1.05,
+    "p": 0.74,
+    "d": 0.32,
+    "lp": 3600,
+    "boom": 85
+   },
+   "desc": "双发狙击枪，两连一气呵成。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": "sniper",
+    "stand": 0,
+    "walk": 2.6,
+    "run": 7,
+    "jump": 10,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0,
+    "unscoped": 5.5
+   },
+   "recoil": {
+    "vertical": [
+     1.19,
+     1.19,
+     3.0314,
+     2.5798
+    ],
+    "horizontal": [
+     0.0092,
+     -0.0219,
+     -0.026,
+     0.0207
+    ],
+    "v": 3.4,
+    "h": 0.5,
+    "n": 4,
+    "seed": 31
+   },
+   "derived": {
+    "fireIntervalSec": 0.3636,
+    "bodyDps": 277.8,
+    "headDps": 555.5,
+    "bodyShotsToKill100": 1,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "operator",
+   "name": "冥驹",
+   "en": "Operator",
+   "cls": "sniper",
+   "cost": 4700,
+   "dmg": [
+    255,
+    150,
+    127
+   ],
+   "range": 50,
+   "rpm": 45,
+   "auto": false,
+   "mag": 5,
+   "reserve": 10,
+   "reload": 3.7,
+   "equip": 1.2,
+   "speed": 5.4,
+   "pen": 3,
+   "penMul": 0.7,
+   "ads": {
+    "zoom": 2.5,
+    "zoom2": 5,
+    "spreadMul": 0,
+    "rpmMul": 1,
+    "moveMul": 0.76,
+    "scope": true
+   },
+   "sound": {
+    "g": 1.25,
+    "p": 0.62,
+    "d": 0.45,
+    "lp": 3200,
+    "boom": 70
+   },
+   "desc": "一击必杀的重型狙击枪。",
+   "group": "buyable",
+   "penetrationLabel": "高",
+   "spread": {
+    "profile": "sniper",
+    "stand": 0,
+    "walk": 2.6,
+    "run": 7,
+    "jump": 10,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0,
+    "unscoped": 5.5
+   },
+   "recoil": {
+    "vertical": [
+     1.575,
+     1.575,
+     4.6895,
+     3.6137
+    ],
+    "horizontal": [
+     -0.0154,
+     0.0224,
+     -0.0341,
+     0.0251
+    ],
+    "v": 4.5,
+    "h": 0.5,
+    "n": 4,
+    "seed": 33
+   },
+   "derived": {
+    "fireIntervalSec": 1.3333,
+    "bodyDps": 112.5,
+    "headDps": 191.3,
+    "bodyShotsToKill100": 1,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "ares",
+   "name": "战神",
+   "en": "Ares",
+   "cls": "lmg",
+   "cost": 1600,
+   "dmg": [
+    30,
+    25,
+    20
+   ],
+   "range": 30,
+   "rpm": 600,
+   "rpmMax": 780,
+   "auto": true,
+   "mag": 50,
+   "reserve": 100,
+   "reload": 3.25,
+   "equip": 1,
+   "speed": 5.06,
+   "pen": 2,
+   "penMul": 0.6,
+   "ads": {
+    "zoom": 1.25,
+    "spreadMul": 0.85,
+    "rpmMul": 1,
+    "moveMul": 0.76
+   },
+   "sound": {
+    "g": 0.7,
+    "p": 1.05,
+    "d": 0.15,
+    "lp": 4400,
+    "boom": 125
+   },
+   "desc": "弹匣大、越打越快，压制走廊。",
+   "group": "buyable",
+   "penetrationLabel": "中",
+   "spread": {
+    "profile": "lmg",
+    "stand": 0,
+    "walk": 2.2,
+    "run": 6.5,
+    "jump": 9,
+    "crouchMul": 0.65,
+    "spray": 0.05,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.119,
+     0.119,
+     0.2865,
+     0.2881,
+     0.2573,
+     0.2646,
+     0.3629,
+     0.3294,
+     0.2804,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612,
+     0.0612
+    ],
+    "horizontal": [
+     0.0294,
+     -0.0069,
+     0.0276,
+     0.0247,
+     0,
+     -0.101,
+     -0.1766,
+     -0.0468,
+     0.2709,
+     0.4199,
+     0.2834,
+     -0.0458,
+     -0.3439,
+     -0.4081,
+     -0.1948,
+     0.151,
+     0.3941,
+     0.3692,
+     0.0933,
+     -0.2461,
+     -0.4181,
+     -0.3058,
+     0.0145,
+     0.3249,
+     0.4144,
+     0.2221,
+     -0.1213,
+     -0.3821,
+     -0.3831,
+     -0.1236
+    ],
+    "v": 0.34,
+    "h": 0.42,
+    "n": 30,
+    "seed": 35
+   },
+   "derived": {
+    "fireIntervalSec": 0.1,
+    "bodyDps": 250,
+    "headDps": 300,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 4
+   }
+  },
+  {
+   "id": "odin",
+   "name": "奥丁",
+   "en": "Odin",
+   "cls": "lmg",
+   "cost": 3200,
+   "dmg": [
+    38,
+    32,
+    25
+   ],
+   "range": 30,
+   "rpm": 720,
+   "rpmMax": 936,
+   "auto": true,
+   "mag": 100,
+   "reserve": 200,
+   "reload": 5,
+   "equip": 1.2,
+   "speed": 5.06,
+   "pen": 3,
+   "penMul": 0.75,
+   "ads": {
+    "zoom": 1.25,
+    "spreadMul": 0.85,
+    "rpmMul": 1,
+    "moveMul": 0.76
+   },
+   "sound": {
+    "g": 0.8,
+    "p": 0.9,
+    "d": 0.17,
+    "lp": 4000,
+    "boom": 110
+   },
+   "desc": "百发弹链，穿墙火力压制。",
+   "group": "buyable",
+   "penetrationLabel": "高",
+   "spread": {
+    "profile": "lmg",
+    "stand": 0,
+    "walk": 2.2,
+    "run": 6.5,
+    "jump": 9,
+    "crouchMul": 0.65,
+    "spray": 0.05,
+    "sprayMax": 1.6
+   },
+   "recoil": {
+    "vertical": [
+     0.105,
+     0.105,
+     0.2979,
+     0.2675,
+     0.303,
+     0.2971,
+     0.3164,
+     0.3082,
+     0.2507,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054,
+     0.054
+    ],
+    "horizontal": [
+     0.0104,
+     0.0361,
+     0.0248,
+     0.0338,
+     0,
+     0.0188,
+     0.2105,
+     0.3604,
+     0.2133,
+     -0.199,
+     -0.4759,
+     -0.4292,
+     -0.0906,
+     0.3096,
+     0.4993,
+     0.3495,
+     -0.038,
+     -0.3996,
+     -0.4895,
+     -0.2465,
+     0.1642,
+     0.4632,
+     0.4472,
+     0.1271,
+     -0.2794,
+     -0.4959,
+     -0.3752,
+     0.0007,
+     0.3761,
+     0.4957
+    ],
+    "v": 0.3,
+    "h": 0.5,
+    "n": 30,
+    "seed": 37
+   },
+   "derived": {
+    "fireIntervalSec": 0.0833,
+    "bodyDps": 384,
+    "headDps": 456,
+    "bodyShotsToKill100": 4,
+    "headShotsToKill100": 3
+   }
+  },
+  {
+   "id": "headhunter",
+   "name": "猎头",
+   "en": "Headhunter",
+   "cls": "sidearm",
+   "cost": 0,
+   "dmg": [
+    150,
+    55,
+    46
+   ],
+   "range": 50,
+   "rpm": 400,
+   "auto": false,
+   "mag": 8,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.5,
+   "speed": 5.73,
+   "pen": 1,
+   "penMul": 0.6,
+   "sound": {
+    "g": 0.9,
+    "p": 0.9,
+    "d": 0.2,
+    "lp": 5200,
+    "boom": 100
+   },
+   "desc": "尚博勒的招牌重型手枪：爆头必杀，打空后消失。",
+   "group": "ability",
+   "penetrationLabel": "低",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 0.6,
+    "run": 2.4,
+    "jump": 6,
+    "crouchMul": 0.8,
+    "spray": 0.25,
+    "sprayMax": 1.2
+   },
+   "recoil": {
+    "vertical": [
+     0.56,
+     0.56,
+     1.589,
+     1.4266,
+     1.6162,
+     1.5846,
+     1.6877,
+     1.6437
+    ],
+    "horizontal": [
+     0.0104,
+     0.0361,
+     0.0248,
+     0.0338,
+     0,
+     0.0188,
+     0.2105,
+     0.3604
+    ],
+    "v": 1.6,
+    "h": 0.5,
+    "n": 8,
+    "seed": 37
+   },
+   "derived": {
+    "fireIntervalSec": 0.15,
+    "bodyDps": 366.7,
+    "headDps": 1000,
+    "bodyShotsToKill100": 2,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "knives",
+   "name": "飓刃",
+   "en": "Blade Storm",
+   "cls": "ult",
+   "cost": 0,
+   "dmg": [
+    150,
+    50,
+    50
+   ],
+   "range": 60,
+   "rpm": 170,
+   "auto": false,
+   "mag": 7,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.3,
+   "speed": 5.73,
+   "pen": 0,
+   "penMul": 0,
+   "ult": true,
+   "sound": {
+    "g": 0.5,
+    "p": 1.6,
+    "d": 0.08,
+    "lp": 6000,
+    "boom": 200
+   },
+   "desc": "捷风大招：飞刀。",
+   "group": "ability",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 0.4,
+    "run": 1.6,
+    "jump": 3,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     0.105,
+     0.105,
+     0.2833,
+     0.2941
+    ],
+    "horizontal": [
+     0.0145,
+     -0.0101,
+     0.0035,
+     -0.013
+    ],
+    "v": 0.3,
+    "h": 0.2,
+    "n": 4,
+    "seed": 41
+   },
+   "derived": {
+    "fireIntervalSec": 0.3529,
+    "bodyDps": 141.7,
+    "headDps": 425,
+    "bodyShotsToKill100": 2,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "rocket",
+   "name": "晚安焰火",
+   "en": "Showstopper",
+   "cls": "ult",
+   "cost": 0,
+   "dmg": [
+    150,
+    150,
+    150
+   ],
+   "range": 0,
+   "rpm": 60,
+   "auto": false,
+   "mag": 1,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.5,
+   "speed": 5.06,
+   "pen": 0,
+   "penMul": 0,
+   "ult": true,
+   "rocket": true,
+   "sound": null,
+   "desc": "雷兹大招：火箭筒。",
+   "group": "ability",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 0,
+    "run": 0,
+    "jump": 0,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     0.7,
+     0.7
+    ],
+    "horizontal": [
+     0.0115,
+     0.0191
+    ],
+    "v": 2,
+    "h": 0.5,
+    "n": 2,
+    "seed": 43
+   },
+   "derived": {
+    "fireIntervalSec": 1,
+    "bodyDps": 150,
+    "headDps": 150,
+    "bodyShotsToKill100": 1,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "fury",
+   "name": "狩猎之怒",
+   "en": "Hunter's Fury",
+   "cls": "ult",
+   "cost": 0,
+   "dmg": [
+    80,
+    80,
+    80
+   ],
+   "range": 90,
+   "rpm": 100,
+   "auto": false,
+   "mag": 3,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.5,
+   "speed": 5.4,
+   "pen": 3,
+   "penMul": 1,
+   "ult": true,
+   "beam": true,
+   "sound": null,
+   "desc": "猎枭大招：穿墙能量光束。",
+   "group": "ability",
+   "penetrationLabel": "高",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 0,
+    "run": 0,
+    "jump": 0,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     0.35,
+     0.35,
+     0.8952
+    ],
+    "horizontal": [
+     -0.0079,
+     -0.0069,
+     -0.0045
+    ],
+    "v": 1,
+    "h": 0.3,
+    "n": 3,
+    "seed": 45
+   },
+   "derived": {
+    "fireIntervalSec": 0.6,
+    "bodyDps": 133.3,
+    "headDps": 133.3,
+    "bodyShotsToKill100": 2,
+    "headShotsToKill100": 2
+   }
+  },
+  {
+   "id": "tourdeforce",
+   "name": "孤高火力",
+   "en": "Tour de Force",
+   "cls": "sniper",
+   "cost": 0,
+   "dmg": [
+    255,
+    150,
+    127
+   ],
+   "range": 50,
+   "rpm": 60,
+   "auto": false,
+   "mag": 5,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.6,
+   "speed": 5.4,
+   "pen": 3,
+   "penMul": 0.7,
+   "ads": {
+    "zoom": 2.5,
+    "spreadMul": 0,
+    "rpmMul": 1,
+    "moveMul": 0.76,
+    "scope": true
+   },
+   "ult": true,
+   "sound": {
+    "g": 1.2,
+    "p": 0.62,
+    "d": 0.45,
+    "lp": 3200,
+    "boom": 70
+   },
+   "desc": "尚博勒大招：一击必杀的重型狙击枪。",
+   "group": "ability",
+   "penetrationLabel": "高",
+   "spread": {
+    "profile": "sniper",
+    "stand": 0,
+    "walk": 2.6,
+    "run": 7,
+    "jump": 10,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0,
+    "unscoped": 5.5
+   },
+   "recoil": {
+    "vertical": [
+     1.4,
+     1.4,
+     4.1685,
+     3.2122
+    ],
+    "horizontal": [
+     -0.0154,
+     0.0224,
+     -0.0341,
+     0.0251
+    ],
+    "v": 4,
+    "h": 0.5,
+    "n": 4,
+    "seed": 33
+   },
+   "derived": {
+    "fireIntervalSec": 1,
+    "bodyDps": 150,
+    "headDps": 255,
+    "bodyShotsToKill100": 1,
+    "headShotsToKill100": 1
+   }
+  },
+  {
+   "id": "knife",
+   "name": "爪刀",
+   "en": "Melee",
+   "cls": "melee",
+   "cost": 0,
+   "dmg": [
+    50,
+    50,
+    50
+   ],
+   "range": 2.4,
+   "rpm": 150,
+   "auto": false,
+   "mag": 0,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.5,
+   "speed": 5.73,
+   "pen": 0,
+   "penMul": 0,
+   "melee": true,
+   "sound": null,
+   "desc": "近战武器。背刺双倍伤害，右键重击。",
+   "group": "melee",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 0,
+    "run": 0,
+    "jump": 0,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     0,
+     0
+    ],
+    "horizontal": [
+     0,
+     0
+    ],
+    "v": 0,
+    "h": 0,
+    "n": 2,
+    "seed": 1
+   },
+   "derived": {
+    "fireIntervalSec": 0.4,
+    "bodyDps": 125,
+    "headDps": 125,
+    "bodyShotsToKill100": 2,
+    "headShotsToKill100": 2
+   }
+  },
+  {
+   "id": "spike",
+   "name": "爆能器",
+   "en": "Spike",
+   "cls": "spike",
+   "cost": 0,
+   "dmg": [
+    0,
+    0,
+    0
+   ],
+   "range": 0,
+   "rpm": 60,
+   "auto": false,
+   "mag": 0,
+   "reserve": 0,
+   "reload": 0,
+   "equip": 0.6,
+   "speed": 5.73,
+   "pen": 0,
+   "penMul": 0,
+   "spike": true,
+   "sound": null,
+   "desc": "在包点按住左键安装。",
+   "group": "objective",
+   "penetrationLabel": "无",
+   "spread": {
+    "profile": null,
+    "stand": 0,
+    "walk": 0,
+    "run": 0,
+    "jump": 0,
+    "crouchMul": 1,
+    "spray": 0,
+    "sprayMax": 0
+   },
+   "recoil": {
+    "vertical": [
+     0,
+     0
+    ],
+    "horizontal": [
+     0,
+     0
+    ],
+    "v": 0,
+    "h": 0,
+    "n": 2,
+    "seed": 1
+   },
+   "derived": {
+    "fireIntervalSec": 1,
+    "bodyDps": 0,
+    "headDps": 0,
+    "bodyShotsToKill100": null,
+    "headShotsToKill100": null
+   }
+  }
+ ]
+}

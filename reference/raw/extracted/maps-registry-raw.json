@@ -1,0 +1,1284 @@
+[
+ {
+  "name": "Kg",
+  "line": 31241,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "ascent",
+   "name": "亚海悬城",
+   "en": "ASCENT",
+   "desc": "威尼斯水城。中路庭院连接 A 树与 B 市场，天堂高台和机械门是两处包点的标志。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 2781132,
+     "mid": 7317738,
+     "horizon": 15134450,
+     "ground": 12104358,
+     "sun": 16767392,
+     "cloudA": 13885422,
+     "cloudB": 16777215,
+     "cloud": 0.6,
+     "glow": 0.28,
+     "disc": 3.2
+    },
+    "fog": {
+     "color": 14673644,
+     "near": 80,
+     "far": 320
+    },
+    "sun": {
+     "dir": [
+      0.42,
+      0.78,
+      0.46
+     ],
+     "color": 16773330,
+     "intensity": 2.7
+    },
+    "exposure": 1.08,
+    "skyline": {
+     "style": "venice",
+     "seed": 20240607,
+     "palette": [
+      15326400,
+      14264416,
+      13597269,
+      14924194,
+      15124858,
+      12175052,
+      15789024
+     ],
+     "accents": [
+      3107663,
+      9059114,
+      2972282,
+      7031343
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 31276
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "Zg",
+  "line": 31847,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "bind",
+   "name": "源工重镇",
+   "en": "BIND",
+   "desc": "沙漠古城。没有中路，A / B 两条大道各自通点；大厅里的单向传送门能直接换到另一侧。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 3108800,
+     "mid": 8369386,
+     "horizon": 15785152,
+     "ground": 13215095,
+     "sun": 16763274,
+     "cloudA": 15129803,
+     "cloudB": 16774886,
+     "cloud": 0.35,
+     "glow": 0.4,
+     "disc": 3.5
+    },
+    "fog": {
+     "color": 15258288,
+     "near": 80,
+     "far": 320
+    },
+    "sun": {
+     "dir": [
+      0.35,
+      0.85,
+      0.4
+     ],
+     "color": 16769712,
+     "intensity": 3
+    },
+    "exposure": 1.1,
+    "ground": 14268552,
+    "trim": 13215864,
+    "ceiling": 12098162,
+    "beam": 6965808,
+    "window": {
+     "glass": 2760472,
+     "frame": 8016434,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "desert",
+     "seed": 20240607,
+     "palette": [
+      14465418,
+      13208414,
+      15126438,
+      13934698,
+      12159582,
+      15722198
+     ],
+     "accents": [
+      4165514,
+      14263690,
+      2976410,
+      9071162
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "teleporters": [
+    {
+     "from": {
+      "$call": "Ws(\"a_tp\")",
+      "line": 31888
+     },
+     "to": {
+      "$call": "Ws(\"b_exit\")",
+      "line": 31888
+     },
+     "r": 1.4,
+     "name": "A 传送门 → B 出口"
+    },
+    {
+     "from": {
+      "$call": "Ws(\"b_tp\")",
+      "line": 31889
+     },
+     "to": {
+      "$call": "Ws(\"a_exit\")",
+      "line": 31889
+     },
+     "r": 1.4,
+     "name": "B 传送门 → A 出口"
+    }
+   ],
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 31891
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "Jg",
+  "line": 32496,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "haven",
+   "name": "隐世修所",
+   "en": "HAVEN",
+   "desc": "雪山寺院。A / B / C 三个包点，防守方必须分兵；短中路可快速转点。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 2056128,
+     "mid": 6266854,
+     "horizon": 13623536,
+     "ground": 10134440,
+     "sun": 16769200,
+     "cloudA": 14082800,
+     "cloudB": 16777215,
+     "cloud": 0.5,
+     "glow": 0.3,
+     "disc": 3
+    },
+    "fog": {
+     "color": 13162726,
+     "near": 90,
+     "far": 340
+    },
+    "sun": {
+     "dir": [
+      -0.4,
+      0.72,
+      0.5
+     ],
+     "color": 16771272,
+     "intensity": 2.8
+    },
+    "exposure": 1.05,
+    "ground": 9278600,
+    "trim": 8219224,
+    "cap": 5914676,
+    "ceiling": 7232072,
+    "beam": 4863268,
+    "window": {
+     "glass": 2365972,
+     "frame": 8010538,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "monastery",
+     "seed": 20240607,
+     "palette": [
+      15262422,
+      14275268,
+      10722448,
+      11906464,
+      14208960
+     ],
+     "accents": [
+      9056034,
+      14264394,
+      4157338,
+      5208666
+     ],
+     "roof": 6969936
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 32538
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "ex",
+  "line": 33208,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "icebox",
+   "name": "森寒冬港",
+   "en": "ICEBOX",
+   "desc": "北极圈集装箱港。A 机库有高台与屏风，B 堆场有黄色集装箱，管道和厨房切进两点。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 5210040,
+     "mid": 10469600,
+     "horizon": 15266038,
+     "ground": 14674158,
+     "sun": 16774368,
+     "cloudA": 14674162,
+     "cloudB": 16777215,
+     "cloud": 0.7,
+     "glow": 0.18,
+     "disc": 2
+    },
+    "fog": {
+     "color": 14674416,
+     "near": 60,
+     "far": 260
+    },
+    "sun": {
+     "dir": [
+      0.55,
+      0.42,
+      0.35
+     ],
+     "color": 16774888,
+     "intensity": 2.2
+    },
+    "hemi": {
+     "sky": 14479359,
+     "ground": 12110040,
+     "intensity": 1.45
+    },
+    "exposure": 1.05,
+    "ground": 15331316,
+    "trim": 7306118,
+    "cap": 3753551,
+    "ceiling": 9081756,
+    "beam": 3753551,
+    "window": {
+     "glass": 1976886,
+     "frame": 9082787,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "port",
+     "seed": 20261107,
+     "palette": [
+      14263584,
+      3112778,
+      13197866,
+      2976410,
+      11024938,
+      10134958
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 33245
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "nx",
+  "line": 33784,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "split",
+   "name": "霓虹町",
+   "en": "SPLIT",
+   "desc": "东京霓虹街区。两座塔楼天堂位俯瞰包点，中路与两点之间由升降索和通风口连接。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 726582,
+     "mid": 2374766,
+     "horizon": 7035532,
+     "ground": 3355978,
+     "sun": 16756952,
+     "cloudA": 3752300,
+     "cloudB": 9271464,
+     "cloud": 0.45,
+     "glow": 0.45,
+     "disc": 2.4
+    },
+    "fog": {
+     "color": 3882854,
+     "near": 80,
+     "far": 300
+    },
+    "sun": {
+     "dir": [
+      -0.35,
+      0.72,
+      0.4
+     ],
+     "color": 16761048,
+     "intensity": 1.6
+    },
+    "hemi": {
+     "sky": 7372992,
+     "ground": 2761784,
+     "intensity": 1.1
+    },
+    "exposure": 1.2,
+    "ground": 2895938,
+    "trim": 5988472,
+    "cap": 3816784,
+    "ceiling": 3685714,
+    "beam": 2369592,
+    "window": {
+     "glass": 1055282,
+     "frame": 5595002,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "monastery",
+     "seed": 20260421,
+     "palette": [
+      2568778,
+      6113914,
+      4147834,
+      7031402,
+      3103354,
+      9278118
+     ],
+     "accents": [
+      16732058,
+      5232383,
+      16762967,
+      12597547
+     ],
+     "roof": 2763844
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 33827
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "ax",
+  "line": 34427,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "breeze",
+   "name": "微风岛屿",
+   "en": "BREEZE",
+   "desc": "热带海岛遗迹。全游戏最长的开阔枪线，A 金字塔、B 隧道与中路石柱是核心地标。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 2854870,
+     "mid": 8112362,
+     "horizon": 15266786,
+     "ground": 12767406,
+     "sun": 16773304,
+     "cloudA": 14216432,
+     "cloudB": 16777215,
+     "cloud": 0.65,
+     "glow": 0.35,
+     "disc": 4
+    },
+    "fog": {
+     "color": 14215388,
+     "near": 90,
+     "far": 360
+    },
+    "sun": {
+     "dir": [
+      0.45,
+      0.82,
+      0.38
+     ],
+     "color": 16773320,
+     "intensity": 3
+    },
+    "exposure": 1.1,
+    "ground": 12767406,
+    "trim": 11049850,
+    "cap": 15259046,
+    "window": {
+     "glass": 2771544,
+     "frame": 15259046,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "desert",
+     "seed": 20210427,
+     "palette": [
+      15259046,
+      13351315,
+      6265432,
+      4168360,
+      7321816,
+      11049850
+     ],
+     "accents": [
+      15187304,
+      4168360,
+      6265432,
+      11049850
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 34466
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "rx",
+  "line": 35046,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "fracture",
+   "name": "裂变峡谷",
+   "en": "FRACTURE",
+   "desc": "H 型研究设施。守方在中央，攻方从两翼包夹；地下单向滑索可快速换边。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 2711450,
+     "mid": 8038084,
+     "horizon": 14730912,
+     "ground": 10652274,
+     "sun": 16767912,
+     "cloudA": 14207412,
+     "cloudB": 16773340,
+     "cloud": 0.45,
+     "glow": 0.35,
+     "disc": 3
+    },
+    "fog": {
+     "color": 14206636,
+     "near": 80,
+     "far": 320
+    },
+    "sun": {
+     "dir": [
+      0.4,
+      0.78,
+      0.42
+     ],
+     "color": 16768952,
+     "intensity": 2.6
+    },
+    "exposure": 1.06,
+    "ground": 10652274,
+    "trim": 9345700,
+    "cap": 14067832,
+    "window": {
+     "glass": 2764856,
+     "frame": 9345700,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "desert",
+     "seed": 20210908,
+     "palette": [
+      14067832,
+      11104586,
+      7312484,
+      9345700,
+      14726236,
+      3753555
+     ],
+     "accents": [
+      4168346,
+      14726236,
+      7312484,
+      14067832
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "teleporters": [
+    {
+     "from": {
+      "$call": "ms(\"a_door\")",
+      "line": 35086
+     },
+     "to": {
+      "$call": "ms(\"b_canteen\")",
+      "line": 35086
+     },
+     "r": 1.4,
+     "name": "A 门 → B 食堂（单向滑索）"
+    },
+    {
+     "from": {
+      "$call": "ms(\"b_canteen\")",
+      "line": 35087
+     },
+     "to": {
+      "$call": "ms(\"a_rope\")",
+      "line": 35087
+     },
+     "r": 1.4,
+     "name": "B 食堂 → A 绳索（单向滑索）"
+    }
+   ],
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 35089
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "lx",
+  "line": 35708,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "pearl",
+   "name": "深海明珠",
+   "en": "PEARL",
+   "desc": "里斯本的水下城市。没有机关的三路地图，中路广场与两侧长通道决定转点速度。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 667474,
+     "mid": 1532298,
+     "horizon": 4102824,
+     "ground": 1194834,
+     "sun": 10481919,
+     "cloudA": 1728384,
+     "cloudB": 5813440,
+     "cloud": 0.6,
+     "glow": 0.5,
+     "disc": 1.6
+    },
+    "fog": {
+     "color": 2781064,
+     "near": 55,
+     "far": 240
+    },
+    "sun": {
+     "dir": [
+      0.2,
+      0.85,
+      0.4
+     ],
+     "color": 11069695,
+     "intensity": 1.7
+    },
+    "hemi": {
+     "sky": 7324888,
+     "ground": 1588304,
+     "intensity": 1.2
+    },
+    "exposure": 1.12,
+    "ground": 1194834,
+    "trim": 5936292,
+    "cap": 12900057,
+    "ceiling": 5078928,
+    "beam": 2771548,
+    "window": {
+     "glass": 799816,
+     "frame": 10470604,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "port",
+     "seed": 20220623,
+     "palette": [
+      3116968,
+      1855083,
+      14149352,
+      14184282,
+      15187304,
+      7039898
+     ],
+     "accents": [
+      15187304,
+      14184282,
+      7039898,
+      3116968
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 35750
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "dx",
+  "line": 36341,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "lotus",
+   "name": "莲华古城",
+   "en": "LOTUS",
+   "desc": "古印度庙宇，三点图。两扇旋转石门连接 A / C 转点，A 大道有可破坏墙，C 瀑布可无声下坠。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 2781880,
+     "mid": 8107224,
+     "horizon": 15784368,
+     "ground": 12164728,
+     "sun": 16765850,
+     "cloudA": 14734781,
+     "cloudB": 16774108,
+     "cloud": 0.5,
+     "glow": 0.35,
+     "disc": 3.2
+    },
+    "fog": {
+     "color": 14930870,
+     "near": 90,
+     "far": 340
+    },
+    "sun": {
+     "dir": [
+      0.38,
+      0.75,
+      0.45
+     ],
+     "color": 16770744,
+     "intensity": 2.7
+    },
+    "exposure": 1.08,
+    "ground": 12164728,
+    "trim": 9071690,
+    "cap": 13215864,
+    "window": {
+     "glass": 2763312,
+     "frame": 9071690,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "monastery",
+     "seed": 20260110,
+     "palette": [
+      14203274,
+      11900010,
+      9071690,
+      14726236,
+      11027758,
+      8018570
+     ],
+     "accents": [
+      4168334,
+      11027758,
+      14726236,
+      7049034
+     ],
+     "roof": 10119752
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 36381
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "px",
+  "line": 36955,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "sunset",
+   "name": "日落之城",
+   "en": "SUNSET",
+   "desc": "洛杉矶街区。三路结构、中路庭院争夺，B 市场门与 A 巷道拐角决定进点节奏。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 3820430,
+     "mid": 13662854,
+     "horizon": 16760954,
+     "ground": 9402994,
+     "sun": 16756828,
+     "cloudA": 14715526,
+     "cloudB": 16767400,
+     "cloud": 0.55,
+     "glow": 0.55,
+     "disc": 4.5
+    },
+    "fog": {
+     "color": 15118996,
+     "near": 70,
+     "far": 300
+    },
+    "sun": {
+     "dir": [
+      0.72,
+      0.32,
+      0.35
+     ],
+     "color": 16758906,
+     "intensity": 2.6
+    },
+    "hemi": {
+     "sky": 14198976,
+     "ground": 9072736,
+     "intensity": 1.2
+    },
+    "exposure": 1.05,
+    "ground": 10191480,
+    "trim": 11889226,
+    "cap": 14727066,
+    "window": {
+     "glass": 2764864,
+     "frame": 15259328,
+     "shutters": false,
+     "boxes": true
+    },
+    "skyline": {
+     "style": "desert",
+     "seed": 20260829,
+     "palette": [
+      14727066,
+      11889226,
+      4037285,
+      8018570,
+      15776092,
+      10200760
+     ],
+     "accents": [
+      15776092,
+      4037285,
+      11889226,
+      8018570
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 36995
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "ux",
+  "line": 37530,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "abyss",
+   "name": "幽邃地窟",
+   "en": "ABYSS",
+   "desc": "深渊之上的隐秘基地。窄桥与无护栏边缘让每一步都危险，中区图书馆连接两侧。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 662318,
+     "mid": 1916245,
+     "horizon": 4877693,
+     "ground": 660252,
+     "sun": 10475775,
+     "cloudA": 1981006,
+     "cloudB": 5075332,
+     "cloud": 0.55,
+     "glow": 0.4,
+     "disc": 1.4
+    },
+    "fog": {
+     "color": 2376793,
+     "near": 55,
+     "far": 240
+    },
+    "sun": {
+     "dir": [
+      0.3,
+      0.62,
+      0.45
+     ],
+     "color": 11065584,
+     "intensity": 1.5
+    },
+    "hemi": {
+     "sky": 6068918,
+     "ground": 1056040,
+     "intensity": 1.05
+    },
+    "exposure": 1.2,
+    "ground": 660252,
+    "trim": 4872808,
+    "cap": 7308434,
+    "ceiling": 3426131,
+    "beam": 1779763,
+    "window": {
+     "glass": 662572,
+     "frame": 7308434,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "port",
+     "seed": 20240611,
+     "palette": [
+      2569279,
+      4872808,
+      7308434,
+      6281471,
+      14726236,
+      11879482
+     ]
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 37567
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ },
+ {
+  "name": "gx",
+  "line": 38106,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "corrode",
+   "name": "盐海矿镇",
+   "en": "CORRODE",
+   "desc": "圣米歇尔山上的盐矿小镇。中路阶梯与长窗是主争夺点，A 起重机与 B 高塔构成高低错落的近角。",
+   "bounds": {
+    "OX": -70,
+    "OZ": -85,
+    "MW": 140,
+    "MH": 175
+   },
+   "wallH": 7.5,
+   "wallT": 1,
+   "theme": {
+    "sky": {
+     "zenith": 4157338,
+     "mid": 9417928,
+     "horizon": 14673634,
+     "ground": 10133660,
+     "sun": 16773336,
+     "cloudA": 14212834,
+     "cloudB": 16777215,
+     "cloud": 0.6,
+     "glow": 0.25,
+     "disc": 2.6
+    },
+    "fog": {
+     "color": 13950168,
+     "near": 80,
+     "far": 320
+    },
+    "sun": {
+     "dir": [
+      0.42,
+      0.75,
+      0.4
+     ],
+     "color": 16773852,
+     "intensity": 2.5
+    },
+    "exposure": 1.06,
+    "ground": 9409935,
+    "trim": 9079424,
+    "cap": 14868954,
+    "window": {
+     "glass": 1976882,
+     "frame": 14210764,
+     "shutters": false,
+     "boxes": false
+    },
+    "skyline": {
+     "style": "monastery",
+     "seed": 20250616,
+     "palette": [
+      14868954,
+      11118492,
+      6713980,
+      13352872,
+      9407100
+     ],
+     "accents": [
+      4168360,
+      11034178,
+      14726236,
+      5003878
+     ],
+     "roof": 5922662
+    },
+    "siteWalls": {
+     "$unresolved": true
+    }
+   },
+   "zones": {
+    "$unresolved": true
+   },
+   "spawns": {
+    "$unresolved": true
+   },
+   "sites": {
+    "$unresolved": true
+   },
+   "props": {
+    "$fn": true,
+    "params": [
+     "i",
+     "e"
+    ],
+    "line": 38146
+   },
+   "tactics": {
+    "$unresolved": true
+   },
+   "smoke": {
+    "$unresolved": true
+   }
+  }
+ }
+]

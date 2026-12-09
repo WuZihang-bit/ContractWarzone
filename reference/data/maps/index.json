@@ -1,0 +1,470 @@
+[
+ {
+  "id": "ascent",
+  "name": "亚海悬城",
+  "en": "ASCENT",
+  "desc": "威尼斯水城。中路庭院连接 A 树与 B 市场，天堂高台和机械门是两处包点的标志。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 22,
+  "zoneRects": 298,
+  "walkableCells": 7543,
+  "siteReport": {
+   "A": {
+    "atkPath": 105.2,
+    "defPath": 44.8,
+    "entries": 2,
+    "siteCells": 300
+   },
+   "B": {
+    "atkPath": 83.5,
+    "defPath": 44.8,
+    "entries": 2,
+    "siteCells": 461
+   }
+  },
+  "skylineStyle": "venice",
+  "teleporters": [],
+  "props": {
+   "count": 54,
+   "solid": 34
+  }
+ },
+ {
+  "id": "bind",
+  "name": "源工重镇",
+  "en": "BIND",
+  "desc": "沙漠古城。没有中路，A / B 两条大道各自通点；大厅里的单向传送门能直接换到另一侧。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 24,
+  "zoneRects": 357,
+  "walkableCells": 5516,
+  "siteReport": {
+   "A": {
+    "atkPath": 84.6,
+    "defPath": 35,
+    "entries": 2,
+    "siteCells": 210
+   },
+   "B": {
+    "atkPath": 98.3,
+    "defPath": 34,
+    "entries": 2,
+    "siteCells": 143
+   }
+  },
+  "skylineStyle": "desert",
+  "teleporters": [
+   {
+    "name": "A 传送门 → B 出口",
+    "radius": 1.4,
+    "fromZone": "a_tp",
+    "toZone": "b_exit",
+    "from": [
+     15,
+     -11
+    ],
+    "to": [
+     -14.5,
+     -6
+    ]
+   },
+   {
+    "name": "B 传送门 → A 出口",
+    "radius": 1.4,
+    "fromZone": "b_tp",
+    "toZone": "a_exit",
+    "from": [
+     -55,
+     -6
+    ],
+    "to": [
+     53,
+     6
+    ]
+   }
+  ],
+  "props": {
+   "count": 48,
+   "solid": 28
+  }
+ },
+ {
+  "id": "haven",
+  "name": "隐世修所",
+  "en": "HAVEN",
+  "desc": "雪山寺院。A / B / C 三个包点，防守方必须分兵；短中路可快速转点。",
+  "sites": [
+   "A",
+   "B",
+   "C"
+  ],
+  "zoneGroups": 21,
+  "zoneRects": 358,
+  "walkableCells": 8971,
+  "siteReport": {
+   "A": {
+    "atkPath": 98.9,
+    "defPath": 44.1,
+    "entries": 2,
+    "siteCells": 342
+   },
+   "B": {
+    "atkPath": 74.6,
+    "defPath": 54.6,
+    "entries": 2,
+    "siteCells": 270
+   },
+   "C": {
+    "atkPath": 93.6,
+    "defPath": 67.2,
+    "entries": 2,
+    "siteCells": 408
+   }
+  },
+  "skylineStyle": "monastery",
+  "teleporters": [],
+  "props": {
+   "count": 49,
+   "solid": 30
+  }
+ },
+ {
+  "id": "icebox",
+  "name": "森寒冬港",
+  "en": "ICEBOX",
+  "desc": "北极圈集装箱港。A 机库有高台与屏风，B 堆场有黄色集装箱，管道和厨房切进两点。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 25,
+  "zoneRects": 451,
+  "walkableCells": 10548,
+  "siteReport": {
+   "A": {
+    "atkPath": 86.8,
+    "defPath": 25.7,
+    "entries": 2,
+    "siteCells": 720
+   },
+   "B": {
+    "atkPath": 96.2,
+    "defPath": 54.7,
+    "entries": 2,
+    "siteCells": 399
+   }
+  },
+  "skylineStyle": "port",
+  "teleporters": [],
+  "props": {
+   "count": 59,
+   "solid": 35
+  }
+ },
+ {
+  "id": "split",
+  "name": "霓虹町",
+  "en": "SPLIT",
+  "desc": "东京霓虹街区。两座塔楼天堂位俯瞰包点，中路与两点之间由升降索和通风口连接。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 24,
+  "zoneRects": 319,
+  "walkableCells": 7297,
+  "siteReport": {
+   "A": {
+    "atkPath": 104.3,
+    "defPath": 55.9,
+    "entries": 2,
+    "siteCells": 540
+   },
+   "B": {
+    "atkPath": 89.2,
+    "defPath": 52.3,
+    "entries": 2,
+    "siteCells": 345
+   }
+  },
+  "skylineStyle": "monastery",
+  "teleporters": [],
+  "props": {
+   "count": 52,
+   "solid": 29
+  }
+ },
+ {
+  "id": "breeze",
+  "name": "微风岛屿",
+  "en": "BREEZE",
+  "desc": "热带海岛遗迹。全游戏最长的开阔枪线，A 金字塔、B 隧道与中路石柱是核心地标。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 23,
+  "zoneRects": 388,
+  "walkableCells": 7832,
+  "siteReport": {
+   "A": {
+    "atkPath": 79.1,
+    "defPath": 47.3,
+    "entries": 2,
+    "siteCells": 312
+   },
+   "B": {
+    "atkPath": 87.9,
+    "defPath": 65.2,
+    "entries": 2,
+    "siteCells": 182
+   }
+  },
+  "skylineStyle": "desert",
+  "teleporters": [],
+  "props": {
+   "count": 50,
+   "solid": 30
+  }
+ },
+ {
+  "id": "fracture",
+  "name": "裂变峡谷",
+  "en": "FRACTURE",
+  "desc": "H 型研究设施。守方在中央，攻方从两翼包夹；地下单向滑索可快速换边。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 22,
+  "zoneRects": 369,
+  "walkableCells": 7471,
+  "siteReport": {
+   "A": {
+    "atkPath": 74.9,
+    "defPath": 57.1,
+    "entries": 2,
+    "siteCells": 294
+   },
+   "B": {
+    "atkPath": 64.1,
+    "defPath": 41.1,
+    "entries": 2,
+    "siteCells": 400
+   }
+  },
+  "skylineStyle": "desert",
+  "teleporters": [
+   {
+    "name": "A 门 → B 食堂（单向滑索）",
+    "radius": 1.4,
+    "fromZone": "a_door",
+    "toZone": "b_canteen",
+    "from": [
+     38.5,
+     33.5
+    ],
+    "to": [
+     -26,
+     17
+    ]
+   },
+   {
+    "name": "B 食堂 → A 绳索（单向滑索）",
+    "radius": 1.4,
+    "fromZone": "b_canteen",
+    "toZone": "a_rope",
+    "from": [
+     -26,
+     17
+    ],
+    "to": [
+     23.5,
+     18
+    ]
+   }
+  ],
+  "props": {
+   "count": 46,
+   "solid": 28
+  }
+ },
+ {
+  "id": "pearl",
+  "name": "深海明珠",
+  "en": "PEARL",
+  "desc": "里斯本的水下城市。没有机关的三路地图，中路广场与两侧长通道决定转点速度。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 25,
+  "zoneRects": 411,
+  "walkableCells": 7056,
+  "siteReport": {
+   "A": {
+    "atkPath": 93.2,
+    "defPath": 33.6,
+    "entries": 2,
+    "siteCells": 252
+   },
+   "B": {
+    "atkPath": 95,
+    "defPath": 58.4,
+    "entries": 2,
+    "siteCells": 169
+   }
+  },
+  "skylineStyle": "port",
+  "teleporters": [],
+  "props": {
+   "count": 54,
+   "solid": 32
+  }
+ },
+ {
+  "id": "lotus",
+  "name": "莲华古城",
+  "en": "LOTUS",
+  "desc": "古印度庙宇，三点图。两扇旋转石门连接 A / C 转点，A 大道有可破坏墙，C 瀑布可无声下坠。",
+  "sites": [
+   "A",
+   "B",
+   "C"
+  ],
+  "zoneGroups": 28,
+  "zoneRects": 340,
+  "walkableCells": 7856,
+  "siteReport": {
+   "A": {
+    "atkPath": 84.6,
+    "defPath": 31.6,
+    "entries": 2,
+    "siteCells": 270
+   },
+   "B": {
+    "atkPath": 54.6,
+    "defPath": 34.6,
+    "entries": 2,
+    "siteCells": 195
+   },
+   "C": {
+    "atkPath": 75.9,
+    "defPath": 87.1,
+    "entries": 2,
+    "siteCells": 153
+   }
+  },
+  "skylineStyle": "monastery",
+  "teleporters": [],
+  "props": {
+   "count": 62,
+   "solid": 39
+  }
+ },
+ {
+  "id": "sunset",
+  "name": "日落之城",
+  "en": "SUNSET",
+  "desc": "洛杉矶街区。三路结构、中路庭院争夺，B 市场门与 A 巷道拐角决定进点节奏。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 17,
+  "zoneRects": 362,
+  "walkableCells": 8146,
+  "siteReport": {
+   "A": {
+    "atkPath": 73.8,
+    "defPath": 74,
+    "entries": 2,
+    "siteCells": 315
+   },
+   "B": {
+    "atkPath": 94.9,
+    "defPath": 47.8,
+    "entries": 2,
+    "siteCells": 336
+   }
+  },
+  "skylineStyle": "desert",
+  "teleporters": [],
+  "props": {
+   "count": 36,
+   "solid": 24
+  }
+ },
+ {
+  "id": "abyss",
+  "name": "幽邃地窟",
+  "en": "ABYSS",
+  "desc": "深渊之上的隐秘基地。窄桥与无护栏边缘让每一步都危险，中区图书馆连接两侧。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 23,
+  "zoneRects": 345,
+  "walkableCells": 7657,
+  "siteReport": {
+   "A": {
+    "atkPath": 65.5,
+    "defPath": 66.9,
+    "entries": 2,
+    "siteCells": 414
+   },
+   "B": {
+    "atkPath": 95.4,
+    "defPath": 69.8,
+    "entries": 2,
+    "siteCells": 285
+   }
+  },
+  "skylineStyle": "port",
+  "teleporters": [],
+  "props": {
+   "count": 50,
+   "solid": 29
+  }
+ },
+ {
+  "id": "corrode",
+  "name": "盐海矿镇",
+  "en": "CORRODE",
+  "desc": "圣米歇尔山上的盐矿小镇。中路阶梯与长窗是主争夺点，A 起重机与 B 高塔构成高低错落的近角。",
+  "sites": [
+   "A",
+   "B"
+  ],
+  "zoneGroups": 21,
+  "zoneRects": 330,
+  "walkableCells": 8731,
+  "siteReport": {
+   "A": {
+    "atkPath": 88.4,
+    "defPath": 71.9,
+    "entries": 2,
+    "siteCells": 238
+   },
+   "B": {
+    "atkPath": 88.8,
+    "defPath": 68.7,
+    "entries": 2,
+    "siteCells": 196
+   }
+  },
+  "skylineStyle": "monastery",
+  "teleporters": [],
+  "props": {
+   "count": 46,
+   "solid": 27
+  }
+ }
+]

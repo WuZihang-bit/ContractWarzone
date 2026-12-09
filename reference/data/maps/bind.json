@@ -1,0 +1,9636 @@
+{
+ "id": "bind",
+ "name": "源工重镇",
+ "en": "BIND",
+ "desc": "沙漠古城。没有中路，A / B 两条大道各自通点；大厅里的单向传送门能直接换到另一侧。",
+ "source": {
+  "layoutVar": "$g",
+  "paletteVar": "d8",
+  "registryVar": "Zg",
+  "registryLine": 31847
+ },
+ "bounds": {
+  "OX": -70,
+  "OZ": -85,
+  "MW": 140,
+  "MH": 175
+ },
+ "wallHeight": 7.5,
+ "wallThickness": 1,
+ "theme": {
+  "sky": {
+   "zenith": "#2F6FC0",
+   "mid": "#7FB4EA",
+   "horizon": "#F0DCC0",
+   "ground": "#C9A577",
+   "sun": "#FFC98A",
+   "cloudA": "#E6DCCB",
+   "cloudB": "#FFF6E6",
+   "cloud": 0.35,
+   "glow": 0.4,
+   "disc": 3.5
+  },
+  "fog": {
+   "color": "#E8D2B0",
+   "near": 80,
+   "far": 320
+  },
+  "sun": {
+   "dir": [
+    0.35,
+    0.85,
+    0.4
+   ],
+   "color": "#FFE2B0",
+   "intensity": 3
+  },
+  "hemi": {
+   "sky": "#D6E6FF",
+   "ground": "#9A8668",
+   "intensity": 1.25
+  },
+  "vm": {
+   "sky": "#FFFFFF",
+   "ground": "#9A8F80",
+   "intensity": 1.5,
+   "color": "#FFF2DC",
+   "sunIntensity": 2
+  },
+  "exposure": 1.1,
+  "ground": "#D9B888",
+  "groundMat": "stone",
+  "trim": "#C9A878",
+  "cap": "#FFFFFF",
+  "ceiling": "#B89A72",
+  "beam": "#6A4A30",
+  "window": {
+   "glass": "#2A1F18",
+   "frame": "#7A5232",
+   "shutters": false,
+   "boxes": false
+  },
+  "skyline": {
+   "style": "desert",
+   "seed": 20240607,
+   "palette": [
+    "#DCB98A",
+    "#C98B5E",
+    "#E6CFA6",
+    "#D4A06A",
+    "#B98A5E",
+    "#EFE6D6"
+   ],
+   "accents": [
+    "#3F8F8A",
+    "#D9A58A",
+    "#2D6A9A",
+    "#8A6A3A"
+   ],
+   "roof": "#FFFFFF"
+  },
+  "siteWalls": [
+   {
+    "key": "A",
+    "x": 63.97,
+    "y": 4.6,
+    "z": -16,
+    "rotY": -1.5707963267948966,
+    "size": 3.4
+   },
+   {
+    "key": "A",
+    "x": 55,
+    "y": 1.55,
+    "z": -29.97,
+    "rotY": 0,
+    "size": 2.4
+   },
+   {
+    "key": "B",
+    "x": -48,
+    "y": 4.6,
+    "z": -39.97,
+    "rotY": 0,
+    "size": 3.4
+   },
+   {
+    "key": "B",
+    "x": -54.97,
+    "y": 0.78,
+    "z": -28,
+    "rotY": 1.5707963267948966,
+    "size": 1.3
+   }
+  ]
+ },
+ "themeOverrides": {
+  "sky": {
+   "zenith": "#2F6FC0",
+   "mid": "#7FB4EA",
+   "horizon": "#F0DCC0",
+   "ground": "#C9A577",
+   "sun": "#FFC98A",
+   "cloudA": "#E6DCCB",
+   "cloudB": "#FFF6E6",
+   "cloud": 0.35,
+   "glow": 0.4,
+   "disc": 3.5
+  },
+  "fog": {
+   "color": "#E8D2B0",
+   "near": 80,
+   "far": 320
+  },
+  "sun": {
+   "dir": [
+    0.35,
+    0.85,
+    0.4
+   ],
+   "color": "#FFE2B0",
+   "intensity": 3
+  },
+  "exposure": 1.1,
+  "ground": "#D9B888",
+  "trim": "#C9A878",
+  "ceiling": "#B89A72",
+  "beam": "#6A4A30",
+  "window": {
+   "glass": "#2A1F18",
+   "frame": "#7A5232",
+   "shutters": false,
+   "boxes": false
+  },
+  "skyline": {
+   "style": "desert",
+   "seed": 20240607,
+   "palette": [
+    "#DCB98A",
+    "#C98B5E",
+    "#E6CFA6",
+    "#D4A06A",
+    "#B98A5E",
+    "#EFE6D6"
+   ],
+   "accents": [
+    "#3F8F8A",
+    "#D9A58A",
+    "#2D6A9A",
+    "#8A6A3A"
+   ]
+  }
+ },
+ "conversion": {
+  "note": "本作把官方地图俯视图栅格化成 1 格 = 1 米的可行走矩形集合，以下是转换工具留下的元数据",
+  "rotationSteps": 0,
+  "cellPixels": 6.962,
+  "gridWidth": 132,
+  "gridHeight": 140,
+  "offsetX": 4,
+  "offsetZ": 17,
+  "walkableCells": 5516,
+  "rectCount": 357,
+  "droppedRegions": [
+   3
+  ],
+  "siteReport": {
+   "A": {
+    "atkPath": 84.6,
+    "defPath": 35,
+    "entries": 2,
+    "siteCells": 210
+   },
+   "B": {
+    "atkPath": 98.3,
+    "defPath": 34,
+    "entries": 2,
+    "siteCells": 143
+   }
+  }
+ },
+ "stats": {
+  "zoneRects": 357,
+  "zoneGroups": 24,
+  "siteKeys": [
+   "A",
+   "B"
+  ],
+  "tacticsPointsSnapped": 0,
+  "teleporters": 2
+ },
+ "sites": {
+  "A": {
+   "rect": [
+    21,
+    -29,
+    35,
+    -14
+   ],
+   "center": [
+    28.080522306855286,
+    -21.17519042437432
+   ]
+  },
+  "B": {
+   "rect": [
+    -43,
+    -34,
+    -30,
+    -23
+   ],
+   "center": [
+    -36.267682263329704,
+    -28.356909684439607
+   ]
+  }
+ },
+ "spawns": {
+  "atk": [
+   [
+    9.5,
+    61.5
+   ],
+   [
+    8.5,
+    63.5
+   ],
+   [
+    11.5,
+    62.5
+   ],
+   [
+    7.5,
+    60.5
+   ],
+   [
+    10.5,
+    59.5
+   ],
+   [
+    10.5,
+    64.5
+   ],
+   [
+    6.5,
+    62.5
+   ]
+  ],
+  "def": [
+   [
+    -2.5,
+    -52.5
+   ],
+   [
+    -0.5,
+    -53.5
+   ],
+   [
+    -1.5,
+    -50.5
+   ],
+   [
+    -3.5,
+    -54.5
+   ],
+   [
+    -4.5,
+    -51.5
+   ],
+   [
+    0.5,
+    -51.5
+   ],
+   [
+    -1.5,
+    -55.5
+   ]
+  ]
+ },
+ "forced": {
+  "a_site": [
+   21,
+   -29,
+   35,
+   -14
+  ],
+  "b_site": [
+   -43,
+   -34,
+   -30,
+   -23
+  ],
+  "att_spawn": [
+   2,
+   57,
+   16,
+   66
+  ],
+  "def_spawn": [
+   -10,
+   -61,
+   5,
+   -45
+  ]
+ },
+ "zones": [
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    -3,
+    53,
+    0,
+    54
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    -2,
+    54,
+    4,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    -1,
+    55,
+    6,
+    56
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    11,
+    55,
+    19,
+    56
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    0,
+    56,
+    7,
+    63
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    8,
+    56,
+    18,
+    57
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    7,
+    57,
+    17,
+    64
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    1,
+    63,
+    7,
+    65
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    7,
+    64,
+    16,
+    66
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    2,
+    65,
+    7,
+    66
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    4,
+    66,
+    15,
+    67
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    5,
+    67,
+    14,
+    68
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    4,
+    68,
+    13,
+    70
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "rect": [
+    4,
+    70,
+    12,
+    71
+   ],
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -7,
+    -68,
+    2,
+    -45
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -8,
+    -66,
+    -7,
+    -41
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    2,
+    -66,
+    3,
+    -42
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -9,
+    -63,
+    -8,
+    -40
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    3,
+    -63,
+    4,
+    -41
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -10,
+    -61,
+    -9,
+    -39
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    4,
+    -61,
+    5,
+    -40
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    5,
+    -59,
+    6,
+    -39
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -11,
+    -58,
+    -10,
+    -38
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -12,
+    -55,
+    -11,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    6,
+    -54,
+    7,
+    -39
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -7,
+    -45,
+    -5,
+    -44
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    1,
+    -45,
+    2,
+    -44
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -7,
+    -44,
+    -6,
+    -43
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -19,
+    -43,
+    -12,
+    -42
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    7,
+    -43,
+    10,
+    -42
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -18,
+    -42,
+    -12,
+    -39
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    7,
+    -42,
+    9,
+    -40
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    7,
+    -40,
+    8,
+    -39
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "rect": [
+    -17,
+    -39,
+    -12,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -5,
+    32,
+    1,
+    36
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    17,
+    32,
+    24,
+    37
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -6,
+    33,
+    -5,
+    36
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    1,
+    33,
+    2,
+    39
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    15,
+    33,
+    17,
+    39
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    24,
+    33,
+    25,
+    50
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -8,
+    34,
+    -6,
+    37
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    2,
+    34,
+    4,
+    39
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    13,
+    34,
+    15,
+    40
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    25,
+    34,
+    26,
+    49
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -9,
+    35,
+    -8,
+    47
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    4,
+    35,
+    7,
+    40
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    11,
+    35,
+    13,
+    40
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -11,
+    36,
+    -9,
+    44
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -3,
+    36,
+    1,
+    37
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    7,
+    36,
+    11,
+    40
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    26,
+    36,
+    27,
+    48
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -12,
+    37,
+    -11,
+    42
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -8,
+    37,
+    -7,
+    48
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -1,
+    37,
+    1,
+    38
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    17,
+    37,
+    19,
+    38
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    22,
+    37,
+    24,
+    38
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    27,
+    37,
+    28,
+    47
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    23,
+    38,
+    24,
+    51
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    28,
+    38,
+    29,
+    46
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    3,
+    39,
+    4,
+    40
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    29,
+    39,
+    30,
+    45
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -7,
+    40,
+    -6,
+    49
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    5,
+    40,
+    8,
+    41
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    30,
+    40,
+    31,
+    44
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -6,
+    41,
+    -5,
+    50
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    22,
+    41,
+    23,
+    52
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    31,
+    41,
+    32,
+    43
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -5,
+    43,
+    -4,
+    52
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    21,
+    43,
+    22,
+    53
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -10,
+    44,
+    -9,
+    46
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -4,
+    44,
+    -3,
+    53
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    19,
+    44,
+    21,
+    53
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -3,
+    45,
+    -2,
+    53
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -2,
+    46,
+    -1,
+    53
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    18,
+    46,
+    19,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    -1,
+    47,
+    0,
+    53
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    17,
+    47,
+    18,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    0,
+    48,
+    1,
+    54
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    16,
+    48,
+    17,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    1,
+    49,
+    2,
+    54
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    15,
+    50,
+    16,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    2,
+    51,
+    3,
+    54
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    14,
+    51,
+    15,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    3,
+    53,
+    4,
+    54
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    13,
+    53,
+    14,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    19,
+    53,
+    20,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "rect": [
+    12,
+    54,
+    13,
+    55
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    26,
+    5,
+    27,
+    15
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    25,
+    6,
+    26,
+    15
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    24,
+    8,
+    25,
+    15
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    23,
+    9,
+    24,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    22,
+    10,
+    23,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    36,
+    10,
+    42,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    21,
+    11,
+    22,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    20,
+    12,
+    21,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    42,
+    12,
+    43,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    19,
+    14,
+    20,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    43,
+    14,
+    44,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    24,
+    16,
+    36,
+    25
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    44,
+    16,
+    45,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    45,
+    18,
+    46,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    46,
+    19,
+    47,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    47,
+    21,
+    48,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    48,
+    23,
+    49,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    24,
+    25,
+    34,
+    26
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    24,
+    26,
+    33,
+    33
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    25,
+    33,
+    33,
+    34
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    26,
+    34,
+    33,
+    36
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    27,
+    36,
+    33,
+    37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    28,
+    37,
+    33,
+    38
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    29,
+    38,
+    33,
+    39
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    30,
+    39,
+    33,
+    40
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    31,
+    40,
+    33,
+    41
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "rect": [
+    32,
+    41,
+    33,
+    42
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    47,
+    1,
+    48,
+    21
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    50,
+    1,
+    56,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    45,
+    2,
+    47,
+    18
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    56,
+    2,
+    58,
+    10
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    44,
+    3,
+    45,
+    16
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    49,
+    3,
+    50,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    58,
+    3,
+    59,
+    9
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    43,
+    4,
+    44,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    48,
+    4,
+    49,
+    23
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    42,
+    5,
+    43,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    41,
+    6,
+    42,
+    10
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "rect": [
+    46,
+    18,
+    47,
+    19
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    39,
+    -18,
+    41,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    38,
+    -17,
+    39,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    37,
+    -16,
+    38,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    36,
+    -15,
+    37,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    35,
+    -14,
+    36,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    34,
+    -13,
+    35,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    33,
+    -12,
+    34,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    32,
+    -11,
+    33,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    31,
+    -10,
+    32,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    41,
+    -10,
+    50,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    30,
+    -9,
+    31,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    41,
+    -2,
+    48,
+    1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    41,
+    1,
+    47,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    41,
+    2,
+    45,
+    3
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    42,
+    3,
+    44,
+    4
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    41,
+    4,
+    43,
+    5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "rect": [
+    41,
+    5,
+    42,
+    6
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    17,
+    -30,
+    41,
+    -23
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    18,
+    -23,
+    38,
+    -22
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    18,
+    -22,
+    37,
+    -15
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    37,
+    -19,
+    38,
+    -16
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    38,
+    -18,
+    39,
+    -17
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    19,
+    -15,
+    36,
+    -14
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    19,
+    -14,
+    35,
+    -13
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    20,
+    -13,
+    26,
+    -12
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    31,
+    -13,
+    34,
+    -12
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    21,
+    -12,
+    26,
+    -10
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    31,
+    -12,
+    33,
+    -11
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    31,
+    -11,
+    32,
+    -10
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    22,
+    -10,
+    26,
+    -8
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    30,
+    -10,
+    31,
+    -9
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "rect": [
+    23,
+    -8,
+    26,
+    -7
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "site": "A"
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    10,
+    -43,
+    26,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    27,
+    -43,
+    39,
+    -35
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    9,
+    -42,
+    10,
+    -38
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    26,
+    -42,
+    27,
+    -36
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    11,
+    -37,
+    13,
+    -36
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    12,
+    -36,
+    13,
+    -35
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    32,
+    -35,
+    37,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    31,
+    -34,
+    32,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    37,
+    -34,
+    38,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    30,
+    -33,
+    31,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    38,
+    -33,
+    39,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    16,
+    -32,
+    30,
+    -31
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    39,
+    -32,
+    41,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "rect": [
+    17,
+    -31,
+    30,
+    -30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    8,
+    -40,
+    9,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    6,
+    -39,
+    8,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    9,
+    -38,
+    10,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    10,
+    -37,
+    11,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    8,
+    -36,
+    9,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    11,
+    -36,
+    12,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    12,
+    -35,
+    13,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    15,
+    -32,
+    16,
+    -16
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    13,
+    -31,
+    14,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    16,
+    -31,
+    17,
+    -22
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    14,
+    -30,
+    15,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    5,
+    -25,
+    12,
+    -15
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    14,
+    -25,
+    15,
+    -16
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    12,
+    -23,
+    14,
+    -16
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "rect": [
+    16,
+    -19,
+    18,
+    -16
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    12,
+    -16,
+    18,
+    -6
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    5,
+    -15,
+    12,
+    -13
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    18,
+    -15,
+    19,
+    -7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    10,
+    -13,
+    12,
+    -6
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    19,
+    -13,
+    20,
+    -7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    9,
+    -12,
+    10,
+    -8
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    20,
+    -12,
+    21,
+    -7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    21,
+    -10,
+    22,
+    -7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    22,
+    -8,
+    23,
+    -7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "rect": [
+    11,
+    -6,
+    16,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    6,
+    -6,
+    11,
+    -1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    11,
+    -5,
+    15,
+    -4
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    11,
+    -4,
+    14,
+    -3
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    11,
+    -3,
+    13,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    11,
+    -2,
+    12,
+    -1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    6,
+    -1,
+    10,
+    0
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    6,
+    0,
+    9,
+    1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    7,
+    1,
+    8,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    -3,
+    4,
+    5,
+    5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    -2,
+    5,
+    3,
+    6
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "rect": [
+    0,
+    6,
+    2,
+    7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    15,
+    -5,
+    16,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    14,
+    -4,
+    15,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    13,
+    -3,
+    14,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    12,
+    -2,
+    13,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    10,
+    -1,
+    12,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    9,
+    0,
+    10,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    8,
+    1,
+    9,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    5,
+    4,
+    10,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    21,
+    4,
+    27,
+    5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    3,
+    5,
+    5,
+    9
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    21,
+    5,
+    26,
+    6
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    2,
+    6,
+    3,
+    8
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    16,
+    6,
+    25,
+    8
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    16,
+    8,
+    24,
+    9
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    4,
+    9,
+    5,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    16,
+    9,
+    23,
+    10
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    16,
+    10,
+    22,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    19,
+    11,
+    21,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "rect": [
+    19,
+    12,
+    20,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -5,
+    5,
+    -2,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -2,
+    6,
+    0,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    0,
+    7,
+    2,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    2,
+    8,
+    3,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    3,
+    9,
+    4,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    0,
+    11,
+    1,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -11,
+    16,
+    -5,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -11,
+    20,
+    -10,
+    36
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -7,
+    23,
+    -3,
+    32
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -10,
+    24,
+    -7,
+    34
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -7,
+    32,
+    -5,
+    33
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -7,
+    33,
+    -6,
+    34
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -10,
+    34,
+    -8,
+    35
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "rect": [
+    -10,
+    35,
+    -9,
+    36
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -21,
+    -9,
+    -8,
+    -3
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -8,
+    -8,
+    -7,
+    -2
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -7,
+    -7,
+    -6,
+    -3
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -20,
+    -3,
+    -8,
+    -2
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -19,
+    -2,
+    -8,
+    -1
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -18,
+    -1,
+    -9,
+    0
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -17,
+    0,
+    -16,
+    1
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "rect": [
+    -4,
+    4,
+    -3,
+    5
+   ],
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -17,
+    11,
+    -16,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -20,
+    12,
+    -17,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -22,
+    13,
+    -20,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -25,
+    14,
+    -22,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -20,
+    14,
+    -18,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -18,
+    16,
+    -11,
+    20
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -14,
+    20,
+    -11,
+    31
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -28,
+    24,
+    -14,
+    28
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -27,
+    28,
+    -14,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "rect": [
+    -13,
+    31,
+    -11,
+    37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -22,
+    -3,
+    -20,
+    13
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -23,
+    -2,
+    -22,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -20,
+    -2,
+    -19,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -24,
+    -1,
+    -23,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -19,
+    -1,
+    -18,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -25,
+    0,
+    -24,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -18,
+    0,
+    -17,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -17,
+    1,
+    -16,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -29,
+    5,
+    -25,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -30,
+    9,
+    -29,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -35,
+    10,
+    -30,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -34,
+    11,
+    -30,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -33,
+    12,
+    -30,
+    13
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "rect": [
+    -32,
+    13,
+    -30,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -52,
+    -2,
+    -50,
+    17
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -54,
+    -1,
+    -52,
+    13
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -50,
+    -1,
+    -48,
+    16
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -48,
+    10,
+    -40,
+    11
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -48,
+    11,
+    -41,
+    12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -48,
+    12,
+    -43,
+    13
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -48,
+    13,
+    -45,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -54,
+    14,
+    -52,
+    18
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "rect": [
+    -48,
+    14,
+    -47,
+    15
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -40,
+    10,
+    -35,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -41,
+    11,
+    -40,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -35,
+    11,
+    -34,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -43,
+    12,
+    -41,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -34,
+    12,
+    -33,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -45,
+    13,
+    -43,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -33,
+    13,
+    -32,
+    14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -47,
+    14,
+    -45,
+    29
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -40,
+    14,
+    -36,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -48,
+    15,
+    -47,
+    28
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -50,
+    16,
+    -48,
+    26
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -52,
+    17,
+    -50,
+    24
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -54,
+    18,
+    -52,
+    22
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -36,
+    20,
+    -34,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -53,
+    22,
+    -52,
+    23
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -51,
+    24,
+    -50,
+    25
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -34,
+    24,
+    -28,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -49,
+    26,
+    -48,
+    27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -28,
+    28,
+    -27,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "rect": [
+    -46,
+    29,
+    -45,
+    30
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -34,
+    -17,
+    -29,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -36,
+    -16,
+    -34,
+    -8
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -23,
+    -9,
+    -21,
+    -3
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -39,
+    -8,
+    -38,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -29,
+    -7,
+    -23,
+    -3
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -35,
+    -6,
+    -34,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -36,
+    -5,
+    -35,
+    2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -29,
+    -3,
+    -28,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -25,
+    -3,
+    -22,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -25,
+    -2,
+    -23,
+    -1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "rect": [
+    -25,
+    -1,
+    -24,
+    0
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -47,
+    -19,
+    -42,
+    -4
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -48,
+    -18,
+    -47,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -42,
+    -18,
+    -40,
+    -3
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -50,
+    -17,
+    -48,
+    -12
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -40,
+    -17,
+    -38,
+    -14
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -40,
+    -14,
+    -39,
+    -13
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -40,
+    -12,
+    -38,
+    -8
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -52,
+    -10,
+    -48,
+    -7
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -40,
+    -8,
+    -39,
+    -4
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -51,
+    -7,
+    -48,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -46,
+    -4,
+    -42,
+    -3
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "rect": [
+    -50,
+    -2,
+    -48,
+    -1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_tp",
+   "name": "B 传送门（B Teleporter）",
+   "pal": "b",
+   "rect": [
+    -58,
+    -10,
+    -52,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_tp",
+   "name": "B 传送门（B Teleporter）",
+   "pal": "b",
+   "rect": [
+    -59,
+    -8,
+    -58,
+    -5
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_tp",
+   "name": "B 传送门（B Teleporter）",
+   "pal": "b",
+   "rect": [
+    -52,
+    -7,
+    -51,
+    -2
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_tp",
+   "name": "B 传送门（B Teleporter）",
+   "pal": "b",
+   "rect": [
+    -54,
+    -2,
+    -52,
+    -1
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -49,
+    -35,
+    -48,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -58,
+    -33,
+    -49,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -48,
+    -33,
+    -47,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -47,
+    -28,
+    -46,
+    -27
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -58,
+    -27,
+    -52,
+    -19
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -52,
+    -24,
+    -46,
+    -19
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -46,
+    -23,
+    -45,
+    -19
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -50,
+    -19,
+    -47,
+    -18
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "rect": [
+    -50,
+    -18,
+    -48,
+    -17
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -29,
+    -36,
+    -27,
+    -24
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -37,
+    -35,
+    -29,
+    -17
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -45,
+    -34,
+    -37,
+    -19
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -47,
+    -33,
+    -45,
+    -28
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -27,
+    -31,
+    -25,
+    -25
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -27,
+    -25,
+    -26,
+    -24
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -46,
+    -24,
+    -45,
+    -23
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -42,
+    -19,
+    -37,
+    -18
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -40,
+    -18,
+    -37,
+    -17
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "rect": [
+    -38,
+    -17,
+    -34,
+    -16
+   ],
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "site": "B"
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -49,
+    -43,
+    -26,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -24,
+    -43,
+    -19,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -26,
+    -42,
+    -24,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -19,
+    -42,
+    -18,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -18,
+    -39,
+    -17,
+    -37
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -49,
+    -37,
+    -27,
+    -36
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -49,
+    -36,
+    -29,
+    -35
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -48,
+    -35,
+    -37,
+    -34
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "rect": [
+    -48,
+    -34,
+    -45,
+    -33
+   ],
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690
+  }
+ ],
+ "zoneGroups": [
+  {
+   "id": "att_spawn",
+   "name": "进攻方出生点",
+   "pal": "spawn",
+   "floor": "cobble",
+   "floorTint": 14272680,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     -3,
+     53,
+     0,
+     54
+    ],
+    [
+     -2,
+     54,
+     4,
+     55
+    ],
+    [
+     -1,
+     55,
+     6,
+     56
+    ],
+    [
+     11,
+     55,
+     19,
+     56
+    ],
+    [
+     0,
+     56,
+     7,
+     63
+    ],
+    [
+     8,
+     56,
+     18,
+     57
+    ],
+    [
+     7,
+     57,
+     17,
+     64
+    ],
+    [
+     1,
+     63,
+     7,
+     65
+    ],
+    [
+     7,
+     64,
+     16,
+     66
+    ],
+    [
+     2,
+     65,
+     7,
+     66
+    ],
+    [
+     4,
+     66,
+     15,
+     67
+    ],
+    [
+     5,
+     67,
+     14,
+     68
+    ],
+    [
+     4,
+     68,
+     13,
+     70
+    ],
+    [
+     4,
+     70,
+     12,
+     71
+    ]
+   ],
+   "bbox": [
+    -3,
+    53,
+    19,
+    71
+   ],
+   "area": 234
+  },
+  {
+   "id": "def_spawn",
+   "name": "防守方出生点",
+   "pal": "ct",
+   "floor": "stone",
+   "floorTint": 13351316,
+   "wall": 10122832,
+   "accent": 4165514,
+   "rects": [
+    [
+     -7,
+     -68,
+     2,
+     -45
+    ],
+    [
+     -8,
+     -66,
+     -7,
+     -41
+    ],
+    [
+     2,
+     -66,
+     3,
+     -42
+    ],
+    [
+     -9,
+     -63,
+     -8,
+     -40
+    ],
+    [
+     3,
+     -63,
+     4,
+     -41
+    ],
+    [
+     -10,
+     -61,
+     -9,
+     -39
+    ],
+    [
+     4,
+     -61,
+     5,
+     -40
+    ],
+    [
+     5,
+     -59,
+     6,
+     -39
+    ],
+    [
+     -11,
+     -58,
+     -10,
+     -38
+    ],
+    [
+     -12,
+     -55,
+     -11,
+     -37
+    ],
+    [
+     6,
+     -54,
+     7,
+     -39
+    ],
+    [
+     -7,
+     -45,
+     -5,
+     -44
+    ],
+    [
+     1,
+     -45,
+     2,
+     -44
+    ],
+    [
+     -7,
+     -44,
+     -6,
+     -43
+    ],
+    [
+     -19,
+     -43,
+     -12,
+     -42
+    ],
+    [
+     7,
+     -43,
+     10,
+     -42
+    ],
+    [
+     -18,
+     -42,
+     -12,
+     -39
+    ],
+    [
+     7,
+     -42,
+     9,
+     -40
+    ],
+    [
+     7,
+     -40,
+     8,
+     -39
+    ],
+    [
+     -17,
+     -39,
+     -12,
+     -37
+    ]
+   ],
+   "bbox": [
+    -19,
+    -68,
+    10,
+    -37
+   ],
+   "area": 464
+  },
+  {
+   "id": "att_cave",
+   "name": "进攻方洞穴（Attacker Cave）",
+   "pal": "mid",
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     -5,
+     32,
+     1,
+     36
+    ],
+    [
+     17,
+     32,
+     24,
+     37
+    ],
+    [
+     -6,
+     33,
+     -5,
+     36
+    ],
+    [
+     1,
+     33,
+     2,
+     39
+    ],
+    [
+     15,
+     33,
+     17,
+     39
+    ],
+    [
+     24,
+     33,
+     25,
+     50
+    ],
+    [
+     -8,
+     34,
+     -6,
+     37
+    ],
+    [
+     2,
+     34,
+     4,
+     39
+    ],
+    [
+     13,
+     34,
+     15,
+     40
+    ],
+    [
+     25,
+     34,
+     26,
+     49
+    ],
+    [
+     -9,
+     35,
+     -8,
+     47
+    ],
+    [
+     4,
+     35,
+     7,
+     40
+    ],
+    [
+     11,
+     35,
+     13,
+     40
+    ],
+    [
+     -11,
+     36,
+     -9,
+     44
+    ],
+    [
+     -3,
+     36,
+     1,
+     37
+    ],
+    [
+     7,
+     36,
+     11,
+     40
+    ],
+    [
+     26,
+     36,
+     27,
+     48
+    ],
+    [
+     -12,
+     37,
+     -11,
+     42
+    ],
+    [
+     -8,
+     37,
+     -7,
+     48
+    ],
+    [
+     -1,
+     37,
+     1,
+     38
+    ],
+    [
+     17,
+     37,
+     19,
+     38
+    ],
+    [
+     22,
+     37,
+     24,
+     38
+    ],
+    [
+     27,
+     37,
+     28,
+     47
+    ],
+    [
+     23,
+     38,
+     24,
+     51
+    ],
+    [
+     28,
+     38,
+     29,
+     46
+    ],
+    [
+     3,
+     39,
+     4,
+     40
+    ],
+    [
+     29,
+     39,
+     30,
+     45
+    ],
+    [
+     -7,
+     40,
+     -6,
+     49
+    ],
+    [
+     5,
+     40,
+     8,
+     41
+    ],
+    [
+     30,
+     40,
+     31,
+     44
+    ],
+    [
+     -6,
+     41,
+     -5,
+     50
+    ],
+    [
+     22,
+     41,
+     23,
+     52
+    ],
+    [
+     31,
+     41,
+     32,
+     43
+    ],
+    [
+     -5,
+     43,
+     -4,
+     52
+    ],
+    [
+     21,
+     43,
+     22,
+     53
+    ],
+    [
+     -10,
+     44,
+     -9,
+     46
+    ],
+    [
+     -4,
+     44,
+     -3,
+     53
+    ],
+    [
+     19,
+     44,
+     21,
+     53
+    ],
+    [
+     -3,
+     45,
+     -2,
+     53
+    ],
+    [
+     -2,
+     46,
+     -1,
+     53
+    ],
+    [
+     18,
+     46,
+     19,
+     55
+    ],
+    [
+     -1,
+     47,
+     0,
+     53
+    ],
+    [
+     17,
+     47,
+     18,
+     55
+    ],
+    [
+     0,
+     48,
+     1,
+     54
+    ],
+    [
+     16,
+     48,
+     17,
+     55
+    ],
+    [
+     1,
+     49,
+     2,
+     54
+    ],
+    [
+     15,
+     50,
+     16,
+     55
+    ],
+    [
+     2,
+     51,
+     3,
+     54
+    ],
+    [
+     14,
+     51,
+     15,
+     55
+    ],
+    [
+     3,
+     53,
+     4,
+     54
+    ],
+    [
+     13,
+     53,
+     14,
+     55
+    ],
+    [
+     19,
+     53,
+     20,
+     55
+    ],
+    [
+     12,
+     54,
+     13,
+     55
+    ]
+   ],
+   "bbox": [
+    -12,
+    32,
+    32,
+    55
+   ],
+   "area": 445
+  },
+  {
+   "id": "a_lobby",
+   "name": "A 大厅（A Lobby）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     26,
+     5,
+     27,
+     15
+    ],
+    [
+     25,
+     6,
+     26,
+     15
+    ],
+    [
+     24,
+     8,
+     25,
+     15
+    ],
+    [
+     23,
+     9,
+     24,
+     24
+    ],
+    [
+     22,
+     10,
+     23,
+     24
+    ],
+    [
+     36,
+     10,
+     42,
+     24
+    ],
+    [
+     21,
+     11,
+     22,
+     24
+    ],
+    [
+     20,
+     12,
+     21,
+     24
+    ],
+    [
+     42,
+     12,
+     43,
+     24
+    ],
+    [
+     19,
+     14,
+     20,
+     24
+    ],
+    [
+     43,
+     14,
+     44,
+     24
+    ],
+    [
+     24,
+     16,
+     36,
+     25
+    ],
+    [
+     44,
+     16,
+     45,
+     24
+    ],
+    [
+     45,
+     18,
+     46,
+     24
+    ],
+    [
+     46,
+     19,
+     47,
+     24
+    ],
+    [
+     47,
+     21,
+     48,
+     24
+    ],
+    [
+     48,
+     23,
+     49,
+     24
+    ],
+    [
+     24,
+     25,
+     34,
+     26
+    ],
+    [
+     24,
+     26,
+     33,
+     33
+    ],
+    [
+     25,
+     33,
+     33,
+     34
+    ],
+    [
+     26,
+     34,
+     33,
+     36
+    ],
+    [
+     27,
+     36,
+     33,
+     37
+    ],
+    [
+     28,
+     37,
+     33,
+     38
+    ],
+    [
+     29,
+     38,
+     33,
+     39
+    ],
+    [
+     30,
+     39,
+     33,
+     40
+    ],
+    [
+     31,
+     40,
+     33,
+     41
+    ],
+    [
+     32,
+     41,
+     33,
+     42
+    ]
+   ],
+   "bbox": [
+    19,
+    5,
+    49,
+    42
+   ],
+   "area": 443
+  },
+  {
+   "id": "a_exit",
+   "name": "A 出口（A Exit）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     47,
+     1,
+     48,
+     21
+    ],
+    [
+     50,
+     1,
+     56,
+     11
+    ],
+    [
+     45,
+     2,
+     47,
+     18
+    ],
+    [
+     56,
+     2,
+     58,
+     10
+    ],
+    [
+     44,
+     3,
+     45,
+     16
+    ],
+    [
+     49,
+     3,
+     50,
+     24
+    ],
+    [
+     58,
+     3,
+     59,
+     9
+    ],
+    [
+     43,
+     4,
+     44,
+     14
+    ],
+    [
+     48,
+     4,
+     49,
+     23
+    ],
+    [
+     42,
+     5,
+     43,
+     12
+    ],
+    [
+     41,
+     6,
+     42,
+     10
+    ],
+    [
+     46,
+     18,
+     47,
+     19
+    ]
+   ],
+   "bbox": [
+    41,
+    1,
+    59,
+    24
+   ],
+   "area": 209
+  },
+  {
+   "id": "a_bath",
+   "name": "A 浴室（A Bath）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     39,
+     -18,
+     41,
+     -5
+    ],
+    [
+     38,
+     -17,
+     39,
+     -5
+    ],
+    [
+     37,
+     -16,
+     38,
+     -5
+    ],
+    [
+     36,
+     -15,
+     37,
+     -5
+    ],
+    [
+     35,
+     -14,
+     36,
+     -5
+    ],
+    [
+     34,
+     -13,
+     35,
+     -5
+    ],
+    [
+     33,
+     -12,
+     34,
+     -5
+    ],
+    [
+     32,
+     -11,
+     33,
+     -5
+    ],
+    [
+     31,
+     -10,
+     32,
+     -5
+    ],
+    [
+     41,
+     -10,
+     50,
+     -2
+    ],
+    [
+     30,
+     -9,
+     31,
+     -5
+    ],
+    [
+     41,
+     -2,
+     48,
+     1
+    ],
+    [
+     41,
+     1,
+     47,
+     2
+    ],
+    [
+     41,
+     2,
+     45,
+     3
+    ],
+    [
+     42,
+     3,
+     44,
+     4
+    ],
+    [
+     41,
+     4,
+     43,
+     5
+    ],
+    [
+     41,
+     5,
+     42,
+     6
+    ]
+   ],
+   "bbox": [
+    30,
+    -18,
+    50,
+    6
+   ],
+   "area": 206
+  },
+  {
+   "id": "a_site",
+   "name": "A 点（A Site）",
+   "pal": "site",
+   "site": "A",
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 4165514,
+   "rects": [
+    [
+     17,
+     -30,
+     41,
+     -23
+    ],
+    [
+     18,
+     -23,
+     38,
+     -22
+    ],
+    [
+     18,
+     -22,
+     37,
+     -15
+    ],
+    [
+     37,
+     -19,
+     38,
+     -16
+    ],
+    [
+     38,
+     -18,
+     39,
+     -17
+    ],
+    [
+     19,
+     -15,
+     36,
+     -14
+    ],
+    [
+     19,
+     -14,
+     35,
+     -13
+    ],
+    [
+     20,
+     -13,
+     26,
+     -12
+    ],
+    [
+     31,
+     -13,
+     34,
+     -12
+    ],
+    [
+     21,
+     -12,
+     26,
+     -10
+    ],
+    [
+     31,
+     -12,
+     33,
+     -11
+    ],
+    [
+     31,
+     -11,
+     32,
+     -10
+    ],
+    [
+     22,
+     -10,
+     26,
+     -8
+    ],
+    [
+     30,
+     -10,
+     31,
+     -9
+    ],
+    [
+     23,
+     -8,
+     26,
+     -7
+    ]
+   ],
+   "bbox": [
+    17,
+    -30,
+    41,
+    -7
+   ],
+   "area": 392
+  },
+  {
+   "id": "a_tower",
+   "name": "A 塔楼（A Tower）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     10,
+     -43,
+     26,
+     -37
+    ],
+    [
+     27,
+     -43,
+     39,
+     -35
+    ],
+    [
+     9,
+     -42,
+     10,
+     -38
+    ],
+    [
+     26,
+     -42,
+     27,
+     -36
+    ],
+    [
+     11,
+     -37,
+     13,
+     -36
+    ],
+    [
+     12,
+     -36,
+     13,
+     -35
+    ],
+    [
+     32,
+     -35,
+     37,
+     -30
+    ],
+    [
+     31,
+     -34,
+     32,
+     -30
+    ],
+    [
+     37,
+     -34,
+     38,
+     -30
+    ],
+    [
+     30,
+     -33,
+     31,
+     -30
+    ],
+    [
+     38,
+     -33,
+     39,
+     -30
+    ],
+    [
+     16,
+     -32,
+     30,
+     -31
+    ],
+    [
+     39,
+     -32,
+     41,
+     -30
+    ],
+    [
+     17,
+     -31,
+     30,
+     -30
+    ]
+   ],
+   "bbox": [
+    9,
+    -43,
+    41,
+    -30
+   ],
+   "area": 275
+  },
+  {
+   "id": "a_lamps",
+   "name": "A 灯区（A Lamps）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     8,
+     -40,
+     9,
+     -37
+    ],
+    [
+     6,
+     -39,
+     8,
+     -37
+    ],
+    [
+     9,
+     -38,
+     10,
+     -27
+    ],
+    [
+     10,
+     -37,
+     11,
+     -27
+    ],
+    [
+     8,
+     -36,
+     9,
+     -27
+    ],
+    [
+     11,
+     -36,
+     12,
+     -27
+    ],
+    [
+     12,
+     -35,
+     13,
+     -27
+    ],
+    [
+     15,
+     -32,
+     16,
+     -16
+    ],
+    [
+     13,
+     -31,
+     14,
+     -27
+    ],
+    [
+     16,
+     -31,
+     17,
+     -22
+    ],
+    [
+     14,
+     -30,
+     15,
+     -27
+    ],
+    [
+     5,
+     -25,
+     12,
+     -15
+    ],
+    [
+     14,
+     -25,
+     15,
+     -16
+    ],
+    [
+     12,
+     -23,
+     14,
+     -16
+    ],
+    [
+     16,
+     -19,
+     18,
+     -16
+    ]
+   ],
+   "bbox": [
+    5,
+    -40,
+    18,
+    -15
+   ],
+   "area": 185
+  },
+  {
+   "id": "a_tp",
+   "name": "A 传送门（A Teleporter）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     12,
+     -16,
+     18,
+     -6
+    ],
+    [
+     5,
+     -15,
+     12,
+     -13
+    ],
+    [
+     18,
+     -15,
+     19,
+     -7
+    ],
+    [
+     10,
+     -13,
+     12,
+     -6
+    ],
+    [
+     19,
+     -13,
+     20,
+     -7
+    ],
+    [
+     9,
+     -12,
+     10,
+     -8
+    ],
+    [
+     20,
+     -12,
+     21,
+     -7
+    ],
+    [
+     21,
+     -10,
+     22,
+     -7
+    ],
+    [
+     22,
+     -8,
+     23,
+     -7
+    ],
+    [
+     11,
+     -6,
+     16,
+     -5
+    ]
+   ],
+   "bbox": [
+    5,
+    -16,
+    23,
+    -5
+   ],
+   "area": 120
+  },
+  {
+   "id": "a_cubby",
+   "name": "A 凹室（A Cubby）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     6,
+     -6,
+     11,
+     -1
+    ],
+    [
+     11,
+     -5,
+     15,
+     -4
+    ],
+    [
+     11,
+     -4,
+     14,
+     -3
+    ],
+    [
+     11,
+     -3,
+     13,
+     -2
+    ],
+    [
+     11,
+     -2,
+     12,
+     -1
+    ],
+    [
+     6,
+     -1,
+     10,
+     0
+    ],
+    [
+     6,
+     0,
+     9,
+     1
+    ],
+    [
+     7,
+     1,
+     8,
+     2
+    ],
+    [
+     -3,
+     4,
+     5,
+     5
+    ],
+    [
+     -2,
+     5,
+     3,
+     6
+    ],
+    [
+     0,
+     6,
+     2,
+     7
+    ]
+   ],
+   "bbox": [
+    -3,
+    -6,
+    15,
+    7
+   ],
+   "area": 58
+  },
+  {
+   "id": "a_short",
+   "name": "A 小道（A Short）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     15,
+     -5,
+     16,
+     11
+    ],
+    [
+     14,
+     -4,
+     15,
+     11
+    ],
+    [
+     13,
+     -3,
+     14,
+     11
+    ],
+    [
+     12,
+     -2,
+     13,
+     11
+    ],
+    [
+     10,
+     -1,
+     12,
+     11
+    ],
+    [
+     9,
+     0,
+     10,
+     2
+    ],
+    [
+     8,
+     1,
+     9,
+     2
+    ],
+    [
+     5,
+     4,
+     10,
+     11
+    ],
+    [
+     21,
+     4,
+     27,
+     5
+    ],
+    [
+     3,
+     5,
+     5,
+     9
+    ],
+    [
+     21,
+     5,
+     26,
+     6
+    ],
+    [
+     2,
+     6,
+     3,
+     8
+    ],
+    [
+     16,
+     6,
+     25,
+     8
+    ],
+    [
+     16,
+     8,
+     24,
+     9
+    ],
+    [
+     4,
+     9,
+     5,
+     11
+    ],
+    [
+     16,
+     9,
+     23,
+     10
+    ],
+    [
+     16,
+     10,
+     22,
+     11
+    ],
+    [
+     19,
+     11,
+     21,
+     12
+    ],
+    [
+     19,
+     12,
+     20,
+     14
+    ]
+   ],
+   "bbox": [
+    2,
+    -5,
+    27,
+    14
+   ],
+   "area": 186
+  },
+  {
+   "id": "a_link",
+   "name": "A 连接（A Link）",
+   "pal": "a",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     -5,
+     5,
+     -2,
+     20
+    ],
+    [
+     -2,
+     6,
+     0,
+     20
+    ],
+    [
+     0,
+     7,
+     2,
+     11
+    ],
+    [
+     2,
+     8,
+     3,
+     11
+    ],
+    [
+     3,
+     9,
+     4,
+     11
+    ],
+    [
+     0,
+     11,
+     1,
+     12
+    ],
+    [
+     -11,
+     16,
+     -5,
+     20
+    ],
+    [
+     -11,
+     20,
+     -10,
+     36
+    ],
+    [
+     -7,
+     23,
+     -3,
+     32
+    ],
+    [
+     -10,
+     24,
+     -7,
+     34
+    ],
+    [
+     -7,
+     32,
+     -5,
+     33
+    ],
+    [
+     -7,
+     33,
+     -6,
+     34
+    ],
+    [
+     -10,
+     34,
+     -8,
+     35
+    ],
+    [
+     -10,
+     35,
+     -9,
+     36
+    ]
+   ],
+   "bbox": [
+    -11,
+    5,
+    4,
+    36
+   ],
+   "area": 199
+  },
+  {
+   "id": "b_exit",
+   "name": "B 出口（B Exit）",
+   "pal": "mid",
+   "floor": "cobble",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 4165514,
+   "rects": [
+    [
+     -21,
+     -9,
+     -8,
+     -3
+    ],
+    [
+     -8,
+     -8,
+     -7,
+     -2
+    ],
+    [
+     -7,
+     -7,
+     -6,
+     -3
+    ],
+    [
+     -20,
+     -3,
+     -8,
+     -2
+    ],
+    [
+     -19,
+     -2,
+     -8,
+     -1
+    ],
+    [
+     -18,
+     -1,
+     -9,
+     0
+    ],
+    [
+     -17,
+     0,
+     -16,
+     1
+    ],
+    [
+     -4,
+     4,
+     -3,
+     5
+    ]
+   ],
+   "bbox": [
+    -21,
+    -9,
+    -3,
+    5
+   ],
+   "area": 122
+  },
+  {
+   "id": "b_link",
+   "name": "B 连接（B Link）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -17,
+     11,
+     -16,
+     14
+    ],
+    [
+     -20,
+     12,
+     -17,
+     14
+    ],
+    [
+     -22,
+     13,
+     -20,
+     20
+    ],
+    [
+     -25,
+     14,
+     -22,
+     20
+    ],
+    [
+     -20,
+     14,
+     -18,
+     20
+    ],
+    [
+     -18,
+     16,
+     -11,
+     20
+    ],
+    [
+     -14,
+     20,
+     -11,
+     31
+    ],
+    [
+     -28,
+     24,
+     -14,
+     28
+    ],
+    [
+     -27,
+     28,
+     -14,
+     30
+    ],
+    [
+     -13,
+     31,
+     -11,
+     37
+    ]
+   ],
+   "bbox": [
+    -28,
+    11,
+    -11,
+    37
+   ],
+   "area": 208
+  },
+  {
+   "id": "b_short",
+   "name": "B 小道（B Short）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -22,
+     -3,
+     -20,
+     13
+    ],
+    [
+     -23,
+     -2,
+     -22,
+     14
+    ],
+    [
+     -20,
+     -2,
+     -19,
+     12
+    ],
+    [
+     -24,
+     -1,
+     -23,
+     14
+    ],
+    [
+     -19,
+     -1,
+     -18,
+     12
+    ],
+    [
+     -25,
+     0,
+     -24,
+     14
+    ],
+    [
+     -18,
+     0,
+     -17,
+     12
+    ],
+    [
+     -17,
+     1,
+     -16,
+     11
+    ],
+    [
+     -29,
+     5,
+     -25,
+     14
+    ],
+    [
+     -30,
+     9,
+     -29,
+     14
+    ],
+    [
+     -35,
+     10,
+     -30,
+     11
+    ],
+    [
+     -34,
+     11,
+     -30,
+     12
+    ],
+    [
+     -33,
+     12,
+     -30,
+     13
+    ],
+    [
+     -32,
+     13,
+     -30,
+     14
+    ]
+   ],
+   "bbox": [
+    -35,
+    -3,
+    -16,
+    14
+   ],
+   "area": 181
+  },
+  {
+   "id": "b_long",
+   "name": "B 长道（B Long）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -52,
+     -2,
+     -50,
+     17
+    ],
+    [
+     -54,
+     -1,
+     -52,
+     13
+    ],
+    [
+     -50,
+     -1,
+     -48,
+     16
+    ],
+    [
+     -48,
+     10,
+     -40,
+     11
+    ],
+    [
+     -48,
+     11,
+     -41,
+     12
+    ],
+    [
+     -48,
+     12,
+     -43,
+     13
+    ],
+    [
+     -48,
+     13,
+     -45,
+     14
+    ],
+    [
+     -54,
+     14,
+     -52,
+     18
+    ],
+    [
+     -48,
+     14,
+     -47,
+     15
+    ]
+   ],
+   "bbox": [
+    -54,
+    -2,
+    -40,
+    18
+   ],
+   "area": 132
+  },
+  {
+   "id": "b_fountain",
+   "name": "B 喷泉（B Fountain）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -40,
+     10,
+     -35,
+     14
+    ],
+    [
+     -41,
+     11,
+     -40,
+     30
+    ],
+    [
+     -35,
+     11,
+     -34,
+     14
+    ],
+    [
+     -43,
+     12,
+     -41,
+     30
+    ],
+    [
+     -34,
+     12,
+     -33,
+     14
+    ],
+    [
+     -45,
+     13,
+     -43,
+     30
+    ],
+    [
+     -33,
+     13,
+     -32,
+     14
+    ],
+    [
+     -47,
+     14,
+     -45,
+     29
+    ],
+    [
+     -40,
+     14,
+     -36,
+     30
+    ],
+    [
+     -48,
+     15,
+     -47,
+     28
+    ],
+    [
+     -50,
+     16,
+     -48,
+     26
+    ],
+    [
+     -52,
+     17,
+     -50,
+     24
+    ],
+    [
+     -54,
+     18,
+     -52,
+     22
+    ],
+    [
+     -36,
+     20,
+     -34,
+     30
+    ],
+    [
+     -53,
+     22,
+     -52,
+     23
+    ],
+    [
+     -51,
+     24,
+     -50,
+     25
+    ],
+    [
+     -34,
+     24,
+     -28,
+     30
+    ],
+    [
+     -49,
+     26,
+     -48,
+     27
+    ],
+    [
+     -28,
+     28,
+     -27,
+     30
+    ],
+    [
+     -46,
+     29,
+     -45,
+     30
+    ]
+   ],
+   "bbox": [
+    -54,
+    10,
+    -27,
+    30
+   ],
+   "area": 326
+  },
+  {
+   "id": "b_window",
+   "name": "B 窗（B Window）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -34,
+     -17,
+     -29,
+     2
+    ],
+    [
+     -36,
+     -16,
+     -34,
+     -8
+    ],
+    [
+     -23,
+     -9,
+     -21,
+     -3
+    ],
+    [
+     -39,
+     -8,
+     -38,
+     -5
+    ],
+    [
+     -29,
+     -7,
+     -23,
+     -3
+    ],
+    [
+     -35,
+     -6,
+     -34,
+     2
+    ],
+    [
+     -36,
+     -5,
+     -35,
+     2
+    ],
+    [
+     -29,
+     -3,
+     -28,
+     -2
+    ],
+    [
+     -25,
+     -3,
+     -22,
+     -2
+    ],
+    [
+     -25,
+     -2,
+     -23,
+     -1
+    ],
+    [
+     -25,
+     -1,
+     -24,
+     0
+    ]
+   ],
+   "bbox": [
+    -39,
+    -17,
+    -21,
+    2
+   ],
+   "area": 172
+  },
+  {
+   "id": "b_garden",
+   "name": "B 花园（B Garden）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -47,
+     -19,
+     -42,
+     -4
+    ],
+    [
+     -48,
+     -18,
+     -47,
+     -5
+    ],
+    [
+     -42,
+     -18,
+     -40,
+     -3
+    ],
+    [
+     -50,
+     -17,
+     -48,
+     -12
+    ],
+    [
+     -40,
+     -17,
+     -38,
+     -14
+    ],
+    [
+     -40,
+     -14,
+     -39,
+     -13
+    ],
+    [
+     -40,
+     -12,
+     -38,
+     -8
+    ],
+    [
+     -52,
+     -10,
+     -48,
+     -7
+    ],
+    [
+     -40,
+     -8,
+     -39,
+     -4
+    ],
+    [
+     -51,
+     -7,
+     -48,
+     -2
+    ],
+    [
+     -46,
+     -4,
+     -42,
+     -3
+    ],
+    [
+     -50,
+     -2,
+     -48,
+     -1
+    ]
+   ],
+   "bbox": [
+    -52,
+    -19,
+    -38,
+    -1
+   ],
+   "area": 180
+  },
+  {
+   "id": "b_tp",
+   "name": "B 传送门（B Teleporter）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -58,
+     -10,
+     -52,
+     -2
+    ],
+    [
+     -59,
+     -8,
+     -58,
+     -5
+    ],
+    [
+     -52,
+     -7,
+     -51,
+     -2
+    ],
+    [
+     -54,
+     -2,
+     -52,
+     -1
+    ]
+   ],
+   "bbox": [
+    -59,
+    -10,
+    -51,
+    -1
+   ],
+   "area": 58
+  },
+  {
+   "id": "b_elbow",
+   "name": "B 肘部（B Elbow）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -49,
+     -35,
+     -48,
+     -27
+    ],
+    [
+     -58,
+     -33,
+     -49,
+     -27
+    ],
+    [
+     -48,
+     -33,
+     -47,
+     -27
+    ],
+    [
+     -47,
+     -28,
+     -46,
+     -27
+    ],
+    [
+     -58,
+     -27,
+     -52,
+     -19
+    ],
+    [
+     -52,
+     -24,
+     -46,
+     -19
+    ],
+    [
+     -46,
+     -23,
+     -45,
+     -19
+    ],
+    [
+     -50,
+     -19,
+     -47,
+     -18
+    ],
+    [
+     -50,
+     -18,
+     -48,
+     -17
+    ]
+   ],
+   "bbox": [
+    -58,
+    -35,
+    -45,
+    -17
+   ],
+   "area": 156
+  },
+  {
+   "id": "b_site",
+   "name": "B 点（B Site）",
+   "pal": "site",
+   "site": "B",
+   "floor": "concrete",
+   "floorTint": 13222064,
+   "wall": 13208414,
+   "accent": 14263690,
+   "rects": [
+    [
+     -29,
+     -36,
+     -27,
+     -24
+    ],
+    [
+     -37,
+     -35,
+     -29,
+     -17
+    ],
+    [
+     -45,
+     -34,
+     -37,
+     -19
+    ],
+    [
+     -47,
+     -33,
+     -45,
+     -28
+    ],
+    [
+     -27,
+     -31,
+     -25,
+     -25
+    ],
+    [
+     -27,
+     -25,
+     -26,
+     -24
+    ],
+    [
+     -46,
+     -24,
+     -45,
+     -23
+    ],
+    [
+     -42,
+     -19,
+     -37,
+     -18
+    ],
+    [
+     -40,
+     -18,
+     -37,
+     -17
+    ],
+    [
+     -38,
+     -17,
+     -34,
+     -16
+    ]
+   ],
+   "bbox": [
+    -47,
+    -36,
+    -25,
+    -16
+   ],
+   "area": 324
+  },
+  {
+   "id": "b_hall",
+   "name": "B 大厅（B Hall）",
+   "pal": "b",
+   "floor": "stone",
+   "floorTint": 13680542,
+   "wall": 14465418,
+   "accent": 14263690,
+   "rects": [
+    [
+     -49,
+     -43,
+     -26,
+     -37
+    ],
+    [
+     -24,
+     -43,
+     -19,
+     -37
+    ],
+    [
+     -26,
+     -42,
+     -24,
+     -37
+    ],
+    [
+     -19,
+     -42,
+     -18,
+     -37
+    ],
+    [
+     -18,
+     -39,
+     -17,
+     -37
+    ],
+    [
+     -49,
+     -37,
+     -27,
+     -36
+    ],
+    [
+     -49,
+     -36,
+     -29,
+     -35
+    ],
+    [
+     -48,
+     -35,
+     -37,
+     -34
+    ],
+    [
+     -48,
+     -34,
+     -45,
+     -33
+    ]
+   ],
+   "bbox": [
+    -49,
+    -43,
+    -17,
+    -33
+   ],
+   "area": 241
+  }
+ ],
+ "tactics": {
+  "holds": {
+   "A": [
+    {
+     "p": [
+      27.5,
+      -28.5
+     ],
+     "look": [
+      20.5,
+      -13.5
+     ]
+    },
+    {
+     "p": [
+      34.5,
+      -14.5
+     ],
+     "look": [
+      35.5,
+      -13.5
+     ]
+    },
+    {
+     "p": [
+      21.5,
+      -16.5
+     ],
+     "look": [
+      20.5,
+      -13.5
+     ]
+    },
+    {
+     "p": [
+      34.5,
+      -23.5
+     ],
+     "look": [
+      35.5,
+      -13.5
+     ]
+    }
+   ],
+   "B": [
+    {
+     "p": [
+      -36.5,
+      -33.5
+     ],
+     "look": [
+      -29.5,
+      -22.5
+     ]
+    },
+    {
+     "p": [
+      -42.5,
+      -23.5
+     ],
+     "look": [
+      -43.5,
+      -22.5
+     ]
+    },
+    {
+     "p": [
+      -30.5,
+      -23.5
+     ],
+     "look": [
+      -29.5,
+      -22.5
+     ]
+    },
+    {
+     "p": [
+      -42.5,
+      -30.5
+     ],
+     "look": [
+      -43.5,
+      -22.5
+     ]
+    }
+   ],
+   "MID": [
+    {
+     "p": [
+      -20.5,
+      -8.5
+     ],
+     "look": [
+      9.5,
+      61.5
+     ]
+    },
+    {
+     "p": [
+      -3.5,
+      4.5
+     ],
+     "look": [
+      9.5,
+      61.5
+     ]
+    },
+    {
+     "p": [
+      -7.5,
+      -7.5
+     ],
+     "look": [
+      9.5,
+      61.5
+     ]
+    }
+   ]
+  },
+  "entries": {
+   "A": [
+    {
+     "name": "A 小道（Short）",
+     "p": [
+      20.5,
+      -13.5
+     ],
+     "via": [
+      15.5,
+      -1.5
+     ],
+     "d": 84.59759999999997
+    },
+    {
+     "name": "A 浴室（Bath）",
+     "p": [
+      35.5,
+      -13.5
+     ],
+     "via": [
+      42.5,
+      -1.5
+     ],
+     "d": 89.15379999999996
+    }
+   ],
+   "B": [
+    {
+     "name": "B 长道（Long）",
+     "p": [
+      -29.5,
+      -22.5
+     ],
+     "via": [
+      -29.5,
+      -10.5
+     ],
+     "d": 98.32539999999995
+    },
+    {
+     "name": "B 窗（Window）",
+     "p": [
+      -43.5,
+      -22.5
+     ],
+     "via": [
+      -31.5,
+      -11.5
+     ],
+     "d": 104.70999999999987
+    }
+   ]
+  },
+  "staging": {
+   "A": [
+    [
+     15.5,
+     -1.5
+    ],
+    [
+     42.5,
+     -1.5
+    ]
+   ],
+   "B": [
+    [
+     -29.5,
+     -10.5
+    ],
+    [
+     -31.5,
+     -11.5
+    ]
+   ]
+  },
+  "plantSpots": {
+   "A": [
+    [
+     27.5,
+     -21.5
+    ],
+    [
+     33.5,
+     -17.5
+    ],
+    [
+     25.5,
+     -15.5
+    ]
+   ],
+   "B": [
+    [
+     -36.5,
+     -28.5
+    ],
+    [
+     -30.5,
+     -24.5
+    ],
+    [
+     -30.5,
+     -30.5
+    ]
+   ]
+  },
+  "retakeWatch": {
+   "A": [
+    [
+     27.5,
+     -28.5
+    ],
+    [
+     34.5,
+     -14.5
+    ],
+    [
+     21.5,
+     -16.5
+    ]
+   ],
+   "B": [
+    [
+     -36.5,
+     -33.5
+    ],
+    [
+     -42.5,
+     -23.5
+    ],
+    [
+     -30.5,
+     -23.5
+    ]
+   ]
+  }
+ },
+ "smoke": {
+  "def": {
+   "A": [
+    [
+     20.5,
+     -13.5
+    ],
+    [
+     27.5,
+     -28.5
+    ]
+   ],
+   "B": [
+    [
+     -29.5,
+     -22.5
+    ],
+    [
+     -36.5,
+     -33.5
+    ]
+   ],
+   "MID": [
+    [
+     -20.5,
+     -8.5
+    ],
+    [
+     -3.5,
+     4.5
+    ]
+   ]
+  },
+  "atk": {
+   "A": [
+    [
+     35.5,
+     -13.5
+    ],
+    [
+     27.5,
+     -28.5
+    ]
+   ],
+   "B": [
+    [
+     -43.5,
+     -22.5
+    ],
+    [
+     -36.5,
+     -33.5
+    ]
+   ],
+   "MID": [
+    [
+     -20.5,
+     -8.5
+    ],
+    [
+     -3.5,
+     4.5
+    ]
+   ]
+  }
+ },
+ "teleporters": [
+  {
+   "name": "A 传送门 → B 出口",
+   "radius": 1.4,
+   "fromZone": "a_tp",
+   "toZone": "b_exit",
+   "from": [
+    15,
+    -11
+   ],
+   "to": [
+    -14.5,
+    -6
+   ]
+  },
+  {
+   "name": "B 传送门 → A 出口",
+   "radius": 1.4,
+   "fromZone": "b_tp",
+   "toZone": "a_exit",
+   "from": [
+    -55,
+    -6
+   ],
+   "to": [
+    53,
+    6
+   ]
+  }
+ ],
+ "siteWalls": [
+  {
+   "key": "A",
+   "x": 34.97,
+   "y": 4.6,
+   "z": -21.17519042437432,
+   "rotY": -1.570796,
+   "size": 3.2
+  },
+  {
+   "key": "B",
+   "x": -42.97,
+   "y": 4.6,
+   "z": -28.356909684439607,
+   "rotY": 1.570796,
+   "size": 3.2
+  }
+ ],
+ "props": {
+  "_meta": {
+   "source": "地图对象的 props 方法（行 31891–31929）；通用散布器 tn() 在行 30743–30778",
+   "notes": [
+    "args = 传给道具构建器的实参（未补默认值），构建器的签名见 maps/prop-builders.json；颜色为 0xRRGGBB 整数",
+    "footprints = 挡人 / 挡子弹的碰撞盒，由构建器实参换算得到；为空表示纯装饰",
+    "origin = scatter 为通用散布器按种子生成，explicit 为地图手写摆放",
+    "只有通过可行走检查的摆放才会出现在这里（与游戏内一致）"
+   ]
+  },
+  "count": 48,
+  "solidCount": 28,
+  "byBuilder": {
+   "ao": 1,
+   "io": 10,
+   "Wg": 5,
+   "Hi": 8,
+   "Ln": 2,
+   "fs": 1,
+   "It": 1,
+   "Qt": 17,
+   "box": 3
+  },
+  "scatter": {
+   "line": 31892,
+   "seed": 7202,
+   "canopy": 4165514,
+   "floorColor": 13680542,
+   "pillarColor": 15722198
+  },
+  "items": [
+   {
+    "builder": "ao",
+    "label": "木桶",
+    "args": [
+     14.6673,
+     59.4065,
+     6978130
+    ],
+    "footprints": [
+     {
+      "rect": [
+       14.267,
+       59.007,
+       15.067,
+       59.807
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     -3.4119,
+     -57.6675,
+     1.4
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -4.112,
+       -58.367,
+       -2.712,
+       -56.967
+      ],
+      "bottom": 0,
+      "top": 1.4
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Wg",
+    "label": "长椅",
+    "args": [
+     30.0124,
+     22.5521,
+     false
+    ],
+    "footprints": [
+     {
+      "rect": [
+       28.312,
+       21.702,
+       31.712,
+       23.402
+      ],
+      "bottom": 0,
+      "top": 1.45
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     52.796,
+     6.9751,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       51.196,
+       6.175,
+       54.396,
+       7.775
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     45.7588,
+     -6.6507,
+     1.4
+    ],
+    "footprints": [
+     {
+      "rect": [
+       45.059,
+       -7.351,
+       46.459,
+       -5.951
+      ],
+      "bottom": 0,
+      "top": 1.4
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     29.8248,
+     -27.1203,
+     1.5
+    ],
+    "footprints": [
+     {
+      "rect": [
+       29.075,
+       -27.87,
+       30.575,
+       -26.37
+      ],
+      "bottom": 0,
+      "top": 1.5
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     31.5248,
+     -26.9203,
+     1.3,
+     0,
+     13680542
+    ],
+    "footprints": [
+     {
+      "rect": [
+       30.875,
+       -27.57,
+       32.175,
+       -26.27
+      ],
+      "bottom": 0,
+      "top": 1.3
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     15.6426,
+     -40.6494,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       14.043,
+       -41.449,
+       17.243,
+       -39.849
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     9.8424,
+     -18.2038,
+     1.4
+    ],
+    "footprints": [
+     {
+      "rect": [
+       9.142,
+       -18.904,
+       10.542,
+       -17.504
+      ],
+      "bottom": 0,
+      "top": 1.4
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     15.4147,
+     -11.5336,
+     1.4
+    ],
+    "footprints": [
+     {
+      "rect": [
+       14.715,
+       -12.234,
+       16.115,
+       -10.834
+      ],
+      "bottom": 0,
+      "top": 1.4
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     9.3752,
+     -3.3208,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       7.775,
+       -4.121,
+       10.975,
+       -2.521
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     7.1303,
+     7.2833,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       5.53,
+       6.483,
+       8.73,
+       8.083
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     -2.4283,
+     12.4691,
+     1.4
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -3.128,
+       11.769,
+       -1.728,
+       13.169
+      ],
+      "bottom": 0,
+      "top": 1.4
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Ln",
+    "label": "石柱",
+    "args": [
+     -16.4896,
+     -4.1159,
+     1.2,
+     7.5,
+     15722198
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -17.09,
+       -4.716,
+       -15.89,
+       -3.516
+      ],
+      "bottom": 0,
+      "top": 7.5
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Wg",
+    "label": "长椅",
+    "args": [
+     -21.314,
+     26.4714,
+     false
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -23.014,
+       25.621,
+       -19.614,
+       27.321
+      ],
+      "bottom": 0,
+      "top": 1.45
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     -25.9018,
+     10.3546,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -27.502,
+       9.555,
+       -24.302,
+       11.155
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     -50.877,
+     8.1859,
+     1.4
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -51.577,
+       7.486,
+       -50.177,
+       8.886
+      ],
+      "bottom": 0,
+      "top": 1.4
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     -37.3905,
+     24.7934,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -38.991,
+       23.993,
+       -35.79,
+       25.593
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Wg",
+    "label": "长椅",
+    "args": [
+     -31.2411,
+     -4.7149,
+     true
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -32.091,
+       -6.415,
+       -30.391,
+       -3.015
+      ],
+      "bottom": 0,
+      "top": 1.45
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     -43.4884,
+     -13.29,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -45.088,
+       -14.09,
+       -41.888,
+       -12.49
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Wg",
+    "label": "长椅",
+    "args": [
+     -52.2582,
+     -5.0632,
+     false
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -53.958,
+       -5.913,
+       -50.558,
+       -4.213
+      ],
+      "bottom": 0,
+      "top": 1.45
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Hi",
+    "label": "棚摊",
+    "args": [
+     -55.1762,
+     -30.3685,
+     3.2,
+     1.6,
+     4165514
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -56.776,
+       -31.168,
+       -53.576,
+       -29.568
+      ],
+      "bottom": 0,
+      "top": 1.05
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     -35.8326,
+     -25.2753,
+     1.5
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -36.583,
+       -26.025,
+       -35.083,
+       -24.525
+      ],
+      "bottom": 0,
+      "top": 1.5
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "io",
+    "label": "木箱",
+    "args": [
+     -34.1326,
+     -25.0753,
+     1.3,
+     0,
+     13680542
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -34.783,
+       -25.725,
+       -33.483,
+       -24.425
+      ],
+      "bottom": 0,
+      "top": 1.3
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "Wg",
+    "label": "长椅",
+    "args": [
+     -40.0117,
+     -38.4684,
+     true
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -40.862,
+       -40.168,
+       -39.162,
+       -36.768
+      ],
+      "bottom": 0,
+      "top": 1.45
+     }
+    ],
+    "origin": "scatter",
+    "line": 31892
+   },
+   {
+    "builder": "fs",
+    "label": "金属箱",
+    "args": [
+     25.0805,
+     -22.3752,
+     31.0805,
+     -19.9752,
+     2.6,
+     4157327
+    ],
+    "footprints": [
+     {
+      "rect": [
+       25.081,
+       -22.375,
+       31.081,
+       -19.975
+      ],
+      "bottom": 0,
+      "top": 2.6
+     }
+    ],
+    "origin": "explicit",
+    "line": 31899
+   },
+   {
+    "builder": "It",
+    "label": "长木箱",
+    "args": [
+     -36.2677,
+     -28.3569,
+     2.2,
+     13213808
+    ],
+    "footprints": [
+     {
+      "rect": [
+       -37.368,
+       -28.957,
+       -35.168,
+       -27.757
+      ],
+      "bottom": 0,
+      "top": 1
+     }
+    ],
+    "origin": "explicit",
+    "line": 31894
+   },
+   {
+    "builder": "Ln",
+    "label": "石柱",
+    "args": [
+     20.5,
+     34.5,
+     1.3,
+     7.5,
+     14465418
+    ],
+    "footprints": [
+     {
+      "rect": [
+       19.85,
+       33.85,
+       21.15,
+       35.15
+      ],
+      "bottom": 0,
+      "top": 7.5
+     }
+    ],
+    "origin": "explicit",
+    "line": 31894
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     30,
+     3.4,
+     20.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     53,
+     3.4,
+     6
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     45.5,
+     3.4,
+     -6
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     29,
+     3.4,
+     -26.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     18,
+     3.4,
+     -40
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     8.5,
+     3.4,
+     -20
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     7.5,
+     3.4,
+     7.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -3.5,
+     3.4,
+     12.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -37.5,
+     3.4,
+     -40
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -33,
+     3.4,
+     -26
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -53.5,
+     3.4,
+     -30
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -44.5,
+     3.4,
+     -11.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -51,
+     3.4,
+     7.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -27,
+     3.4,
+     9.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -21,
+     3.4,
+     26
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     -38,
+     3.4,
+     22
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "Qt",
+    "label": "吊灯",
+    "args": [
+     20.5,
+     3.4,
+     34.5
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31924
+   },
+   {
+    "builder": "box",
+    "label": "自定义方块",
+    "args": [
+     "concrete",
+     -92,
+     0,
+     -108,
+     -80,
+     42,
+     -96,
+     9080982,
+     {
+      "collide": false,
+      "uv": 0.3
+     }
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31926
+   },
+   {
+    "builder": "box",
+    "label": "自定义方块",
+    "args": [
+     "metal",
+     -94,
+     42,
+     -110,
+     -78,
+     45,
+     -94,
+     3753551,
+     {
+      "collide": false,
+      "uv": 0.3
+     }
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31927
+   },
+   {
+    "builder": "box",
+    "label": "自定义方块",
+    "args": [
+     "emissive",
+     -87,
+     45,
+     -104,
+     -85,
+     47,
+     -102,
+     16730682,
+     {
+      "collide": false
+     }
+    ],
+    "footprints": [],
+    "origin": "explicit",
+    "line": 31928
+   }
+  ]
+ }
+}

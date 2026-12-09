@@ -1,0 +1,6710 @@
+{
+ "_meta": {
+  "source": "各地图对象里的 props(i, e) 方法（行号见各地图的 propsLines）与通用散布器 tn()（行 30743–30778）",
+  "notes": [
+   "builder = 道具构建器的函数名，args = 传给它的参数（已补默认值以外的原始实参，未补默认值）",
+   "origin = scatter 表示由通用散布器 tn() 按种子生成，explicit 表示地图手写摆放",
+   "可行走检查按原作算法用数据集的区域矩形复算；只有通过检查的摆放才会出现在这里",
+   "line = 调用所在行号（散布道具记的是 tn 调用的行）"
+  ]
+ },
+ "maps": [
+  {
+   "id": "ascent",
+   "propsLines": [
+    31276,
+    31320
+   ],
+   "placed": [
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      -19.7129,
+      47.0057,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      4.3594,
+      -57.9995,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      32.0067,
+      20.1561
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      43.7719,
+      -1.2335
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      61.3352,
+      -1.0652
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      53.0136,
+      -20.0065,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      54.7136,
+      -19.8065,
+      1.3,
+      0,
+      13814975
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      53.1517,
+      -34.1491,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      54.8517,
+      -33.9491,
+      1.3,
+      0,
+      13814975
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      31.4454,
+      -48.2566,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      20.564,
+      -30.2197,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Ln",
+     "args": [
+      32.8001,
+      -11.8538,
+      1.2,
+      7.5,
+      15326400
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Ln",
+     "args": [
+      22.5729,
+      -3.1368,
+      1.2,
+      7.5,
+      15326400
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      20.5221,
+      25.7768
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      8.8769,
+      5.7792
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Ln",
+     "args": [
+      5.8509,
+      -41.4803,
+      1.2,
+      7.5,
+      15326400
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      -9.2373,
+      -28.237,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Ln",
+     "args": [
+      -2.4486,
+      -14.0349,
+      1.2,
+      7.5,
+      15326400
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "ao",
+     "args": [
+      1.6378,
+      -6.3174
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Ln",
+     "args": [
+      -31.5636,
+      7.5358,
+      1.2,
+      7.5,
+      15326400
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Hi",
+     "args": [
+      -26.41,
+      27.7814,
+      3.2,
+      1.6,
+      2972282
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Wg",
+     "args": [
+      -34.7687,
+      -12.7219,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      -40.7092,
+      -32.7773,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "io",
+     "args": [
+      -39.0092,
+      -32.5773,
+      1.3,
+      0,
+      13814975
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31277,
+     "builder": "Wg",
+     "args": [
+      -63.6915,
+      -30.2499,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31283,
+     "builder": "A0",
+     "args": [
+      52,
+      -31,
+      56.5,
+      -27.5,
+      2.4
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "Ln",
+     "args": [
+      50.5,
+      -34,
+      1.3
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "Ln",
+     "args": [
+      30,
+      -14.5,
+      1.6,
+      7.5,
+      8088138
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "ao",
+     "args": [
+      59.5,
+      -1.5,
+      9067062
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "ao",
+     "args": [
+      61,
+      -0.5,
+      9067062
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "ps",
+     "args": [
+      0,
+      -4,
+      1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "Hi",
+     "args": [
+      -12,
+      -29,
+      3.2,
+      1.6,
+      9059114
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "Hi",
+     "args": [
+      7.5,
+      -39,
+      3,
+      1.5,
+      15124858
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31280,
+     "builder": "Vg",
+     "args": [
+      -61.5,
+      -33,
+      5.6,
+      2
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      30.5,
+      3.4,
+      18.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      41.5,
+      3.4,
+      -0.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      59.5,
+      3.4,
+      -1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      50.5,
+      3.4,
+      -22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      50.5,
+      3.4,
+      -34
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      31.5,
+      3.4,
+      -49.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      18,
+      3.4,
+      -33
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      30,
+      3.4,
+      -14.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      23,
+      3.4,
+      -5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      19,
+      3.4,
+      27
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      9,
+      3.4,
+      5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      7.5,
+      3.4,
+      -39
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -12,
+      3.4,
+      -29
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -2.5,
+      3.4,
+      -14
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      0,
+      3.4,
+      -4
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -31.5,
+      3.4,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -26.5,
+      3.4,
+      27.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -37,
+      3.4,
+      -13.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -40,
+      3.4,
+      -33
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31287,
+     "builder": "Qt",
+     "args": [
+      -61.5,
+      3.4,
+      -33
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 31277,
+    "seed": 7101,
+    "canopy": 2972282,
+    "floorColor": 13814975,
+    "pillarColor": 15326400
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "bind",
+   "propsLines": [
+    31891,
+    31929
+   ],
+   "placed": [
+    {
+     "line": 31892,
+     "builder": "ao",
+     "args": [
+      14.6673,
+      59.4065,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      -3.4119,
+      -57.6675,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Wg",
+     "args": [
+      30.0124,
+      22.5521,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      52.796,
+      6.9751,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      45.7588,
+      -6.6507,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      29.8248,
+      -27.1203,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      31.5248,
+      -26.9203,
+      1.3,
+      0,
+      13680542
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      15.6426,
+      -40.6494,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      9.8424,
+      -18.2038,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      15.4147,
+      -11.5336,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      9.3752,
+      -3.3208,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      7.1303,
+      7.2833,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      -2.4283,
+      12.4691,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Ln",
+     "args": [
+      -16.4896,
+      -4.1159,
+      1.2,
+      7.5,
+      15722198
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Wg",
+     "args": [
+      -21.314,
+      26.4714,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      -25.9018,
+      10.3546,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      -50.877,
+      8.1859,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      -37.3905,
+      24.7934,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Wg",
+     "args": [
+      -31.2411,
+      -4.7149,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      -43.4884,
+      -13.29,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Wg",
+     "args": [
+      -52.2582,
+      -5.0632,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Hi",
+     "args": [
+      -55.1762,
+      -30.3685,
+      3.2,
+      1.6,
+      4165514
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      -35.8326,
+      -25.2753,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "io",
+     "args": [
+      -34.1326,
+      -25.0753,
+      1.3,
+      0,
+      13680542
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31892,
+     "builder": "Wg",
+     "args": [
+      -40.0117,
+      -38.4684,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 31899,
+     "builder": "fs",
+     "args": [
+      25.0805,
+      -22.3752,
+      31.0805,
+      -19.9752,
+      2.6,
+      4157327
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31894,
+     "builder": "It",
+     "args": [
+      -36.2677,
+      -28.3569,
+      2.2,
+      13213808
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31894,
+     "builder": "Ln",
+     "args": [
+      20.5,
+      34.5,
+      1.3,
+      7.5,
+      14465418
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      30,
+      3.4,
+      20.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      53,
+      3.4,
+      6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      45.5,
+      3.4,
+      -6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      29,
+      3.4,
+      -26.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      18,
+      3.4,
+      -40
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      8.5,
+      3.4,
+      -20
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      7.5,
+      3.4,
+      7.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -3.5,
+      3.4,
+      12.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -37.5,
+      3.4,
+      -40
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -33,
+      3.4,
+      -26
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -53.5,
+      3.4,
+      -30
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -44.5,
+      3.4,
+      -11.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -51,
+      3.4,
+      7.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -27,
+      3.4,
+      9.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -21,
+      3.4,
+      26
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      -38,
+      3.4,
+      22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31924,
+     "builder": "Qt",
+     "args": [
+      20.5,
+      3.4,
+      34.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31926,
+     "builder": "box",
+     "args": [
+      "concrete",
+      -92,
+      0,
+      -108,
+      -80,
+      42,
+      -96,
+      9080982,
+      {
+       "collide": false,
+       "uv": 0.3
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31927,
+     "builder": "box",
+     "args": [
+      "metal",
+      -94,
+      42,
+      -110,
+      -78,
+      45,
+      -94,
+      3753551,
+      {
+       "collide": false,
+       "uv": 0.3
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 31928,
+     "builder": "box",
+     "args": [
+      "emissive",
+      -87,
+      45,
+      -104,
+      -85,
+      47,
+      -102,
+      16730682,
+      {
+       "collide": false
+      }
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 31892,
+    "seed": 7202,
+    "canopy": 4165514,
+    "floorColor": 13680542,
+    "pillarColor": 15722198
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "haven",
+   "propsLines": [
+    32538,
+    32576
+   ],
+   "placed": [
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      -9.2722,
+      62.6417,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "ao",
+     "args": [
+      -3.7519,
+      -52.3421,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      48.5107,
+      -39.7173,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      53.7157,
+      -15.3725,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      55.4157,
+      -15.1725,
+      1.3,
+      0,
+      11051155
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Wg",
+     "args": [
+      56.2481,
+      9.6534,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Hi",
+     "args": [
+      27.5852,
+      -29.2367,
+      3.2,
+      1.6,
+      9056034
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "ao",
+     "args": [
+      23.0568,
+      -3.6321
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Wg",
+     "args": [
+      30.0888,
+      17.9752,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "ao",
+     "args": [
+      17.6833,
+      40.6203
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      -1.5666,
+      -30.5302,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      4.6892,
+      -17.8726,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      6.3892,
+      -17.6726,
+      1.3,
+      0,
+      11051155
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      -0.9622,
+      11.8487,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Ln",
+     "args": [
+      -3.729,
+      25.4749,
+      1.2,
+      7.5,
+      9067060
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "ao",
+     "args": [
+      -20.226,
+      20.0938
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "ao",
+     "args": [
+      -24.0463,
+      -28.6191
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Wg",
+     "args": [
+      -21.5872,
+      -13.5781,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Hi",
+     "args": [
+      -21.3936,
+      0.2917,
+      3.2,
+      1.6,
+      9056034
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Hi",
+     "args": [
+      -35.6361,
+      36.5415,
+      3.2,
+      1.6,
+      9056034
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "Hi",
+     "args": [
+      -53.6842,
+      8.1842,
+      3.2,
+      1.6,
+      9056034
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      -55.4102,
+      -21.2504,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "io",
+     "args": [
+      -53.7102,
+      -21.0504,
+      1.3,
+      0,
+      11051155
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32539,
+     "builder": "ao",
+     "args": [
+      -56.9113,
+      30.0116
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 32541,
+     "builder": "Gg",
+     "args": [
+      -0.5,
+      9,
+      1.6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32546,
+     "builder": "fs",
+     "args": [
+      -2.2695,
+      -16.4969,
+      2.7305,
+      -14.0969,
+      2.6,
+      9056034
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32541,
+     "builder": "S0",
+     "args": [
+      29.5,
+      19,
+      5,
+      6,
+      9056034
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32541,
+     "builder": "S0",
+     "args": [
+      -35.5,
+      38,
+      5,
+      6,
+      9056034
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32541,
+     "builder": "It",
+     "args": [
+      55.858,
+      -17.4482,
+      2.2,
+      13213808
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32541,
+     "builder": "It",
+     "args": [
+      -53.2456,
+      -19.7532,
+      2.2,
+      13213808
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      49,
+      3.4,
+      -40.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      56.5,
+      3.4,
+      -15.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      59,
+      3.4,
+      8
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      30,
+      3.4,
+      -32
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      22.5,
+      3.4,
+      -3
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      29.5,
+      3.4,
+      19
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      19,
+      3.4,
+      39
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      1,
+      3.4,
+      -28.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      4,
+      3.4,
+      -17
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -0.5,
+      3.4,
+      9
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -1,
+      3.4,
+      25.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -20,
+      3.4,
+      22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -23,
+      3.4,
+      -27.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -23.5,
+      3.4,
+      -13.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -20.5,
+      3.4,
+      2
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -35.5,
+      3.4,
+      38
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -53.5,
+      3.4,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -53.5,
+      3.4,
+      -20
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 32574,
+     "builder": "Qt",
+     "args": [
+      -58,
+      3.4,
+      32
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 32539,
+    "seed": 7303,
+    "canopy": 9056034,
+    "floorColor": 11051155,
+    "pillarColor": 9067060
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "icebox",
+   "propsLines": [
+    33245,
+    33293
+   ],
+   "placed": [
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      20.1544,
+      56.5682,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      8.7055,
+      -49.0169,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      -62.531,
+      6.4934
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Wg",
+     "args": [
+      -51.5908,
+      -37.6295,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "io",
+     "args": [
+      -39.2436,
+      -13.6701,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "io",
+     "args": [
+      -37.5436,
+      -13.4701,
+      1.3,
+      0,
+      12174025
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Hi",
+     "args": [
+      -40.2888,
+      16.8487,
+      3.2,
+      1.6,
+      2976410
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "io",
+     "args": [
+      -41.8462,
+      -35.9936,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Wg",
+     "args": [
+      -32.3966,
+      -17.9697,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Hi",
+     "args": [
+      -28.4063,
+      -39.7344,
+      3.2,
+      1.6,
+      2976410
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      -26.0098,
+      16.0252
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Wg",
+     "args": [
+      -25.9377,
+      -7.1447,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Wg",
+     "args": [
+      -9.3735,
+      30.9336,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Wg",
+     "args": [
+      -10.2438,
+      -12.2433,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Hi",
+     "args": [
+      -17.0366,
+      -35.4867,
+      3.2,
+      1.6,
+      2976410
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      -0.7371,
+      4.0341
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Hi",
+     "args": [
+      -1.6156,
+      -27.9195,
+      3.2,
+      1.6,
+      2976410
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      4.6066,
+      7.8222
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Ln",
+     "args": [
+      7.8454,
+      -18.7024,
+      1.2,
+      7.5,
+      10134958
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Ln",
+     "args": [
+      20.2508,
+      -10.6337,
+      1.2,
+      7.5,
+      10134958
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "Hi",
+     "args": [
+      21.9725,
+      -32.3396,
+      3.2,
+      1.6,
+      2976410
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      20.1679,
+      21.6312
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      51.3531,
+      -2.1501
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "io",
+     "args": [
+      53.9635,
+      -27.3673,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "io",
+     "args": [
+      55.6635,
+      -27.1673,
+      1.3,
+      0,
+      12174025
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "io",
+     "args": [
+      43.5755,
+      -46.4253,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33246,
+     "builder": "ao",
+     "args": [
+      46.203,
+      36.1763
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33255,
+     "builder": "fs",
+     "args": [
+      -46.1179,
+      -12.4028,
+      -40.1179,
+      -10.0028,
+      2.6,
+      14263584
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33255,
+     "builder": "fs",
+     "args": [
+      -46.1179,
+      -12.4028,
+      -40.1179,
+      -10.0028,
+      2.6,
+      2976410,
+      2.6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33257,
+     "builder": "fs",
+     "args": [
+      49.8566,
+      -29.9245,
+      52.2566,
+      -23.9245,
+      2.6,
+      2976410
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33248,
+     "builder": "Fg",
+     "args": [
+      -62.5,
+      9,
+      1.8,
+      1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33248,
+     "builder": "Fg",
+     "args": [
+      -54.5,
+      -35,
+      1.8,
+      1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33248,
+     "builder": "Fg",
+     "args": [
+      3.5,
+      5,
+      1.8,
+      1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33248,
+     "builder": "Fg",
+     "args": [
+      48,
+      39,
+      1.8,
+      1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33264,
+     "builder": "Hg",
+     "args": [
+      -27.5,
+      12,
+      -23.5,
+      16
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33264,
+     "builder": "Hg",
+     "args": [
+      18.5,
+      -13,
+      22.5,
+      -9
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33264,
+     "builder": "Hg",
+     "args": [
+      21,
+      20.5,
+      25,
+      24.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33266,
+     "builder": "us",
+     "args": [
+      -74,
+      -20,
+      -70,
+      -14,
+      20,
+      13197866,
+      1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -62.5,
+      3.4,
+      9
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -54.5,
+      3.4,
+      -35
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -37.5,
+      3.4,
+      -11.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -40,
+      3.4,
+      19
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -43,
+      3.4,
+      -33.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -30,
+      3.4,
+      -39
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -25.5,
+      3.4,
+      14
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -23,
+      3.4,
+      -6.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -6.5,
+      3.4,
+      33.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -16.5,
+      3.4,
+      -38
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -3.5,
+      3.4,
+      1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      -2.5,
+      3.4,
+      -28
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      3.5,
+      3.4,
+      5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      8.5,
+      3.4,
+      -17
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      20.5,
+      3.4,
+      -11
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      20.5,
+      3.4,
+      -30
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      23,
+      3.4,
+      22.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      54,
+      3.4,
+      -2
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      51,
+      3.4,
+      -26
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      44,
+      3.4,
+      -46.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33291,
+     "builder": "Qt",
+     "args": [
+      48,
+      3.4,
+      39
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 33246,
+    "seed": 7404,
+    "canopy": 2976410,
+    "floorColor": 12174025,
+    "pillarColor": 10134958,
+    "clear": 2.4,
+    "minGap": 6.5
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "split",
+   "propsLines": [
+    33827,
+    33873
+   ],
+   "placed": [
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      -6.4309,
+      55.7748,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      -0.3654,
+      -49.8787,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      54.3577,
+      -21.2309,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      56.0577,
+      -21.0309,
+      1.3,
+      0,
+      8160152
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Hi",
+     "args": [
+      51.0862,
+      24.3353,
+      3.2,
+      1.6,
+      12597547
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      53.5143,
+      2.4242
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Hi",
+     "args": [
+      34.7096,
+      -45.5365,
+      3.2,
+      1.6,
+      12597547
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      36.5289,
+      -16.8137
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      25.7799,
+      -29.819
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      28.6964,
+      32.9266
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Hi",
+     "args": [
+      21.1802,
+      -1.7877,
+      3.2,
+      1.6,
+      12597547
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Ln",
+     "args": [
+      10.7184,
+      -7.1169,
+      1.2,
+      7.5,
+      9278118
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Ln",
+     "args": [
+      -3.8854,
+      1.3988,
+      1.2,
+      7.5,
+      9278118
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      -7.7277,
+      19.5982,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Ln",
+     "args": [
+      -14.9907,
+      -3.177,
+      1.2,
+      7.5,
+      9278118
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Wg",
+     "args": [
+      -17.3669,
+      -30.775,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      -28.608,
+      -4.7799
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "ao",
+     "args": [
+      -24.4725,
+      19.4587
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Hi",
+     "args": [
+      -40.7247,
+      -9.5243,
+      3.2,
+      1.6,
+      12597547
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      -38.9654,
+      -37.4551,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Wg",
+     "args": [
+      -38.809,
+      30.6539,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      -49.2917,
+      -17.3258,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "io",
+     "args": [
+      -47.5917,
+      -17.1258,
+      1.3,
+      0,
+      8160152
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Hi",
+     "args": [
+      -46.0953,
+      9.6166,
+      3.2,
+      1.6,
+      12597547
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33828,
+     "builder": "Hi",
+     "args": [
+      -61.5645,
+      -31.7831,
+      3.2,
+      1.6,
+      12597547
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 33830,
+     "builder": "Ln",
+     "args": [
+      24.5,
+      -29,
+      1.4,
+      7.5,
+      9278118
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33837,
+     "builder": "T0",
+     "args": [
+      24.5,
+      4.2,
+      -29,
+      3.4,
+      1.1,
+      5232383,
+      "x"
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33830,
+     "builder": "Ln",
+     "args": [
+      -26,
+      -3,
+      1.4,
+      7.5,
+      9278118
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33837,
+     "builder": "T0",
+     "args": [
+      -26,
+      4.2,
+      -3,
+      3.4,
+      1.1,
+      16762967,
+      "x"
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33842,
+     "builder": "box",
+     "args": [
+      "glass",
+      33.5,
+      0,
+      -48.6,
+      33.7,
+      2.6,
+      -45.4,
+      10471128,
+      {
+       "collide": false
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33842,
+     "builder": "box",
+     "args": [
+      "glass",
+      35.9,
+      0,
+      -48.6,
+      36.1,
+      2.6,
+      -45.4,
+      10471128,
+      {
+       "collide": false
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33842,
+     "builder": "box",
+     "args": [
+      "glass",
+      38.3,
+      0,
+      -48.6,
+      38.5,
+      2.6,
+      -45.4,
+      10471128,
+      {
+       "collide": false
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33830,
+     "builder": "S0",
+     "args": [
+      -6.5,
+      49,
+      6,
+      6.5,
+      12597547
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33830,
+     "builder": "Hi",
+     "args": [
+      -40,
+      31,
+      3.2,
+      1.7,
+      12597547
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      51.5,
+      3.4,
+      -36
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      56,
+      3.4,
+      -19.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      52,
+      3.4,
+      24.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      52.5,
+      3.4,
+      3
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      35.5,
+      3.4,
+      -19
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      27.5,
+      3.4,
+      33.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      21,
+      3.4,
+      -1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      11.5,
+      3.4,
+      -9
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -5.5,
+      3.4,
+      2.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -7.5,
+      3.4,
+      19.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -14,
+      3.4,
+      -1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -17,
+      3.4,
+      -30
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -24.5,
+      3.4,
+      21.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -39,
+      3.4,
+      -8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -36,
+      3.4,
+      -38.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -46.5,
+      3.4,
+      -19.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -46,
+      3.4,
+      9.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 33871,
+     "builder": "Qt",
+     "args": [
+      -61,
+      3.4,
+      -31
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 33828,
+    "seed": 7505,
+    "canopy": 12597547,
+    "floorColor": 8160152,
+    "pillarColor": 9278118
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "breeze",
+   "propsLines": [
+    34466,
+    34505
+   ],
+   "placed": [
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      -8.6443,
+      57.9649,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      17.997,
+      -50.8581,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      -17.5548,
+      -52.2926,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "Hi",
+     "args": [
+      -35.2967,
+      -36.6701,
+      3.2,
+      1.6,
+      4168360
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      -2.4741,
+      -44.9193
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "Hi",
+     "args": [
+      33.8127,
+      -30.7509,
+      3.2,
+      1.6,
+      4168360
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "Hi",
+     "args": [
+      -58.2047,
+      -36.3033,
+      3.2,
+      1.6,
+      4168360
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      28.0323,
+      -16.3988
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      -52.6482,
+      -23.6486,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      -50.9482,
+      -23.4486,
+      1.3,
+      0,
+      14206878
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      -24.5234,
+      -9.9305
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      -5.2481,
+      -11.1459,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "Hi",
+     "args": [
+      44.3691,
+      5.2621,
+      3.2,
+      1.6,
+      4168360
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      61.8728,
+      -5.894,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      63.5728,
+      -5.694,
+      1.3,
+      0,
+      14206878
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      -34.4136,
+      2.0036,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      20.8938,
+      -3.248
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      6.8203,
+      8.6901
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "Hi",
+     "args": [
+      -52.3943,
+      12.3401,
+      3.2,
+      1.6,
+      4168360
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      -25.7764,
+      20.29,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "Hi",
+     "args": [
+      -42.3618,
+      24.3716,
+      3.2,
+      1.6,
+      4168360
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "io",
+     "args": [
+      40.9959,
+      23.4687,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      4.5554,
+      29.9454
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34467,
+     "builder": "ao",
+     "args": [
+      22.2114,
+      45.6073
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 34469,
+     "builder": "E0",
+     "args": [
+      44.5,
+      6,
+      3.4,
+      13351315
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34469,
+     "builder": "Ln",
+     "args": [
+      4.5,
+      8.5,
+      3,
+      7.5,
+      11049850
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34476,
+     "builder": "cyl",
+     "args": [
+      "metal",
+      -23,
+      0,
+      21.5,
+      1.2,
+      1.8,
+      2.4,
+      9345700,
+      {
+       "seg": 10
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34478,
+     "builder": "su",
+     "args": [
+      -36,
+      -36.8,
+      -30,
+      -36.2,
+      1.5,
+      11049850
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34469,
+     "builder": "It",
+     "args": [
+      50.6,
+      -2.0875,
+      2.2,
+      14470050
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34469,
+     "builder": "It",
+     "args": [
+      -50.4625,
+      -26.15,
+      2.2,
+      14470050
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34483,
+     "builder": "qg",
+     "args": [
+      22,
+      48,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34483,
+     "builder": "qg",
+     "args": [
+      -53.5,
+      11,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34483,
+     "builder": "qg",
+     "args": [
+      5.5,
+      30.5,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34483,
+     "builder": "qg",
+     "args": [
+      39.5,
+      22.5,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34483,
+     "builder": "qg",
+     "args": [
+      -44,
+      24,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -18.5,
+      3.4,
+      -53.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -1,
+      3.4,
+      -44
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      32.5,
+      3.4,
+      -30.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      28,
+      3.4,
+      -18
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      61,
+      3.4,
+      -5.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -57.5,
+      3.4,
+      -38
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -50.5,
+      3.4,
+      -21.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -25.5,
+      3.4,
+      -12
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -5.5,
+      3.4,
+      -12
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      -35,
+      3.4,
+      2.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      19.5,
+      3.4,
+      -3
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      15,
+      3.4,
+      11.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34501,
+     "builder": "Qt",
+     "args": [
+      39.5,
+      3.4,
+      22.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34503,
+     "builder": "box",
+     "args": [
+      "stone",
+      -104,
+      0,
+      -108,
+      -86,
+      26,
+      -90,
+      11049850,
+      {
+       "collide": false,
+       "uv": 0.25
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 34504,
+     "builder": "box",
+     "args": [
+      "stone",
+      88,
+      0,
+      -112,
+      106,
+      22,
+      -94,
+      13351315,
+      {
+       "collide": false,
+       "uv": 0.25
+      }
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 34467,
+    "seed": 8010,
+    "canopy": 4168360,
+    "floorColor": 14206878,
+    "pillarColor": 11049850,
+    "clear": 2.6,
+    "minGap": 8
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "fracture",
+   "propsLines": [
+    35089,
+    35125
+   ],
+   "placed": [
+    {
+     "line": 35090,
+     "builder": "ao",
+     "args": [
+      2.3361,
+      49.5788,
+      9067062
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      -2.0858,
+      6.4871,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "ao",
+     "args": [
+      1.7889,
+      -44.3904,
+      9067062
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      23.4943,
+      -51.5799,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "ao",
+     "args": [
+      30.8317,
+      -33.6334
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      46.1989,
+      -12.4518,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      18.9964,
+      -7.164,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      58.7847,
+      5.3306,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      60.4847,
+      5.5306,
+      1.3,
+      0,
+      12824722
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "Hi",
+     "args": [
+      24.268,
+      19.0429,
+      3.2,
+      1.6,
+      14726236
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      39.0238,
+      35.5925,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "ao",
+     "args": [
+      53.5373,
+      28.1045
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      35.4844,
+      40.7028,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      -22.7806,
+      -39.868,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "ao",
+     "args": [
+      -36.7671,
+      -19.7405
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "Wg",
+     "args": [
+      -50.7665,
+      -12.1748,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "Hi",
+     "args": [
+      -20.9075,
+      -12.9412,
+      3.2,
+      1.6,
+      14726236
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "Hi",
+     "args": [
+      -30.5077,
+      4.0489,
+      3.2,
+      1.6,
+      14726236
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      -55.6646,
+      6.3694,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      -53.9646,
+      6.5694,
+      1.3,
+      0,
+      12824722
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "Wg",
+     "args": [
+      -34.1788,
+      14.2007,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "io",
+     "args": [
+      -28.7459,
+      17.0891,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "ao",
+     "args": [
+      -48.7674,
+      25.1352
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35090,
+     "builder": "Hi",
+     "args": [
+      -30.9959,
+      42.9839,
+      3.2,
+      1.6,
+      14726236
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35092,
+     "builder": "so",
+     "args": [
+      -5,
+      3.5,
+      4,
+      8382719
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35098,
+     "builder": "cyl",
+     "args": [
+      "metal",
+      30.5,
+      5.2,
+      -34,
+      3.4,
+      3.4,
+      0.4,
+      9345700,
+      {
+       "collide": false,
+       "seg": 12
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35099,
+     "builder": "box",
+     "args": [
+      "metal",
+      30.2,
+      0,
+      -34.2,
+      30.8,
+      5.2,
+      -33.8,
+      9345700,
+      {
+       "collide": false
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35101,
+     "builder": "A0",
+     "args": [
+      -31,
+      1,
+      -26,
+      5,
+      2.3
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35092,
+     "builder": "It",
+     "args": [
+      58.5795,
+      3.3589,
+      2.2,
+      13350548
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35092,
+     "builder": "It",
+     "args": [
+      -54.1557,
+      5.4995,
+      2.2,
+      13350548
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      4,
+      3.4,
+      -43.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      26,
+      3.4,
+      -52
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      44,
+      3.4,
+      -12.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      21.5,
+      3.4,
+      -6.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      59,
+      3.4,
+      4.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      38.5,
+      3.4,
+      33.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      53,
+      3.4,
+      28.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      35,
+      3.4,
+      40
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -22,
+      3.4,
+      -40.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -35,
+      3.4,
+      -22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -49.5,
+      3.4,
+      -11.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -20.5,
+      3.4,
+      -10.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -54,
+      3.4,
+      6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -36,
+      3.4,
+      15
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -51,
+      3.4,
+      24
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35123,
+     "builder": "Qt",
+     "args": [
+      -31.5,
+      3.4,
+      41.5
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 35090,
+    "seed": 7909,
+    "canopy": 14726236,
+    "floorColor": 12824722,
+    "pillarColor": 9345700
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "pearl",
+   "propsLines": [
+    35750,
+    35792
+   ],
+   "placed": [
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      5.5806,
+      53.7547,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      11.2466,
+      -51.1023,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "Hi",
+     "args": [
+      42.2193,
+      -44.5436,
+      3.2,
+      1.6,
+      14184282
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "Wg",
+     "args": [
+      23.6056,
+      -42.6977,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      54.2956,
+      -27.9989
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      47.1944,
+      -24.5133,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      48.8944,
+      -24.3133,
+      1.3,
+      0,
+      12439763
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      31.7857,
+      -18.3158
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      42.8227,
+      -0.0137,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      38.9837,
+      17.0603,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      30.6166,
+      21.5227,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      -23.2228,
+      -31.7774
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      -5.0199,
+      -34.7087,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "Hi",
+     "args": [
+      -27.0404,
+      -26.638,
+      3.2,
+      1.6,
+      14184282
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "Wg",
+     "args": [
+      -51.1306,
+      -25.4525,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "Hi",
+     "args": [
+      -54.1808,
+      -7.0121,
+      3.2,
+      1.6,
+      14184282
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      -43.2979,
+      -9.2819,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      -41.5979,
+      -9.0819,
+      1.3,
+      0,
+      12439763
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      -50.4462,
+      12.8853
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      -14.624,
+      0.0345
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      -38.2142,
+      31.5016
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      -12.7179,
+      40.4784,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      9.3688,
+      -22.4419,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "io",
+     "args": [
+      23.637,
+      -12.5974,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      8.7977,
+      13.866
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      -13.3463,
+      25.9013
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35751,
+     "builder": "ao",
+     "args": [
+      7.4962,
+      38.627
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 35753,
+     "builder": "ps",
+     "args": [
+      -15.5,
+      28,
+      1.6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35753,
+     "builder": "Ln",
+     "args": [
+      38,
+      16,
+      1.3,
+      7.5,
+      14149352
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35753,
+     "builder": "Ln",
+     "args": [
+      -54,
+      -8,
+      1.3,
+      7.5,
+      3116968
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35753,
+     "builder": "It",
+     "args": [
+      45.9921,
+      -23.3622,
+      2.2,
+      14149352
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35753,
+     "builder": "It",
+     "args": [
+      -41.7047,
+      -8.4213,
+      2.2,
+      14149352
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      42.5,
+      3.4,
+      -42
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      21,
+      3.4,
+      -45.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      53.5,
+      3.4,
+      -27.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      46,
+      3.4,
+      -23
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      33.5,
+      3.4,
+      -18
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      44,
+      3.4,
+      -2
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      38,
+      3.4,
+      16
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      28,
+      3.4,
+      22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -22.5,
+      3.4,
+      -31
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -7,
+      3.4,
+      -34.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -30,
+      3.4,
+      -25.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -49,
+      3.4,
+      -26
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -44,
+      3.4,
+      -8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -49.5,
+      3.4,
+      15.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -12.5,
+      3.4,
+      1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -36.5,
+      3.4,
+      31
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      -15,
+      3.4,
+      43
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      23,
+      3.4,
+      -10
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      10,
+      3.4,
+      12.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35788,
+     "builder": "Qt",
+     "args": [
+      8,
+      3.4,
+      41
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35790,
+     "builder": "cyl",
+     "args": [
+      "concrete",
+      -78,
+      0,
+      -104,
+      4,
+      6,
+      34,
+      14149352,
+      {
+       "collide": false,
+       "seg": 12,
+       "uvMul": 3
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 35791,
+     "builder": "cyl",
+     "args": [
+      "glass",
+      -78,
+      34,
+      -104,
+      3.2,
+      4.2,
+      7,
+      9431551,
+      {
+       "collide": false,
+       "seg": 12
+      }
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 35751,
+    "seed": 7707,
+    "canopy": 14184282,
+    "floorColor": 12439763,
+    "pillarColor": 14149352
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "lotus",
+   "propsLines": [
+    36381,
+    36424
+   ],
+   "placed": [
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      4.8085,
+      50.0065,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      15.9665,
+      -47.3636,
+      9067062
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      62.8852,
+      -39.4689,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Wg",
+     "args": [
+      46.7566,
+      -31.1886,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      38.4611,
+      -18.4013,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      49.6517,
+      -25.2531,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      56.2151,
+      -23.9976,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      57.9151,
+      -23.7976,
+      1.3,
+      0,
+      13810068
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Hi",
+     "args": [
+      54.5178,
+      -4.5282,
+      3.2,
+      1.6,
+      11027758
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Wg",
+     "args": [
+      15.9747,
+      -1.6966,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Hi",
+     "args": [
+      48.0071,
+      2.9425,
+      3.2,
+      1.6,
+      11027758
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      34.1823,
+      -0.4504
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Wg",
+     "args": [
+      31.3211,
+      16.4754,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Hi",
+     "args": [
+      51.4534,
+      18.9972,
+      3.2,
+      1.6,
+      11027758
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Wg",
+     "args": [
+      27.5779,
+      34.4507,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      11.6702,
+      -27.1495
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      0.1356,
+      -10.3523,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      1.8356,
+      -10.1523,
+      1.3,
+      0,
+      13810068
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Wg",
+     "args": [
+      2.8281,
+      7.7067,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      -1.4596,
+      27.4343
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      -25.8971,
+      -34.7217,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      -47.7791,
+      -22.8232,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Hi",
+     "args": [
+      -25.7876,
+      -18.8814,
+      3.2,
+      1.6,
+      11027758
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      -25.0077,
+      -10.2323
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      -56.1566,
+      -4.595,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      -54.4566,
+      -4.395,
+      1.3,
+      0,
+      13810068
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Hi",
+     "args": [
+      -63.3471,
+      3.0066,
+      3.2,
+      1.6,
+      11027758
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "io",
+     "args": [
+      -37.6411,
+      3.2016,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      -17.7964,
+      9.6976
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "ao",
+     "args": [
+      -33.3822,
+      26.7665
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36382,
+     "builder": "Wg",
+     "args": [
+      -25.7551,
+      38.486,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36384,
+     "builder": "Ln",
+     "args": [
+      -6.7,
+      27.5,
+      1.3,
+      7.5,
+      11900010
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "Ln",
+     "args": [
+      -3.5,
+      27.5,
+      1.3,
+      7.5,
+      11900010
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "Ln",
+     "args": [
+      -0.3,
+      27.5,
+      1.3,
+      7.5,
+      11900010
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "Ln",
+     "args": [
+      54.5,
+      -4.5,
+      1.6,
+      7.5,
+      8088138
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36391,
+     "builder": "ro",
+     "args": [
+      -28,
+      -10,
+      -24,
+      -6,
+      4165557
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "E0",
+     "args": [
+      -32.5,
+      26.5,
+      2.6,
+      11900010
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "It",
+     "args": [
+      58.0624,
+      -26.2784,
+      2.2,
+      13213808
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "It",
+     "args": [
+      -3.6748,
+      -11.5791,
+      2.2,
+      13213808
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36384,
+     "builder": "It",
+     "args": [
+      -57.7684,
+      -3.6414,
+      2.2,
+      13213808
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      60,
+      3.4,
+      -39.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      46,
+      3.4,
+      -34
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      37,
+      3.4,
+      -19.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      49.5,
+      3.4,
+      -25
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      58.5,
+      3.4,
+      -23.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      18.5,
+      3.4,
+      -4.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      47,
+      3.4,
+      2
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      37,
+      3.4,
+      -1.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      29,
+      3.4,
+      19
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      52,
+      3.4,
+      17.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      30.5,
+      3.4,
+      35
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      14.5,
+      3.4,
+      -26
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      1,
+      3.4,
+      -8
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      1,
+      3.4,
+      9.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -23.5,
+      3.4,
+      -35.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -50,
+      3.4,
+      -24.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -24,
+      3.4,
+      -20.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -54,
+      3.4,
+      -6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -63,
+      3.4,
+      6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -35,
+      3.4,
+      3
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -19.5,
+      3.4,
+      10
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36422,
+     "builder": "Qt",
+     "args": [
+      -26,
+      3.4,
+      37.5
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 36382,
+    "seed": 7606,
+    "canopy": 11027758,
+    "floorColor": 13810068,
+    "pillarColor": 11900010
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "sunset",
+   "propsLines": [
+    36995,
+    37016
+   ],
+   "placed": [
+    {
+     "line": 36996,
+     "builder": "ao",
+     "args": [
+      -1.3581,
+      57.7586,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      -6.4132,
+      -58.2589,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "ao",
+     "args": [
+      33.2674,
+      -40.535
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      9.6281,
+      -28.5624,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      41.3498,
+      -11.4825,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      43.0498,
+      -11.2825,
+      1.3,
+      0,
+      14008232
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Wg",
+     "args": [
+      42.5129,
+      9.818,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Hi",
+     "args": [
+      24.0663,
+      15.4978,
+      3.2,
+      1.6,
+      15776092
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "ao",
+     "args": [
+      24.7401,
+      35.0361
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Hi",
+     "args": [
+      -46.1995,
+      -29.9297,
+      3.2,
+      1.6,
+      15776092
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Hi",
+     "args": [
+      -50.0272,
+      1.0986,
+      3.2,
+      1.6,
+      15776092
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      -51.6317,
+      -6.2945,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      -49.9317,
+      -6.0945,
+      1.3,
+      0,
+      14008232
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "io",
+     "args": [
+      -57.3171,
+      22.2671,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Wg",
+     "args": [
+      -24.9148,
+      36.4536,
+      false
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Ln",
+     "args": [
+      -10.5058,
+      -26.1636,
+      1.2,
+      7.5,
+      14727066
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Ln",
+     "args": [
+      -0.1545,
+      1.0055,
+      1.2,
+      7.5,
+      14727066
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Ln",
+     "args": [
+      -28.6294,
+      20.599,
+      1.2,
+      7.5,
+      14727066
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36996,
+     "builder": "Ln",
+     "args": [
+      -1.9098,
+      39.246,
+      1.2,
+      7.5,
+      14727066
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 36998,
+     "builder": "ps",
+     "args": [
+      -1,
+      0,
+      1.6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36998,
+     "builder": "Hi",
+     "args": [
+      -48.5,
+      1.5,
+      3.2,
+      1.7,
+      4037285
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36998,
+     "builder": "Hi",
+     "args": [
+      -46.5,
+      -28,
+      3.2,
+      1.7,
+      8018570
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36998,
+     "builder": "It",
+     "args": [
+      43.0495,
+      -13.6143,
+      2.2,
+      14727066
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 36998,
+     "builder": "It",
+     "args": [
+      -52.9252,
+      -9.0242,
+      2.2,
+      14205870
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      36,
+      3.4,
+      -42.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      8.5,
+      3.4,
+      -28
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      43.5,
+      3.4,
+      -13.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      43,
+      3.4,
+      11.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      26.5,
+      3.4,
+      13
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      -53.5,
+      3.4,
+      -9
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      -54.5,
+      3.4,
+      22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      -27,
+      3.4,
+      37.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      -10,
+      3.4,
+      -24
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      -29,
+      3.4,
+      23
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37012,
+     "builder": "Qt",
+     "args": [
+      -3,
+      3.4,
+      36.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37015,
+     "builder": "T0",
+     "args": [
+      -3,
+      4.2,
+      36.5,
+      3.4,
+      1.1,
+      4037285,
+      "z"
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 36996,
+    "seed": 7808,
+    "canopy": 15776092,
+    "floorColor": 14008232,
+    "pillarColor": 14727066
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "abyss",
+   "propsLines": [
+    37567,
+    37607
+   ],
+   "placed": [
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      11.1282,
+      49.5927,
+      6978130
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      5.0468,
+      -52.7273,
+      9067062
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      58.3767,
+      5.2527,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      55.1934,
+      -33.3803
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      58.9325,
+      -4.4819,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      60.6325,
+      -4.2819,
+      1.3,
+      0,
+      8624034
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Hi",
+     "args": [
+      27.8838,
+      -43.9752,
+      3.2,
+      1.6,
+      7308434
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Hi",
+     "args": [
+      36.0377,
+      20.6837,
+      3.2,
+      1.6,
+      7308434
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      40.6279,
+      44.5129
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      34.124,
+      -23.1776,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Hi",
+     "args": [
+      32.1035,
+      -3.5314,
+      3.2,
+      1.6,
+      7308434
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Wg",
+     "args": [
+      19.5383,
+      0.0161,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Ln",
+     "args": [
+      3.3015,
+      -26.6512,
+      1.2,
+      7.5,
+      4872808
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      16.1431,
+      17.6361,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Ln",
+     "args": [
+      -6.0838,
+      -11.0913,
+      1.2,
+      7.5,
+      4872808
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      -6.5655,
+      9.8167
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      -27.831,
+      18.4073,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Hi",
+     "args": [
+      -19.4799,
+      -44.7364,
+      3.2,
+      1.6,
+      7308434
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Hi",
+     "args": [
+      -41.9617,
+      -27.4341,
+      3.2,
+      1.6,
+      7308434
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      -36.333,
+      42.4985
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      -55.0456,
+      -12.9659,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "io",
+     "args": [
+      -53.3456,
+      -12.7659,
+      1.3,
+      0,
+      8624034
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "Hi",
+     "args": [
+      -35.8918,
+      21.3475,
+      3.2,
+      1.6,
+      7308434
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      -55.0453,
+      22.0969
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37568,
+     "builder": "ao",
+     "args": [
+      -58.6949,
+      0.852
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 37570,
+     "builder": "It",
+     "args": [
+      -7,
+      -9,
+      2.2,
+      7308434
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37570,
+     "builder": "It",
+     "args": [
+      -3.6,
+      -9,
+      2.2,
+      7308434
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37579,
+     "builder": "so",
+     "args": [
+      35,
+      -3.5,
+      2.6,
+      14726236,
+      false
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37570,
+     "builder": "It",
+     "args": [
+      54.2166,
+      -6.5256,
+      2.2,
+      9413549
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37570,
+     "builder": "It",
+     "args": [
+      -56.997,
+      -13.1454,
+      2.2,
+      9413549
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      60.5,
+      3.4,
+      6.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      54,
+      3.4,
+      -31.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      59.5,
+      3.4,
+      -6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      30,
+      3.4,
+      -45.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      37.5,
+      3.4,
+      19.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      41.5,
+      3.4,
+      43
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      33,
+      3.4,
+      -22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      18.5,
+      3.4,
+      -1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      2.5,
+      3.4,
+      -27.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      14.5,
+      3.4,
+      20
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -4.5,
+      3.4,
+      8.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -28,
+      3.4,
+      16.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -20,
+      3.4,
+      -43
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -39.5,
+      3.4,
+      -27.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -34.5,
+      3.4,
+      40
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -53,
+      3.4,
+      -11.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -38,
+      3.4,
+      21
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37603,
+     "builder": "Qt",
+     "args": [
+      -61.5,
+      3.4,
+      0
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37605,
+     "builder": "cyl",
+     "args": [
+      "flat",
+      -104,
+      -30,
+      -110,
+      8,
+      14,
+      70,
+      4872808,
+      {
+       "collide": false,
+       "seg": 7,
+       "uvMul": 3
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 37606,
+     "builder": "cyl",
+     "args": [
+      "flat",
+      110,
+      -30,
+      -96,
+      9,
+      15,
+      82,
+      4872808,
+      {
+       "collide": false,
+       "seg": 7,
+       "uvMul": 3
+      }
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 37568,
+    "seed": 8111,
+    "canopy": 7308434,
+    "floorColor": 8624034,
+    "pillarColor": 4872808,
+    "clear": 2.4,
+    "minGap": 6.5
+   },
+   "warnings": [],
+   "skipped": []
+  },
+  {
+   "id": "corrode",
+   "propsLines": [
+    38146,
+    38182
+   ],
+   "placed": [
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      -2.2238,
+      60.1929,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "ao",
+     "args": [
+      -3.6045,
+      -62.2393,
+      9067062
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Hi",
+     "args": [
+      63.3238,
+      -23.4801,
+      3.2,
+      1.6,
+      11034178
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Wg",
+     "args": [
+      59.0796,
+      -6.2097,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      52.293,
+      16.519,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      34.9133,
+      -54.5313,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      48.6691,
+      -2.9284,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      38.1711,
+      33.576,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      36.8522,
+      -17.9617,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      38.5522,
+      -17.7617,
+      1.3,
+      0,
+      13487299
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "ao",
+     "args": [
+      17.0821,
+      -8.638
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Ln",
+     "args": [
+      17.8783,
+      -42.9143,
+      1.2,
+      7.5,
+      11118492
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      3.6656,
+      -14.785,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Ln",
+     "args": [
+      -2.3255,
+      -5.604,
+      1.2,
+      7.5,
+      11118492
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Ln",
+     "args": [
+      0.9317,
+      11.9692,
+      1.2,
+      7.5,
+      11118492
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Hi",
+     "args": [
+      -16.4768,
+      -17.8825,
+      3.2,
+      1.6,
+      11034178
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Wg",
+     "args": [
+      -16.3997,
+      43.0136,
+      true
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      -38.2157,
+      -11.8258,
+      1.5
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      -36.5157,
+      -11.6258,
+      1.3,
+      0,
+      13487299
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "ao",
+     "args": [
+      -41.3978,
+      9.1412
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Hi",
+     "args": [
+      -26.5528,
+      -48.8701,
+      3.2,
+      1.6,
+      11034178
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "io",
+     "args": [
+      -35.523,
+      -31.983,
+      1.4
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38147,
+     "builder": "Hi",
+     "args": [
+      -58.8036,
+      -20.7191,
+      3.2,
+      1.6,
+      11034178
+     ],
+     "origin": "scatter"
+    },
+    {
+     "line": 38152,
+     "builder": "us",
+     "args": [
+      35,
+      -54,
+      39,
+      -50,
+      19,
+      11034178,
+      1
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38154,
+     "builder": "ro",
+     "args": [
+      44.5,
+      -6,
+      49.5,
+      -1,
+      13625064
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38156,
+     "builder": "so",
+     "args": [
+      -36.5,
+      -32.5,
+      3,
+      9431551
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38149,
+     "builder": "It",
+     "args": [
+      47.6241,
+      -15.116,
+      2.2,
+      14868954
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38149,
+     "builder": "It",
+     "args": [
+      -41.1926,
+      -15.116,
+      2.2,
+      14868954
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      62.5,
+      3.4,
+      -22
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      61.5,
+      3.4,
+      -4.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      55,
+      3.4,
+      15.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      36,
+      3.4,
+      31
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      39,
+      3.4,
+      -15
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      17,
+      3.4,
+      -10.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      15,
+      3.4,
+      -42
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      4.5,
+      3.4,
+      -17.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      0.5,
+      3.4,
+      -6
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      0,
+      3.4,
+      13.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      -16,
+      3.4,
+      -17
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      -17.5,
+      3.4,
+      44.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      -41,
+      3.4,
+      -13
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      -41.5,
+      3.4,
+      6.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      -26.5,
+      3.4,
+      -48
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38178,
+     "builder": "Qt",
+     "args": [
+      -61,
+      3.4,
+      -23.5
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38180,
+     "builder": "box",
+     "args": [
+      "stone",
+      -102,
+      0,
+      -110,
+      -84,
+      34,
+      -92,
+      14868954,
+      {
+       "collide": false,
+       "uv": 0.25
+      }
+     ],
+     "origin": "explicit"
+    },
+    {
+     "line": 38181,
+     "builder": "box",
+     "args": [
+      "metal",
+      90,
+      0,
+      -108,
+      104,
+      28,
+      -94,
+      6713980,
+      {
+       "collide": false,
+       "uv": 0.25
+      }
+     ],
+     "origin": "explicit"
+    }
+   ],
+   "scatter": {
+    "line": 38147,
+    "seed": 8212,
+    "canopy": 11034178,
+    "floorColor": 13487299,
+    "pillarColor": 11118492
+   },
+   "warnings": [],
+   "skipped": []
+  }
+ ]
+}

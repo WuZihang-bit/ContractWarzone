@@ -1,0 +1,14 @@
+{
+  "name": "contract-warzone",
+  "version": "2.0.0",
+  "description": "契约战域 · 像素战术版（Contract Warzone）：网页端 5V5 像素风战术射击游戏，支持单机人机、训练场与联机大厅",
+  "private": true,
+  "license": "MIT",
+  "author": "yuan",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

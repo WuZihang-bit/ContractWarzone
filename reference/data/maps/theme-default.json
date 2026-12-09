@@ -1,0 +1,114 @@
+{
+ "_meta": {
+  "source": "默认地图主题 _x（行 38195–38233）；各地图的 theme 是它与地图自身覆盖项的深合并"
+ },
+ "theme": {
+  "sky": {
+   "zenith": "#296BCC",
+   "mid": "#6BA8ED",
+   "horizon": "#DBE8F2",
+   "ground": "#B2ADA3",
+   "sun": "#FFDB9E",
+   "cloudA": "#CCD9EB",
+   "cloudB": "#FFFFFF",
+   "cloud": 0.85,
+   "glow": 0.25,
+   "disc": 3
+  },
+  "fog": {
+   "color": "#D3DDE8",
+   "near": 70,
+   "far": 300
+  },
+  "sun": {
+   "dir": [
+    0.42,
+    0.78,
+    0.46
+   ],
+   "color": "#FFF0D2",
+   "intensity": 2.6
+  },
+  "hemi": {
+   "sky": "#D6E6FF",
+   "ground": "#9A8668",
+   "intensity": 1.25
+  },
+  "vm": {
+   "sky": "#FFFFFF",
+   "ground": "#9A8F80",
+   "intensity": 1.5,
+   "color": "#FFF2DC",
+   "sunIntensity": 2
+  },
+  "exposure": 1.08,
+  "ground": "#8F8A80",
+  "groundMat": "stone",
+  "trim": "#B7AB98",
+  "cap": "#FFFFFF",
+  "ceiling": "#A89F90",
+  "beam": "#7A5232",
+  "window": {
+   "glass": "#2B3A48",
+   "frame": "#E8E2D4",
+   "shutters": true,
+   "boxes": true
+  },
+  "skyline": {
+   "style": "venice",
+   "seed": 20240607,
+   "palette": [
+    "#E9DCC0",
+    "#D9A860",
+    "#CF7A55",
+    "#E3B9A2",
+    "#E6C97A",
+    "#B9C6CC",
+    "#F0EBE0",
+    "#D6B48C",
+    "#C98B6A"
+   ],
+   "accents": [
+    "#2F6B4F",
+    "#8A3B2A",
+    "#2D5A7A",
+    "#6B4A2F"
+   ],
+   "roof": "#FFFFFF"
+  },
+  "siteWalls": [
+   {
+    "key": "A",
+    "x": 63.97,
+    "y": 4.6,
+    "z": -16,
+    "rotY": -1.5707963267948966,
+    "size": 3.4
+   },
+   {
+    "key": "A",
+    "x": 55,
+    "y": 1.55,
+    "z": -29.97,
+    "rotY": 0,
+    "size": 2.4
+   },
+   {
+    "key": "B",
+    "x": -48,
+    "y": 4.6,
+    "z": -39.97,
+    "rotY": 0,
+    "size": 3.4
+   },
+   {
+    "key": "B",
+    "x": -54.97,
+    "y": 0.78,
+    "z": -28,
+    "rotY": 1.5707963267948966,
+    "size": 1.3
+   }
+  ]
+ }
+}

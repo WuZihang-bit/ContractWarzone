@@ -1,0 +1,684 @@
+/* ==========================================================================
+   ContractWarzone · Valorant Pixel-Tactical Theme (v2.0)
+   作者：yuan · 许可：MIT（见仓库根目录 LICENSE，引用或转载请保留本署名）
+   ========================================================================== */
+
+:root {
+  --teal: #00f5d4;
+  --red-glow: rgba(255, 70, 85, 0.45);
+  --teal-glow: rgba(0, 245, 212, 0.32);
+  --gold-glow: rgba(255, 210, 122, 0.35);
+  --pixel-grid: repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.018) 0 1px,
+      transparent 1px 16px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.018) 0 1px,
+      transparent 1px 16px
+    );
+}
+
+/* ---------- 全局像素战术氛围与边角装饰 ---------- */
+.screen::before {
+  background:
+    var(--pixel-grid),
+    repeating-linear-gradient(
+      115deg,
+      rgba(255, 255, 255, 0.024) 0 1px,
+      transparent 1px 12px
+    ),
+    radial-gradient(90% 65% at 50% 0%, rgba(255, 70, 85, 0.11), transparent 62%),
+    radial-gradient(60% 50% at 85% 90%, rgba(0, 245, 212, 0.06), transparent 60%);
+}
+
+.screen::after {
+  inset: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(0, 245, 212, 0.04);
+}
+
+/* ---------- 主菜单重构：无畏契约战术终端 ---------- */
+#menu {
+  background: linear-gradient(
+    102deg,
+    rgba(7, 12, 18, 0.96) 0%,
+    rgba(10, 18, 27, 0.88) 42%,
+    rgba(11, 18, 25, 0.56) 76%,
+    rgba(11, 18, 25, 0.32) 100%
+  );
+}
+
+/* 选择器多带 .screen 是为了压过 index.html 内联样式里的三行网格，否则角标和统计卡片会叠在一起 */
+#menu.screen .panel {
+  grid-template-areas:
+    "badge nav"
+    "logo nav"
+    "tag nav"
+    "stats nav"
+    "keys nav";
+  row-gap: 4px;
+}
+
+.menu-badge {
+  grid-area: badge;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-family: var(--disp);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--teal);
+  position: relative;
+  z-index: 2;
+}
+
+.menu-badge .pill {
+  padding: 3px 10px;
+  background: rgba(0, 245, 212, 0.12);
+  border: 1px solid rgba(0, 245, 212, 0.45);
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+
+.menu-badge .sep {
+  color: var(--red);
+}
+
+#menu .logo::before {
+  display: none;
+}
+
+#menu .logo {
+  text-shadow: 0 6px 32px rgba(255, 70, 85, 0.28);
+}
+
+#menu .tag {
+  margin: 8px 0 18px;
+  font-size: 14px;
+  color: #c9d5e0;
+  border-left: 3px solid var(--red);
+  padding-left: 12px;
+}
+
+.menu-stats {
+  grid-area: stats;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  max-width: 600px;
+  margin-bottom: 18px;
+}
+
+.ms-card {
+  position: relative;
+  padding: 10px 14px;
+  background: linear-gradient(155deg, rgba(22, 35, 48, 0.88), rgba(11, 18, 26, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-top: 2px solid var(--teal);
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+}
+
+.ms-card .k {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--dim);
+  font-family: var(--disp);
+}
+
+.ms-card .v {
+  margin-top: 3px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.ms-card .v em {
+  font-style: normal;
+  font-size: 11px;
+  color: var(--gold);
+  margin-left: 4px;
+}
+
+#menu .menu-list {
+  padding: 24px 22px 24px 26px;
+  gap: 9px;
+}
+
+#menu .menu-list::before {
+  background: linear-gradient(175deg, rgba(16, 26, 37, 0.94), rgba(8, 14, 21, 0.86));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-left: 3px solid var(--red);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+#menu .menu-list .btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 18px;
+}
+
+#menu .menu-list .btn small {
+  font-family: var(--disp);
+  font-size: 10px;
+  letter-spacing: 2px;
+  opacity: 0.72;
+}
+
+#menu .menu-list .btn:not(.ghost) {
+  background: linear-gradient(90deg, rgba(255, 70, 85, 0.92), rgba(214, 42, 58, 0.88));
+  box-shadow: 0 6px 24px rgba(255, 70, 85, 0.28);
+}
+
+#menu .menu-list .btn:not(.ghost):hover {
+  background: var(--red);
+  box-shadow: 0 8px 30px var(--red-glow);
+}
+
+/* ---------- 特工与地图选择：职能筛选 + 像素立绘 ---------- */
+.role-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.role-tab {
+  position: relative;
+  padding: 6px 13px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--dim);
+  background: rgba(16, 26, 36, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  cursor: pointer;
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+  transition: all 0.14s ease;
+}
+
+.role-tab:hover {
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.role-tab.on {
+  color: #fff;
+  background: rgba(255, 70, 85, 0.24);
+  border-color: var(--red);
+  box-shadow: inset 0 -2px 0 var(--red);
+}
+
+.agents {
+  max-height: min(36vh, 340px) !important;
+}
+
+.maps {
+  max-height: min(14vh, 120px) !important;
+}
+
+.agcard {
+  height: 92px !important;
+  padding: 10px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.agcard .nm {
+  padding-right: 32px;
+  font-size: 17px !important;
+}
+
+.agcard .en {
+  padding-right: 32px;
+}
+
+.agcard .ag-px {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  width: 28px;
+  height: 28px;
+  image-rendering: pixelated;
+  opacity: 0.92;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+}
+
+.agcard .ro {
+  display: inline-block;
+  padding: 1px 6px;
+  background: rgba(0, 0, 0, 0.42);
+  border-left: 2px solid var(--teal);
+  font-size: 10px;
+}
+
+.detail {
+  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.48);
+}
+
+.detail-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.detail-avatar {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  background: radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.14), rgba(10, 16, 24, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  image-rendering: pixelated;
+}
+
+.detail-avatar svg {
+  width: 52px;
+  height: 52px;
+  shape-rendering: crispEdges;
+}
+
+.detail-role-pill {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  vertical-align: middle;
+  color: var(--teal);
+  background: rgba(0, 245, 212, 0.12);
+  border: 1px solid rgba(0, 245, 212, 0.35);
+}
+
+.abil {
+  padding: 7px 9px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 7px;
+}
+
+/* ---------- 购买菜单：经济信息 + 属性条 + 枪械剪影 ---------- */
+#buyMenu {
+  background: radial-gradient(circle at 50% 25%, rgba(16, 28, 40, 0.92), rgba(7, 12, 18, 0.95));
+  backdrop-filter: blur(4px);
+}
+
+.bm-eco-strip {
+  width: min(1180px, 94vw);
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 10px;
+  padding: 7px 14px;
+  background: rgba(16, 27, 38, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 3px solid var(--teal);
+  font-size: 12px;
+  color: #c9d5e0;
+}
+
+.bm-eco-strip b {
+  color: var(--gold);
+  font-family: var(--disp);
+  font-size: 14px;
+}
+
+.bm-eco-strip .eco-tag {
+  margin-left: auto;
+  padding: 2px 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #0b1219;
+  background: var(--teal);
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+}
+
+.card .n {
+  padding-right: 46px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card .bm-bars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 8px;
+  margin-top: 6px;
+}
+
+.card .bm-bar {
+  height: 3px;
+  background: rgba(255, 255, 255, 0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.card .bm-bar i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--teal), var(--gold));
+}
+
+/* ---------- 对局内 HUD：血条 / 护甲条 / 赛点 / 动态反馈 ---------- */
+#topbar .team {
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+}
+
+#matchPointBadge {
+  position: absolute;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%) scale(var(--k));
+  transform-origin: 50% 0;
+  padding: 2px 16px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #0b1219;
+  background: var(--gold);
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  box-shadow: 0 0 16px var(--gold-glow);
+}
+
+#spikeBadge:not(.hidden) ~ #matchPointBadge {
+  top: 88px;
+}
+
+#vitals {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  min-width: 210px;
+  border-left: 3px solid var(--teal);
+}
+
+.vitals-nums {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.vitals-bars {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 6px;
+  height: 5px;
+}
+
+.vitals-bars .vbar {
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.vitals-bars .vbar i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transition: width 0.16s ease-out;
+}
+
+.vitals-bars .vbar.sh i {
+  background: var(--ally);
+}
+
+.vitals-bars .vbar.hp i {
+  background: linear-gradient(90deg, #ff4655, var(--teal));
+}
+
+#weaponBox {
+  border-right: 3px solid var(--red);
+  min-width: 195px;
+}
+
+.ammo-bar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.14);
+  margin-top: 5px;
+  overflow: hidden;
+}
+
+.ammo-bar i {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, var(--red), var(--gold));
+  transition: width 0.1s linear;
+}
+
+/* ---------- 像素风格模式切换提示 ---------- */
+.pixel-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  font-size: 10px;
+  font-family: var(--disp);
+  letter-spacing: 2px;
+  color: var(--teal);
+  border: 1px solid rgba(0, 245, 212, 0.45);
+  background: rgba(0, 245, 212, 0.1);
+  margin-left: 8px;
+}
+
+/* 菜单/特工选择/买枪面板打开时隐藏左下角联机角标，避免遮挡按钮或提示 */
+body:has(#menu:not(.hidden)) #onlineBadge,
+body:has(#agentSelect:not(.hidden)) #onlineBadge,
+body:has(#buyMenu:not(.hidden)) #onlineBadge,
+body:has(#settings:not(.hidden)) #onlineBadge,
+body:has(#skins:not(.hidden)) #onlineBadge {
+  display: none !important;
+}
+
+/* 窄屏（<= 980px）响应式兜底，防止主菜单与购买面板右侧裁切 */
+@media (max-width: 980px) {
+  #menu .panel {
+    margin-left: 24px !important;
+    grid-template-columns: 1fr !important;
+    grid-template-areas: "badge" "logo" "tag" "stats" "nav" "keys" !important;
+  }
+  .bm-body {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    max-height: 70vh;
+    overflow-y: auto;
+  }
+  .agcard .ag-px {
+    width: 24px;
+    height: 24px;
+    top: 8px;
+    bottom: auto;
+  }
+}
+
+/* ---------- 训练场控制面板 ---------- */
+#rangePanel {
+  position: absolute;
+  top: 64px;
+  left: 50%;
+  transform: translateX(-50%) scale(var(--k));
+  transform-origin: 50% 0;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  background: linear-gradient(175deg, rgba(13, 21, 30, 0.9), rgba(8, 13, 19, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 2px solid var(--teal);
+  clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.48);
+  z-index: 24;
+}
+
+.rp-modes,
+.rp-toggles {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.rp-btn,
+.rp-tog {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #cbd5e1;
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.14s ease;
+}
+
+.rp-btn small,
+.rp-tog small {
+  font-family: var(--disp);
+  font-size: 9px;
+  color: var(--dim);
+  padding: 0 4px;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.rp-btn:hover,
+.rp-tog:hover {
+  border-color: rgba(255, 255, 255, 0.42);
+  color: #fff;
+}
+
+.rp-btn.on {
+  background: rgba(255, 70, 85, 0.25);
+  border-color: var(--red);
+  color: #fff;
+  box-shadow: inset 0 -2px 0 var(--red);
+}
+
+.rp-tog.on {
+  background: rgba(0, 245, 212, 0.14);
+  border-color: rgba(0, 245, 212, 0.6);
+  color: var(--teal);
+}
+
+.rp-stats {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding-top: 3px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 11px;
+}
+
+.rp-stat {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+}
+
+.rp-stat .k {
+  color: var(--dim);
+  letter-spacing: 1px;
+}
+
+.rp-stat b {
+  color: var(--gold);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rp-stat.wide b {
+  color: #eef3f7;
+  font-size: 11px;
+}
+
+body:has(#buyMenu:not(.hidden)) #rangePanel,
+body:has(#scoreboard:not(.hidden)) #rangePanel {
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+body:has(#rangePanel:not(.hidden)) #announce {
+  top: 24%;
+}
+
+body:has(#rangePanel:not(.hidden)) #toast {
+  top: 162px;
+}
+
+/* ---------- 单人模式买枪阶段快速结束按钮 ---------- */
+.bm-skip-btn {
+  margin-left: 4px;
+  padding: 5px 14px;
+  background: linear-gradient(135deg, rgba(0, 245, 212, 0.22), rgba(0, 245, 212, 0.08));
+  border: 1px solid rgba(0, 245, 212, 0.72);
+  color: var(--teal);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+  transition: background 0.14s ease, transform 0.14s ease, color 0.14s ease;
+}
+
+.bm-skip-btn:hover {
+  background: rgba(0, 245, 212, 0.34);
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.bm-skip-btn small,
+#skipBuyHud small {
+  margin-left: 6px;
+  padding: 1px 6px;
+  background: rgba(0, 245, 212, 0.22);
+  border: 1px solid rgba(0, 245, 212, 0.5);
+  color: #fff;
+  font-family: var(--disp);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+#skipBuyHud {
+  position: absolute;
+  left: 50%;
+  bottom: 186px;
+  transform: translateX(-50%) scale(var(--k));
+  transform-origin: 50% 100%;
+  pointer-events: auto;
+  z-index: 12;
+  padding: 5px 18px;
+  background: rgba(10, 20, 28, 0.9);
+  border: 1px solid rgba(0, 245, 212, 0.72);
+  color: var(--teal);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  white-space: nowrap;
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.45);
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+#skipBuyHud:hover {
+  background: rgba(0, 245, 212, 0.28);
+  color: #fff;
+}
+
+body.piloting #skipBuyHud,
+body:has(#buyMenu:not(.hidden)) #skipBuyHud,
+body:has(#scoreboard:not(.hidden)) #skipBuyHud {
+  display: none;
+}

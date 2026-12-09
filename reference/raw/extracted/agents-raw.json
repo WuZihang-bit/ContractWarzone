@@ -1,0 +1,6566 @@
+[
+ {
+  "name": "Qi",
+  "line": 19604,
+  "unresolvedNotes": [],
+  "value": 12610815
+ },
+ {
+  "name": "aw",
+  "line": 19605,
+  "unresolvedNotes": [],
+  "value": 12
+ },
+ {
+  "name": "sw",
+  "line": 19606,
+  "unresolvedNotes": [],
+  "value": 3
+ },
+ {
+  "name": "h2",
+  "line": 19607,
+  "unresolvedNotes": [],
+  "value": 0.9
+ },
+ {
+  "name": "rw",
+  "line": 19608,
+  "unresolvedNotes": [],
+  "value": 60
+ },
+ {
+  "name": "ow",
+  "line": 19609,
+  "unresolvedNotes": [],
+  "value": 3.2
+ },
+ {
+  "name": "c2",
+  "line": 19610,
+  "unresolvedNotes": [],
+  "value": 1.6
+ },
+ {
+  "name": "lw",
+  "line": 19611,
+  "unresolvedNotes": [],
+  "value": 1.2
+ },
+ {
+  "name": "cw",
+  "line": 19612,
+  "unresolvedNotes": [],
+  "value": 45
+ },
+ {
+  "name": "dw",
+  "line": 19613,
+  "unresolvedNotes": [],
+  "value": 2
+ },
+ {
+  "name": "d2",
+  "line": 19614,
+  "unresolvedNotes": [],
+  "value": 50
+ },
+ {
+  "name": "hw",
+  "line": 19615,
+  "unresolvedNotes": [],
+  "value": 3
+ },
+ {
+  "name": "pw",
+  "line": 19616,
+  "unresolvedNotes": [],
+  "value": 150
+ },
+ {
+  "name": "p2",
+  "line": 19617,
+  "unresolvedNotes": [],
+  "value": 10
+ },
+ {
+  "name": "fw",
+  "line": 19618,
+  "unresolvedNotes": [],
+  "value": 10
+ },
+ {
+  "name": "uw",
+  "line": 19619,
+  "unresolvedNotes": [],
+  "value": 1.5
+ },
+ {
+  "name": "mw",
+  "line": 19620,
+  "unresolvedNotes": [],
+  "value": 1.5
+ },
+ {
+  "name": "gw",
+  "line": 19621,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "reyna",
+   "name": "芮娜",
+   "en": "Reyna",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#c06cff",
+   "desc": "以魂珠为食的决斗者：每次击杀都会留下魂珠，用来回复生命或瞬移突进；邪眼能夺走所有看向它的敌人的视野。",
+   "abilities": {
+    "c": {
+     "name": "睨视",
+     "en": "Leer",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 28,
+     "icon": "reyna_leer",
+     "desc": "放出穿墙飞行的邪眼，到达落点后展开约 3.2 秒：所有看得到它的敌人视野收缩 1.6 秒。邪眼可被打掉（60 生命）。"
+    },
+    "q": {
+     "name": "噬尽",
+     "en": "Devour",
+     "cost": 200,
+     "max": 2,
+     "icon": "reyna_devour",
+     "desc": "消耗 12 米内最近的魂珠：3 秒内恢复 50 点生命，超过 100 的部分算超量治疗（最多到 150，保持 10 秒后衰减）。与逐生共用 2 个充能。"
+    },
+    "e": {
+     "name": "逐生",
+     "en": "Dismiss",
+     "cost": 200,
+     "max": 2,
+     "icon": "reyna_dismiss",
+     "desc": "消耗 12 米内最近的魂珠，瞬移到它的位置，并进入 1.5 秒的隐身 + 无敌：敌人看不到你、也打不到你。开火或被侦察会立刻显形。与噬尽共用 2 个充能。没有魂珠时无法施放。"
+    },
+    "x": {
+     "name": "女皇旨令",
+     "en": "Empress",
+     "ult": 7,
+     "icon": "reyna_empress",
+     "desc": "直到阵亡或回合结束：噬尽不再需要魂珠、击杀后自动吸取魂珠回血、换弹与射速提升 10%、超量治疗不会衰减。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Xr",
+  "line": 19666,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "u2",
+  "line": 19902,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.97,
+   "w": 0.9,
+   "fem": true,
+   "skin": 13211250,
+   "torso": 4466799,
+   "pelvis": 2759240,
+   "uarm": 4466799,
+   "farm": 4466799,
+   "hand": 1840422,
+   "thigh": 4466799,
+   "shin": 2759240,
+   "boot": 2759240,
+   "sole": 12610815,
+   "eye": 13667583,
+   "brow": 2759226,
+   "lips": 9054802,
+   "hair": 2364980
+  }
+ },
+ {
+  "name": "Aw",
+  "line": 19921,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 13211250,
+   "glove": 1840422,
+   "farm": 4466799,
+   "sleeve": 4466799,
+   "cuff": 14264394,
+   "fingerless": false,
+   "rings": [
+    12610815,
+    2759240,
+    14264394
+   ],
+   "glowRing": 12610815,
+   "bracer": true
+  }
+ },
+ {
+  "name": "Ew",
+  "line": 20141,
+  "unresolvedNotes": [],
+  "value": {
+   "reyna_dismiss": "<circle cx=\"12\" cy=\"7\" r=\"3.5\"/><path d=\"M12 11v4M6 21l6-6 6 6\"/>",
+   "reyna_leer": "<path d=\"M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3v2M12 19v2\"/>",
+   "reyna_devour": "<path d=\"M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z\"/><circle cx=\"12\" cy=\"11\" r=\"2.2\"/>",
+   "reyna_empress": "<path d=\"M4 18l2-10 3 4 3-7 3 7 3-4 2 10z\"/><path d=\"M4 21h16\"/>"
+  }
+ },
+ {
+  "name": "tf",
+  "line": 20165,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "ht",
+  "line": 20177,
+  "unresolvedNotes": [],
+  "value": 6280026
+ },
+ {
+  "name": "Bw",
+  "line": 20178,
+  "unresolvedNotes": [],
+  "value": 3.5
+ },
+ {
+  "name": "kw",
+  "line": 20179,
+  "unresolvedNotes": [],
+  "value": 6.5
+ },
+ {
+  "name": "Cw",
+  "line": 20180,
+  "unresolvedNotes": [],
+  "value": 12.5
+ },
+ {
+  "name": "zw",
+  "line": 20181,
+  "unresolvedNotes": [],
+  "value": 2
+ },
+ {
+  "name": "Rw",
+  "line": 20182,
+  "unresolvedNotes": [],
+  "value": 4.5
+ },
+ {
+  "name": "jp",
+  "line": 20183,
+  "unresolvedNotes": [],
+  "value": 90
+ },
+ {
+  "name": "Pw",
+  "line": 20184,
+  "unresolvedNotes": [],
+  "value": 8
+ },
+ {
+  "name": "Kr",
+  "line": 20185,
+  "unresolvedNotes": [],
+  "value": 9
+ },
+ {
+  "name": "b2",
+  "line": 20186,
+  "unresolvedNotes": [],
+  "value": 8
+ },
+ {
+  "name": "Lw",
+  "line": 20187,
+  "unresolvedNotes": [],
+  "value": 1
+ },
+ {
+  "name": "Jp",
+  "line": 20188,
+  "unresolvedNotes": [],
+  "value": 100
+ },
+ {
+  "name": "Qc",
+  "line": 20189,
+  "unresolvedNotes": [],
+  "value": 30
+ },
+ {
+  "name": "Iw",
+  "line": 20190,
+  "unresolvedNotes": [],
+  "value": 8.333333333333334
+ },
+ {
+  "name": "Dw",
+  "line": 20191,
+  "unresolvedNotes": [],
+  "value": 12.5
+ },
+ {
+  "name": "Nw",
+  "line": 20192,
+  "unresolvedNotes": [],
+  "value": 3.3
+ },
+ {
+  "name": "e0",
+  "line": 20193,
+  "unresolvedNotes": [],
+  "value": 1
+ },
+ {
+  "name": "Uw",
+  "line": 20194,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "viper",
+   "name": "蝰蛇",
+   "en": "Viper",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#5fd35a",
+   "desc": "用化学武器封锁战场的控场者：毒雾遮蔽视线、毒墙切割战场，敌人在她的毒里会被持续腐蚀。",
+   "abilities": {
+    "c": {
+     "name": "蛇吻",
+     "en": "Snake Bite",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 3.5,
+     "icon": "viper_bite",
+     "desc": "投出毒液瓶，落地形成毒雾（6.5 秒）：范围内敌人每秒 12.5 伤害，离开后还会被腐蚀 2 秒（受到伤害翻倍）。"
+    },
+    "q": {
+     "name": "毒云",
+     "en": "Poison Cloud",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 4.5,
+     "icon": "viper_cloud",
+     "desc": "投出发射器，落地展开半径约 4.5 米的毒烟。发射器留在场上：再按 Q 关闭、再按一次重新开启（不消耗充能，关掉后要等 1 秒）。毒烟和毒墙共用燃料（100 点，开一个约 12 秒耗尽，全关时每秒回 3.3%，低于 30% 不能开启）。"
+    },
+    "e": {
+     "name": "剧毒帷幕",
+     "en": "Toxic Screen",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 90,
+     "icon": "viper_screen",
+     "desc": "免费招牌技能。沿准星方向铺出一道约 90 米长、横跨半张图的毒墙，阻挡视线；穿过它的敌人受到少量伤害并被腐蚀。毒墙铺好后可以再按 E 关闭 / 重新开启（共用燃料）。"
+    },
+    "x": {
+     "name": "蝰蛇腹地",
+     "en": "Viper's Pit",
+     "ult": 9,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 25,
+     "pvRadius": 9,
+     "icon": "viper_pit",
+     "desc": "在准星落点生成半径约 9 米的毒雾区：范围内敌人视野收缩并持续腐蚀，蝰蛇自己视野正常。蝰蛇在腹地内时它不会消失；离开后还能维持 8 秒。再按一次 X 可以提前收掉。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Qp",
+  "line": 20253,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "rl",
+  "line": 20254,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "ss",
+  "line": 20255,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "v2",
+  "line": 20533,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1,
+   "w": 0.92,
+   "fem": true,
+   "skin": 14467244,
+   "torso": 2452293,
+   "pelvis": 1186324,
+   "uarm": 2452293,
+   "farm": 1186324,
+   "hand": 1186324,
+   "thigh": 2452293,
+   "shin": 1186324,
+   "boot": 1186324,
+   "sole": 6280026,
+   "eye": 6280026,
+   "brow": 1315864,
+   "lips": 1054738,
+   "hair": 1710626
+  }
+ },
+ {
+  "name": "Vw",
+  "line": 20552,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 1186324,
+   "glove": 1186324,
+   "farm": 1186324,
+   "sleeve": 2452293,
+   "cuff": 6280026,
+   "fingerless": false,
+   "rings": [
+    2452293,
+    3817544
+   ],
+   "glowRing": 6280026,
+   "bracer": true
+  }
+ },
+ {
+  "name": "qw",
+  "line": 20752,
+  "unresolvedNotes": [],
+  "value": {
+   "viper_bite": "<path d=\"M12 3c2 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 2-10z\"/><circle cx=\"12\" cy=\"15\" r=\"1.6\"/>",
+   "viper_cloud": "<path d=\"M7 18a4 4 0 0 1 0-8 5 5 0 0 1 10 0 4 4 0 0 1 0 8z\"/><path d=\"M8 21h8M10 3v2M14 3v2\"/>",
+   "viper_screen": "<path d=\"M3 20V8M8 20V6M12 20V4M16 20V6M21 20V8\"/><path d=\"M3 20h18\"/>",
+   "viper_pit": "<path d=\"M3 20a9 9 0 0 1 18 0z\"/><path d=\"M8 20v-3M12 20v-5M16 20v-3\"/><path d=\"M12 7V3\"/>"
+  }
+ },
+ {
+  "name": "rf",
+  "line": 20776,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "sf",
+  "line": 20789,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "w2",
+  "line": 20790,
+  "unresolvedNotes": [],
+  "value": 15
+ },
+ {
+  "name": "k2",
+  "line": 20791,
+  "unresolvedNotes": [],
+  "value": 20
+ },
+ {
+  "name": "Yw",
+  "line": 20792,
+  "unresolvedNotes": [],
+  "value": 20
+ },
+ {
+  "name": "Kw",
+  "line": 20793,
+  "unresolvedNotes": [],
+  "value": 0.42
+ },
+ {
+  "name": "M2",
+  "line": 20794,
+  "unresolvedNotes": [],
+  "value": 0.7
+ },
+ {
+  "name": "C2",
+  "line": 20795,
+  "unresolvedNotes": [],
+  "value": 2
+ },
+ {
+  "name": "$w",
+  "line": 20796,
+  "unresolvedNotes": [],
+  "value": 4
+ },
+ {
+  "name": "A2",
+  "line": 20797,
+  "unresolvedNotes": [],
+  "value": 3.72
+ },
+ {
+  "name": "nf",
+  "line": 20798,
+  "unresolvedNotes": [],
+  "value": 7.25
+ },
+ {
+  "name": "Zw",
+  "line": 20799,
+  "unresolvedNotes": [],
+  "value": 20
+ },
+ {
+  "name": "jw",
+  "line": 20800,
+  "unresolvedNotes": [],
+  "value": 1
+ },
+ {
+  "name": "Jw",
+  "line": 20801,
+  "unresolvedNotes": [],
+  "value": 20
+ },
+ {
+  "name": "S2",
+  "line": 20802,
+  "unresolvedNotes": [],
+  "value": 18
+ },
+ {
+  "name": "nM",
+  "line": 20894,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "cypher",
+   "name": "零",
+   "en": "Cypher",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#7fd0ff",
+   "desc": "摩洛哥的情报贩子，用绊线、囚笼和摄像头把敌人的一举一动都变成情报。",
+   "abilities": {
+    "c": {
+     "name": "陷阱绊线",
+     "en": "Trapwire",
+     "cost": 200,
+     "max": 2,
+     "cast": "fire",
+     "pv": "wire",
+     "icon": "cypher_trap",
+     "desc": "在准星落点拉出一条约 15 米的绊线（20 生命，放下后一直有效）。敌人穿过时立刻减速 50%，0.7 秒后被电击：5 伤害 + 减速并揭露 1 秒；电击后 2 秒可再次触发。对准一条已放好的绊线再按 C 收回（返还充能）。"
+    },
+    "q": {
+     "name": "赛博囚笼",
+     "en": "Cyber Cage",
+     "cost": 100,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 3.72,
+     "icon": "cypher_cage",
+     "desc": "投出囚笼，落地后生成半径约 3.7 米的深色烟雾 7.25 秒。穿过或站在里面的敌人会被揭露 2 秒。"
+    },
+    "e": {
+     "name": "监控摄像头",
+     "en": "Spycam",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 14,
+     "icon": "cypher_cam",
+     "desc": "免费招牌技能。在准星所指的墙面安装摄像头（1 生命，放下后一直有效），它看到的敌人会被持续揭露。摄像头存在时再按 E：把它当前看到的敌人标记 4 秒（标记冷却 6 秒）。对准摄像头再按 E 收回（返还充能，20 秒后才能重新安装）；被打掉后 45 秒回充。"
+    },
+    "x": {
+     "name": "神经取骇",
+     "en": "Neural Theft",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "cypher_neural",
+     "desc": "对 18 米内准星对准的敌人尸体使用：引导 2 秒后揭露所有存活敌人 3 秒，4 秒时再揭露一次。"
+    }
+   }
+  }
+ },
+ {
+  "name": "I2",
+  "line": 21290,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.03,
+   "w": 0.98,
+   "fem": false,
+   "skin": 1778224,
+   "torso": 15265525,
+   "pelvis": 5001820,
+   "uarm": 15265525,
+   "farm": 15265525,
+   "hand": 2781136,
+   "thigh": 5001820,
+   "shin": 5001820,
+   "boot": 1316895,
+   "sole": 790035,
+   "eye": 8376575,
+   "brow": 1053724,
+   "hair": 15265525
+  }
+ },
+ {
+  "name": "lM",
+  "line": 21308,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 1778224,
+   "glove": 2781136,
+   "farm": 15265525,
+   "sleeve": 15265525,
+   "cuff": 2438221,
+   "fingerless": false,
+   "rings": [
+    13148234,
+    2438221
+   ],
+   "glowRing": 8376575,
+   "device": true
+  }
+ },
+ {
+  "name": "dM",
+  "line": 21458,
+  "unresolvedNotes": [],
+  "value": {
+   "cypher_trap": "<path d=\"M4 5v14M20 5v14\"/><path d=\"M4 9c5 4 11 4 16 0\"/><circle cx=\"12\" cy=\"14\" r=\"1.6\"/>",
+   "cypher_cage": "<path d=\"M5 21V11a7 7 0 0 1 14 0v10z\"/><path d=\"M9 21V9M15 21V9M5 15h14\"/>",
+   "cypher_cam": "<path d=\"M3 8h12v9H3zM15 11l6-3v9l-6-3\"/><circle cx=\"8\" cy=\"12.5\" r=\"2\"/>",
+   "cypher_neural": "<path d=\"M12 4a7 7 0 0 0-7 7v2l-1 3h3v3h10v-3h3l-1-3v-2a7 7 0 0 0-7-7z\"/><path d=\"M9 12h2M13 12h2M12 2v2\"/>"
+  }
+ },
+ {
+  "name": "cf",
+  "line": 21464,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "hM",
+  "line": 21476,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "pM",
+  "line": 21477,
+  "unresolvedNotes": [],
+  "value": 100
+ },
+ {
+  "name": "of",
+  "line": 21478,
+  "unresolvedNotes": [],
+  "value": 5
+ },
+ {
+  "name": "fM",
+  "line": 21479,
+  "unresolvedNotes": [],
+  "value": 18
+ },
+ {
+  "name": "D2",
+  "line": 21480,
+  "unresolvedNotes": [],
+  "value": 13
+ },
+ {
+  "name": "uM",
+  "line": 21481,
+  "unresolvedNotes": [],
+  "value": 30
+ },
+ {
+  "name": "mM",
+  "line": 21482,
+  "unresolvedNotes": [],
+  "value": 6
+ },
+ {
+  "name": "gM",
+  "line": 21483,
+  "unresolvedNotes": [],
+  "value": 80
+ },
+ {
+  "name": "xM",
+  "line": 21484,
+  "unresolvedNotes": [],
+  "value": 30
+ },
+ {
+  "name": "lf",
+  "line": 21485,
+  "unresolvedNotes": [],
+  "value": 3.5
+ },
+ {
+  "name": "bM",
+  "line": 21486,
+  "unresolvedNotes": [],
+  "value": 18
+ },
+ {
+  "name": "_M",
+  "line": 21487,
+  "unresolvedNotes": [],
+  "value": 2
+ },
+ {
+  "name": "yM",
+  "line": 21488,
+  "unresolvedNotes": [],
+  "value": 2.25
+ },
+ {
+  "name": "N2",
+  "line": 21489,
+  "unresolvedNotes": [],
+  "value": 8.5
+ },
+ {
+  "name": "vM",
+  "line": 21490,
+  "unresolvedNotes": [],
+  "value": 15
+ },
+ {
+  "name": "wM",
+  "line": 21491,
+  "unresolvedNotes": [],
+  "value": 120
+ },
+ {
+  "name": "U2",
+  "line": 21492,
+  "unresolvedNotes": [],
+  "value": 3
+ },
+ {
+  "name": "MM",
+  "line": 21493,
+  "unresolvedNotes": [],
+  "value": 5
+ },
+ {
+  "name": "TM",
+  "line": 21562,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "skye",
+   "name": "斯凯",
+   "en": "Skye",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#7bd88f",
+   "desc": "来自澳大利亚的守护者，用飞狐、导引之眼和追猎之魂为团队撕开防线，也能治疗队友。",
+   "abilities": {
+    "c": {
+     "name": "育灵",
+     "en": "Regrowth",
+     "cost": 150,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "skye_regrowth",
+     "desc": "引导 5 秒，为准星指向的队友（18 米内、需视线）每秒恢复 20 点生命，合计 100。不能治疗自己。目标满血时不会施放。"
+    },
+    "q": {
+     "name": "飞狐",
+     "en": "Trailblazer",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "skye_fox",
+     "desc": "放出一只狐狸（80 生命，可被打掉），追踪 30 米内最近的敌人，碰到第一个敌人时震荡：3.5 米内视野收缩并减速（中心 4 秒、边缘 2.5 秒），直接撞到的人再受 30 伤害。存在期间再按 Q 可提前引爆。"
+    },
+    "e": {
+     "name": "导引之眼",
+     "en": "Guiding Light",
+     "free": true,
+     "freeMax": 1,
+     "cost": 250,
+     "max": 2,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "skye_hawk",
+     "desc": "招牌技能：每回合第一只免费，第二只 250，冷却 50 秒。放出一只鹰，向前飞 2 秒后闪光（最长致盲 2.25 秒，队友和自己也会被闪）；飞行中再按 E 可让它立刻闪光。"
+    },
+    "x": {
+     "name": "追猎之魂",
+     "en": "Seekers",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "skye_seekers",
+     "desc": "放出 3 个追踪者（各 120 生命，可被打掉），各自追击最近的存活敌人。碰到时敌人视野收缩 3 秒并减速 5 秒；追踪者会被墙挡住，寿命 15 秒。"
+    }
+   }
+  }
+ },
+ {
+  "name": "O2",
+  "line": 21878,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.97,
+   "w": 0.94,
+   "fem": true,
+   "skin": 12154442,
+   "torso": 4885066,
+   "pelvis": 8022088,
+   "uarm": 12154442,
+   "farm": 12154442,
+   "hand": 3813160,
+   "thigh": 8022088,
+   "shin": 8022088,
+   "boot": 3813160,
+   "sole": 1710622,
+   "eye": 4885050,
+   "brow": 6957586,
+   "lips": 10115656,
+   "hair": 10700059
+  }
+ },
+ {
+  "name": "RM",
+  "line": 21897,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 12154442,
+   "glove": 3813160,
+   "farm": 12154442,
+   "sleeve": null,
+   "cuff": 13215834,
+   "fingerless": true,
+   "rings": [
+    3359533,
+    13215834,
+    5913122
+   ],
+   "glowRing": 8116367,
+   "bracer": true
+  }
+ },
+ {
+  "name": "LM",
+  "line": 22197,
+  "unresolvedNotes": [],
+  "value": {
+   "skye_regrowth": "<path d=\"M12 21c-5-3-8-7-8-12 5 0 8 3 8 7 0-4 3-7 8-7 0 5-3 9-8 12z\"/><path d=\"M12 13v5\"/>",
+   "skye_fox": "<path d=\"M4 4l4 5 4-2 4 2 4-5-1 9-7 6-7-6z\"/><path d=\"M9 13h2M13 13h2\"/>",
+   "skye_hawk": "<path d=\"M3 8c4 0 6 2 9 5 3-3 5-5 9-5-2 5-5 8-9 9-4-1-7-4-9-9z\"/><path d=\"M12 13v6\"/>",
+   "skye_seekers": "<path d=\"M12 3c2.5 3 3.5 5.5 3.5 8a3.5 3.5 0 0 1-7 0c0-2.5 1-5 3.5-8z\"/><path d=\"M5 9c1.5 2 2 3.5 2 5a2 2 0 0 1-4 0c0-1.5.5-3 2-5zM19 9c1.5 2 2 3.5 2 5a2 2 0 0 1-4 0c0-1.5.5-3 2-5z\"/>"
+  }
+ },
+ {
+  "name": "pf",
+  "line": 22204,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Et",
+  "line": 22216,
+  "unresolvedNotes": [],
+  "value": 16748346
+ },
+ {
+  "name": "ea",
+  "line": 22217,
+  "unresolvedNotes": [],
+  "value": 6284287
+ },
+ {
+  "name": "df",
+  "line": 22218,
+  "unresolvedNotes": [],
+  "value": 4016732
+ },
+ {
+  "name": "cl",
+  "line": 22219,
+  "unresolvedNotes": [],
+  "value": 9412789
+ },
+ {
+  "name": "dl",
+  "line": 22220,
+  "unresolvedNotes": [],
+  "value": 2436410
+ },
+ {
+  "name": "IM",
+  "line": 22221,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "kayo",
+   "name": "KAY/O",
+   "en": "KAY/O",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#ff8f3a",
+   "desc": "为战争而造的机器人。脉冲手雷与匕首能压制敌人的技能，无效命令更是让整片战场暂时失去技能。",
+   "abilities": {
+    "c": {
+     "name": "碎片溢出",
+     "en": "FRAG/ment",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 4,
+     "icon": "kayo_frag",
+     "desc": "投掷脉冲手雷，落地后每秒产生 1 次脉冲爆炸，共 4 次（半径 4 米，不需要视线）。每次中心 1 米内 60 伤害，边缘衰减到 25。"
+    },
+    "q": {
+     "name": "闪存弹",
+     "en": "FLASH/drive",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "kayo_flash",
+     "desc": "投出闪光弹，飞行约 1.6 秒后爆闪：所有看得到它的人（包括你和队友）被致盲，最长 2.25 秒。"
+    },
+    "e": {
+     "name": "零点嗅探",
+     "en": "ZERO/point",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 15,
+     "icon": "kayo_zero",
+     "desc": "免费招牌技能，冷却 50 秒。投出匕首，插住 1 秒后发出脉冲：15 米内视线可及的敌人被揭露 1.5 秒，并被压制 8 秒（无法使用任何技能）。"
+    },
+    "x": {
+     "name": "无效命令",
+     "en": "NULL/cmd",
+     "ult": 8,
+     "icon": "kayo_null",
+     "desc": "过载 12 秒：每 3 秒发出一道穿墙脉冲（42.5 米），每次让范围内的敌人被压制 4 秒；同时自身移动速度与射速提升 10%。"
+    }
+   }
+  }
+ },
+ {
+  "name": "F2",
+  "line": 22277,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.04,
+   "w": 1.08,
+   "fem": false,
+   "skin": 9412789,
+   "torso": 4016732,
+   "pelvis": 2831426,
+   "uarm": 5662073,
+   "farm": 9412789,
+   "hand": 2436410,
+   "thigh": 4016732,
+   "shin": 9412789,
+   "boot": 2436410,
+   "sole": 1712169,
+   "eye": 16748346,
+   "brow": 2436410,
+   "hair": 5662073
+  }
+ },
+ {
+  "name": "DM",
+  "line": 22295,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 9412789,
+   "glove": 2436410,
+   "farm": 9412789,
+   "sleeve": 4016732,
+   "cuff": 7373210,
+   "fingerless": false,
+   "rings": [
+    16748346,
+    7373210
+   ],
+   "glowRing": 6284287,
+   "bracer": true
+  }
+ },
+ {
+  "name": "YM",
+  "line": 22757,
+  "unresolvedNotes": [],
+  "value": {
+   "kayo_frag": "<rect x=\"10\" y=\"2.5\" width=\"4\" height=\"3.5\"/><circle cx=\"12\" cy=\"13\" r=\"5.5\"/><path d=\"M3.5 13a8.5 8.5 0 0 1 2.6-6.1M20.5 13a8.5 8.5 0 0 0-2.6-6.1M7 20l-2 2M17 20l2 2\"/>",
+   "kayo_flash": "<path d=\"M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z\"/><circle cx=\"12\" cy=\"11\" r=\"1.6\"/>",
+   "kayo_zero": "<path d=\"M12 2.5l3 3-7.5 11.5-3.5 1 1-3.5z\"/><path d=\"M15 5.5l3-3M17 13a6 6 0 0 1-4.5 7.5M14 15.5a2.5 2.5 0 0 1-2 2.5\"/>",
+   "kayo_null": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M6 6l12 12M12 7v4.5\"/>"
+  }
+ },
+ {
+  "name": "uf",
+  "line": 22764,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "jt",
+  "line": 22766,
+  "unresolvedNotes": [],
+  "value": 9403370
+ },
+ {
+  "name": "Ti",
+  "line": 22767,
+  "unresolvedNotes": [],
+  "value": 5234904
+ },
+ {
+  "name": "rs",
+  "line": 22768,
+  "unresolvedNotes": [],
+  "value": 1709096
+ },
+ {
+  "name": "hl",
+  "line": 22769,
+  "unresolvedNotes": [],
+  "value": 6.58
+ },
+ {
+  "name": "ff",
+  "line": 22770,
+  "unresolvedNotes": [],
+  "value": 4.5
+ },
+ {
+  "name": "KM",
+  "line": 22771,
+  "unresolvedNotes": [],
+  "value": 75
+ },
+ {
+  "name": "i0",
+  "line": 22772,
+  "unresolvedNotes": [],
+  "value": 40
+ },
+ {
+  "name": "G2",
+  "line": 22773,
+  "unresolvedNotes": [],
+  "value": 20
+ },
+ {
+  "name": "$M",
+  "line": 22774,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "fade",
+   "name": "黑梦",
+   "en": "Fade",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#8f7bea",
+   "desc": "来自伊斯坦布尔的赏金猎人，用噩梦追踪猎物。她的幽影会缠住敌人、揭露位置，并让他们看不清眼前的一切。",
+   "abilities": {
+    "c": {
+     "name": "幽爪",
+     "en": "Prowler",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "icon": "fade_prowler",
+     "desc": "放出一只追踪幽影（60 生命，可被击落），朝 30 米内最近的敌人飞去。命中后敌人视野收缩 2.75 秒并被揭露。"
+    },
+    "q": {
+     "name": "幽瞳",
+     "en": "Seize",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6.6,
+     "icon": "fade_seize",
+     "desc": "投出幽瞳，落地后把 6.6 米内的敌人束缚 4.5 秒：可以在圈内走动和开枪，但出不去；同时被揭露，并被夺走最多 75 点生命（不会致死）。"
+    },
+    "e": {
+     "name": "诡眼",
+     "en": "Haunt",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 50,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 20,
+     "icon": "fade_haunt",
+     "desc": "免费招牌技能，冷却 50 秒。投出诡眼（1 生命，可被击落），落地后揭露 20 米内视线可及的敌人 2 秒；碰到诡眼的敌人会留下 12 秒的幽影轨迹。"
+    },
+    "x": {
+     "name": "夜幕",
+     "en": "Nightfall",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 40,
+     "icon": "fade_nightfall",
+     "desc": "向前方放出一片 40 米长、20 米宽的噩梦波（穿墙）。被波及的敌人视野收缩并被揭露 8 秒。"
+    }
+   }
+  }
+ },
+ {
+  "name": "a0",
+  "line": 22833,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.98,
+   "w": 0.92,
+   "fem": true,
+   "skin": 14268576,
+   "torso": 2042442,
+   "pelvis": 1381148,
+   "uarm": 1381148,
+   "farm": 1381148,
+   "hand": 2762288,
+   "thigh": 1381148,
+   "shin": 1381148,
+   "boot": 1381148,
+   "sole": 920596,
+   "eye": 9067050,
+   "brow": 1710112,
+   "lips": 1710622,
+   "hair": 1710112
+  }
+ },
+ {
+  "name": "ZM",
+  "line": 22852,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 14268576,
+   "glove": 2762288,
+   "farm": 1381148,
+   "sleeve": 1381148,
+   "cuff": 2042442,
+   "fingerless": true,
+   "rings": [
+    5234904
+   ],
+   "glowRing": 9403370
+  }
+ },
+ {
+  "name": "sA",
+  "line": 23339,
+  "unresolvedNotes": [],
+  "value": {
+   "fade_prowler": "<path d=\"M5 4c2.5 5 2.5 11 0 16M10 3c2.5 6 2.5 12 0 18M15 3c2.5 6 2.5 12 0 18M20 4c-2.5 5-2.5 11 0 16\"/>",
+   "fade_haunt": "<path d=\"M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z\"/><path d=\"M12 9v6M6 4l1 2M12 2.5V4M18 4l-1 2\"/>",
+   "fade_seize": "<circle cx=\"8.5\" cy=\"12\" r=\"5\"/><circle cx=\"15.5\" cy=\"12\" r=\"5\"/><path d=\"M12 9v6\"/>",
+   "fade_nightfall": "<path d=\"M14 3a8.5 8.5 0 1 0 7 12 6.5 6.5 0 0 1-7-12z\"/><path d=\"M3 18c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 6 0\"/>"
+  }
+ },
+ {
+  "name": "wf",
+  "line": 23345,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "mf",
+  "line": 23370,
+  "unresolvedNotes": [],
+  "value": {
+   "stand": 0,
+   "walk": 1.1,
+   "run": 5,
+   "jump": 8.5,
+   "crouchMul": 0.72,
+   "spray": 0.11,
+   "sprayMax": 1.3
+  }
+ },
+ {
+  "name": "W2",
+  "line": 23371,
+  "unresolvedNotes": [],
+  "value": {
+   "stand": 0,
+   "walk": 1.2,
+   "run": 3,
+   "jump": 6.5,
+   "crouchMul": 0.8,
+   "spray": 0.1,
+   "sprayMax": 1.6
+  }
+ },
+ {
+  "name": "gf",
+  "line": 23372,
+  "unresolvedNotes": [],
+  "value": {
+   "stand": 0,
+   "walk": 1,
+   "run": 3.6,
+   "jump": 7.5,
+   "crouchMul": 0.8,
+   "spray": 0.18,
+   "sprayMax": 1.6
+  }
+ },
+ {
+  "name": "r0",
+  "line": 23373,
+  "unresolvedNotes": [],
+  "value": {
+   "stand": 0,
+   "walk": 2.6,
+   "run": 7,
+   "jump": 10,
+   "crouchMul": 1,
+   "spray": 0,
+   "sprayMax": 0,
+   "unscoped": 5.5
+  }
+ },
+ {
+  "name": "xf",
+  "line": 23374,
+  "unresolvedNotes": [],
+  "value": {
+   "stand": 0,
+   "walk": 0.4,
+   "run": 1.2,
+   "jump": 2,
+   "crouchMul": 1,
+   "spray": 0,
+   "sprayMax": 0
+  }
+ },
+ {
+  "name": "q2",
+  "line": 23375,
+  "unresolvedNotes": [],
+  "value": {
+   "stand": 0,
+   "walk": 2.2,
+   "run": 6.5,
+   "jump": 9,
+   "crouchMul": 0.65,
+   "spray": 0.05,
+   "sprayMax": 1.6
+  }
+ },
+ {
+  "name": "un",
+  "line": 23376,
+  "unresolvedNotes": [
+   "已按原算法复算后坐力模式 qt(0.7, 0.35, 12, 3) (行 23393)",
+   "已按原算法复算后坐力模式 qt(3.5, 0.8, 6, 5) (行 23424)",
+   "已按原算法复算后坐力模式 qt(0.75, 0.5, 16, 7) (行 23446)",
+   "已按原算法复算后坐力模式 qt(0.8, 0.3, 12, 9) (行 23468)",
+   "已按原算法复算后坐力模式 qt(2.6, 0.6, 8, 11) (行 23491)",
+   "已按原算法复算后坐力模式 qt(0.5, 0.55, 24, 13) (行 23517)",
+   "已按原算法复算后坐力模式 qt(0.48, 0.45, 24, 15) (行 23543)",
+   "已按原算法复算后坐力模式 qt(4.2, 0.8, 6, 17) (行 23573)",
+   "已按原算法复算后坐力模式 qt(2.4, 0.7, 10, 19) (行 23602)",
+   "已按原算法复算后坐力模式 qt(0.62, 0.42, 24, 21) (行 23624)",
+   "已按原算法复算后坐力模式 qt(1.15, 0.35, 14, 23) (行 23647)",
+   "已按原算法复算后坐力模式 qt(0.62, 0.36, 24, 25) (行 23675)",
+   "已按原算法复算后坐力模式 qt(0.72, 0.44, 24, 27) (行 23699)",
+   "已按原算法复算后坐力模式 qt(3.2, 0.4, 4, 29) (行 23722)",
+   "已按原算法复算后坐力模式 qt(3.4, 0.5, 4, 31) (行 23745)",
+   "已按原算法复算后坐力模式 qt(4.5, 0.5, 4, 33) (行 23768)",
+   "已按原算法复算后坐力模式 qt(0.34, 0.42, 30, 35) (行 23792)",
+   "已按原算法复算后坐力模式 qt(0.3, 0.5, 30, 37) (行 23816)",
+   "已按原算法复算后坐力模式 qt(0.3, 0.2, 4, 41) (行 23839)",
+   "已按原算法复算后坐力模式 qt(2, 0.5, 2, 43) (行 23862)",
+   "已按原算法复算后坐力模式 qt(1, 0.3, 3, 45) (行 23886)",
+   "已按原算法复算后坐力模式 qt(1.6, 0.5, 8, 37) (行 23910)",
+   "已按原算法复算后坐力模式 qt(4, 0.5, 4, 33) (行 23932)",
+   "已按原算法复算后坐力模式 qt(0, 0, 2, 1) (行 23956)",
+   "已按原算法复算后坐力模式 qt(0, 0, 2, 1) (行 23979)"
+  ],
+  "value": {
+   "classic": {
+    "id": "classic",
+    "name": "经典",
+    "en": "Classic",
+    "cls": "sidearm",
+    "cost": 0,
+    "dmg": [
+     78,
+     26,
+     22
+    ],
+    "range": 30,
+    "rpm": 405,
+    "auto": false,
+    "mag": 12,
+    "reserve": 36,
+    "reload": 1.75,
+    "equip": 0.6,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 1,
+     "run": 3.6,
+     "jump": 7.5,
+     "crouchMul": 0.8,
+     "spray": 0.18,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.24499999999999997,
+      0.24499999999999997,
+      0.6190500471536351,
+      0.5870534336419753,
+      0.630422046467764,
+      0.6172278806584361,
+      0.6432916881001371,
+      0.7577647033607681,
+      0.7012796424897119,
+      0.126,
+      0.126,
+      0.126
+     ],
+     "rh": [
+      -0.014849569187242796,
+      0.022751350308641973,
+      0.00830619855967078,
+      0.02426999742798354,
+      0,
+      -0.05692969949320214,
+      -0.17498657007371762,
+      -0.17567546253501876,
+      0.04079222169767277,
+      0.2880783076540269,
+      0.3394614337957802,
+      0.15999934231230453
+     ],
+     "v": 0.7,
+     "h": 0.35,
+     "n": 12,
+     "seed": 3
+    },
+    "pen": 1,
+    "penMul": 0.45,
+    "burst": 3,
+    "burstRpm": 540,
+    "sound": {
+     "g": 0.55,
+     "p": 1.25,
+     "d": 0.14,
+     "lp": 5200,
+     "boom": 150
+    },
+    "desc": "免费配枪。右键三连发。"
+   },
+   "shorty": {
+    "id": "shorty",
+    "name": "短炮",
+    "en": "Shorty",
+    "cls": "sidearm",
+    "cost": 200,
+    "dmg": [
+     36,
+     12,
+     10
+    ],
+    "falloff": [
+     [
+      0,
+      36,
+      12,
+      10
+     ],
+     [
+      7,
+      18,
+      6,
+      5
+     ],
+     [
+      15,
+      9,
+      3,
+      2
+     ]
+    ],
+    "range": 30,
+    "rpm": 200,
+    "auto": false,
+    "mag": 2,
+    "reserve": 10,
+    "reload": 1.75,
+    "equip": 0.6,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 0.4,
+     "run": 1.2,
+     "jump": 2,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "cone": 3,
+    "pellets": 15,
+    "recoil": {
+     "rv": [
+      1.2249999999999999,
+      1.2249999999999999,
+      3.6220611496913584,
+      3.0902931027091904,
+      2.814363533093278,
+      3.829089720507545
+     ],
+     "rh": [
+      0.046676440329218104,
+      0.0029300411522633807,
+      0.006085390946502053,
+      -0.05754938271604938,
+      0,
+      -0.08395280356797194
+     ],
+     "v": 3.5,
+     "h": 0.8,
+     "n": 6,
+     "seed": 5
+    },
+    "pen": 0,
+    "penMul": 0,
+    "sound": {
+     "g": 0.85,
+     "p": 0.8,
+     "d": 0.26,
+     "lp": 3600,
+     "boom": 95
+    },
+    "desc": "近距离双管霰弹枪。"
+   },
+   "frenzy": {
+    "id": "frenzy",
+    "name": "狂徒",
+    "en": "Frenzy",
+    "cls": "sidearm",
+    "cost": 450,
+    "dmg": [
+     78,
+     26,
+     22
+    ],
+    "range": 30,
+    "rpm": 600,
+    "auto": true,
+    "mag": 13,
+    "reserve": 39,
+    "reload": 1.5,
+    "equip": 0.6,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 1,
+     "run": 3.6,
+     "jump": 7.5,
+     "crouchMul": 0.8,
+     "spray": 0.18,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.26249999999999996,
+      0.26249999999999996,
+      0.6265440136316872,
+      0.695425507973251,
+      0.7932036072530865,
+      0.7172228652263375,
+      0.6703412744341564,
+      0.6371653163580246,
+      0.7675792502572016,
+      0.135,
+      0.135,
+      0.135,
+      0.135,
+      0.135,
+      0.135,
+      0.135
+     ],
+     "rh": [
+      0.0045592206790123465,
+      -0.028839377572016458,
+      -0.0042592592592592595,
+      -0.031608153292181064,
+      0,
+      0.12499900916323985,
+      0.16574230752054583,
+      -0.04683563891878212,
+      -0.41391323454282686,
+      -0.4839039987556307,
+      -0.22482373226730074,
+      0.18714425057287837,
+      0.4718478347220524,
+      0.43567898610487604,
+      0.1032337409688983,
+      -0.29941392785261856
+     ],
+     "v": 0.75,
+     "h": 0.5,
+     "n": 16,
+     "seed": 7
+    },
+    "pen": 1,
+    "penMul": 0.45,
+    "sound": {
+     "g": 0.5,
+     "p": 1.35,
+     "d": 0.12,
+     "lp": 5600,
+     "boom": 170
+    },
+    "desc": "全自动手枪，近距离泼水。"
+   },
+   "ghost": {
+    "id": "ghost",
+    "name": "鬼魅",
+    "en": "Ghost",
+    "cls": "sidearm",
+    "cost": 500,
+    "dmg": [
+     105,
+     30,
+     25
+    ],
+    "range": 30,
+    "rpm": 405,
+    "auto": false,
+    "mag": 15,
+    "reserve": 45,
+    "reload": 1.5,
+    "equip": 0.6,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 1,
+     "run": 3.6,
+     "jump": 7.5,
+     "crouchMul": 0.8,
+     "spray": 0.18,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.27999999999999997,
+      0.27999999999999997,
+      0.7887275377229082,
+      0.7772217078189301,
+      0.7688846021947874,
+      0.654854938271605,
+      0.7049507887517147,
+      0.7264561042524006,
+      0.8273955761316872,
+      0.144,
+      0.144,
+      0.144
+     ],
+     "rh": [
+      -0.012032600308641976,
+      0.009293981481481481,
+      -0.007393132716049381,
+      -0.016348765432098764,
+      0,
+      -0.030939229343781953,
+      -0.1434952524405282,
+      -0.1912956563444324,
+      -0.04968125263449282,
+      0.1894832963154716,
+      0.2997928166243753,
+      0.20623311614347814
+     ],
+     "v": 0.8,
+     "h": 0.3,
+     "n": 12,
+     "seed": 9
+    },
+    "pen": 1,
+    "penMul": 0.5,
+    "silenced": true,
+    "sound": {
+     "g": 0.34,
+     "p": 1.1,
+     "d": 0.1,
+     "lp": 2400,
+     "boom": 120
+    },
+    "desc": "消音手枪，精准稳定。"
+   },
+   "sheriff": {
+    "id": "sheriff",
+    "name": "正义",
+    "en": "Sheriff",
+    "cls": "sidearm",
+    "cost": 800,
+    "dmg": [
+     159,
+     55,
+     46
+    ],
+    "range": 30,
+    "rpm": 240,
+    "auto": false,
+    "mag": 6,
+    "reserve": 24,
+    "reload": 2.25,
+    "equip": 0.7,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 1.3,
+     "run": 5.5,
+     "jump": 9,
+     "crouchMul": 0.75,
+     "spray": 0.5,
+     "sprayMax": 2.5
+    },
+    "recoil": {
+     "rv": [
+      0.9099999999999999,
+      0.9099999999999999,
+      2.044709747942387,
+      2.6411326731824416,
+      2.247977409122085,
+      2.680184499314129,
+      2.2583303755144035,
+      2.513124914266118
+     ],
+     "rh": [
+      0.03639853395061728,
+      -0.01821682098765432,
+      -0.024461419753086414,
+      -0.027465277777777776,
+      0,
+      -0.09849776132940229,
+      0.03996961242598266,
+      0.37463109563431785
+     ],
+     "v": 2.6,
+     "h": 0.6,
+     "n": 8,
+     "seed": 11
+    },
+    "pen": 2,
+    "penMul": 0.6,
+    "sound": {
+     "g": 0.95,
+     "p": 0.85,
+     "d": 0.24,
+     "lp": 4200,
+     "boom": 105
+    },
+    "desc": "大威力左轮，一枪头。"
+   },
+   "stinger": {
+    "id": "stinger",
+    "name": "蜂刺",
+    "en": "Stinger",
+    "cls": "smg",
+    "cost": 1100,
+    "dmg": [
+     67,
+     27,
+     23
+    ],
+    "falloff": [
+     [
+      0,
+      67,
+      27,
+      23
+     ],
+     [
+      20,
+      57,
+      23,
+      19
+     ]
+    ],
+    "range": 50,
+    "rpm": 960,
+    "auto": true,
+    "mag": 30,
+    "reserve": 90,
+    "reload": 2.25,
+    "equip": 0.7,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 1.2,
+     "run": 3,
+     "jump": 6.5,
+     "crouchMul": 0.8,
+     "spray": 0.1,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.175,
+      0.175,
+      0.4684721150548697,
+      0.5300566915294924,
+      0.38405381944444444,
+      0.4465558556241427,
+      0.4279943629972565,
+      0.5125514403292181,
+      0.527927704903978,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09,
+      0.09
+     ],
+     "rh": [
+      0.006290412808641978,
+      0.03206352880658436,
+      -0.03129185956790124,
+      -0.020380272633744857,
+      0,
+      0.13186939540131165,
+      0.23258037856430694,
+      0.06488920354403861,
+      -0.3509586752913711,
+      -0.5497725592475695,
+      -0.374722571055525,
+      0.05515139668890003,
+      0.44752055562890797,
+      0.5355606516154232,
+      0.2594014517018079,
+      -0.19315947933284283,
+      -0.5143654533569965,
+      -0.48578558074936995,
+      -0.12685513826006764,
+      0.31834107430826264,
+      0.547054625632811,
+      0.4037525912838852,
+      -0.014114814923305768,
+      -0.42238367119722176
+     ],
+     "v": 0.5,
+     "h": 0.55,
+     "n": 24,
+     "seed": 13
+    },
+    "pen": 1,
+    "penMul": 0.45,
+    "sound": {
+     "g": 0.5,
+     "p": 1.3,
+     "d": 0.11,
+     "lp": 5400,
+     "boom": 160
+    },
+    "desc": "射速极快，贴脸压制。"
+   },
+   "spectre": {
+    "id": "spectre",
+    "name": "骇灵",
+    "en": "Spectre",
+    "cls": "smg",
+    "cost": 1600,
+    "dmg": [
+     78,
+     26,
+     22
+    ],
+    "falloff": [
+     [
+      0,
+      78,
+      26,
+      22
+     ],
+     [
+      20,
+      66,
+      22,
+      18
+     ]
+    ],
+    "range": 50,
+    "rpm": 800,
+    "auto": true,
+    "mag": 30,
+    "reserve": 90,
+    "reload": 2.25,
+    "equip": 0.7,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 1.2,
+     "run": 3,
+     "jump": 6.5,
+     "crouchMul": 0.8,
+     "spray": 0.1,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.16799999999999998,
+      0.16799999999999998,
+      0.5219815843621398,
+      0.3621151234567901,
+      0.4903721193415638,
+      0.36258395061728393,
+      0.404826646090535,
+      0.5201372427983539,
+      0.5119972222222222,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999,
+      0.08639999999999999
+     ],
+     "rh": [
+      -0.017005497685185184,
+      -0.0013697916666666665,
+      -0.0328587962962963,
+      -0.012750578703703705,
+      0,
+      -0.01592545820345031,
+      -0.18835690005444303,
+      -0.32516076373087255,
+      -0.19555452993235353,
+      0.17542229726087036,
+      0.4271060491415526,
+      0.38834329061702483,
+      0.08549400410794698,
+      -0.2754940870460909,
+      -0.44913691259072835,
+      -0.3173514979633024,
+      0.030243632636463715,
+      0.3572720735841086,
+      0.44134346148531883,
+      0.2252864186695868,
+      -0.14397298284788915,
+      -0.41532590295437477,
+      -0.4042432091508103,
+      -0.1182615068016102
+     ],
+     "v": 0.48,
+     "h": 0.45,
+     "n": 24,
+     "seed": 15
+    },
+    "pen": 1,
+    "penMul": 0.5,
+    "silenced": true,
+    "sound": {
+     "g": 0.36,
+     "p": 1.05,
+     "d": 0.1,
+     "lp": 2300,
+     "boom": 120
+    },
+    "desc": "消音冲锋枪，中近距离全能。"
+   },
+   "bucky": {
+    "id": "bucky",
+    "name": "獠犬",
+    "en": "Bucky",
+    "cls": "shotgun",
+    "cost": 850,
+    "dmg": [
+     40,
+     20,
+     17
+    ],
+    "falloff": [
+     [
+      0,
+      40,
+      20,
+      17
+     ],
+     [
+      8,
+      26,
+      13,
+      11
+     ],
+     [
+      16,
+      18,
+      9,
+      7
+     ]
+    ],
+    "range": 30,
+    "rpm": 66,
+    "auto": false,
+    "mag": 5,
+    "reserve": 10,
+    "reload": 2.5,
+    "equip": 0.8,
+    "speed": 5.06,
+    "spread": {
+     "stand": 0,
+     "walk": 0.4,
+     "run": 1.2,
+     "jump": 2,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "cone": 2.6,
+    "pellets": 15,
+    "recoil": {
+     "rv": [
+      1.47,
+      1.47,
+      3.7295119598765436,
+      3.3545384516460905,
+      3.885460005144033,
+      4.06414994855967
+     ],
+     "rh": [
+      0.050386316872427984,
+      -0.0515082304526749,
+      0.048684156378600824,
+      -0.015691358024691356,
+      0,
+      -0.168246193045552
+     ],
+     "v": 4.2,
+     "h": 0.8,
+     "n": 6,
+     "seed": 17
+    },
+    "pen": 0,
+    "penMul": 0,
+    "sound": {
+     "g": 1,
+     "p": 0.72,
+     "d": 0.3,
+     "lp": 3200,
+     "boom": 85
+    },
+    "desc": "泵动霰弹枪，卡点利器。"
+   },
+   "judge": {
+    "id": "judge",
+    "name": "判官",
+    "en": "Judge",
+    "cls": "shotgun",
+    "cost": 1850,
+    "dmg": [
+     34,
+     17,
+     14
+    ],
+    "falloff": [
+     [
+      0,
+      34,
+      17,
+      14
+     ],
+     [
+      10,
+      26,
+      13,
+      11
+     ],
+     [
+      20,
+      20,
+      10,
+      8
+     ]
+    ],
+    "range": 30,
+    "rpm": 210,
+    "auto": true,
+    "mag": 7,
+    "reserve": 21,
+    "reload": 2.2,
+    "equip": 0.8,
+    "speed": 5.06,
+    "spread": {
+     "stand": 0,
+     "walk": 0.4,
+     "run": 1.2,
+     "jump": 2,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "cone": 3,
+    "pellets": 12,
+    "recoil": {
+     "rv": [
+      0.84,
+      0.84,
+      2.4923914609053495,
+      2.023182613168724,
+      1.98866512345679,
+      1.9918230452674897,
+      1.9636538065843618,
+      2.041564814814815,
+      2.6118523662551443,
+      0.432
+     ],
+     "rh": [
+      0.00962905092592593,
+      0.016991383744855967,
+      0.03131095679012346,
+      -0.0076256430041152234,
+      0,
+      0.1472993967279062,
+      0.33640345357574075,
+      0.2241636385487511,
+      -0.27828897818500303,
+      -0.6662169219736475
+     ],
+     "v": 2.4,
+     "h": 0.7,
+     "n": 10,
+     "seed": 19
+    },
+    "pen": 0,
+    "penMul": 0,
+    "sound": {
+     "g": 0.9,
+     "p": 0.78,
+     "d": 0.22,
+     "lp": 3400,
+     "boom": 95
+    },
+    "desc": "全自动霰弹枪，守小道神器。"
+   },
+   "bulldog": {
+    "id": "bulldog",
+    "name": "斗牛犬",
+    "en": "Bulldog",
+    "cls": "rifle",
+    "cost": 2050,
+    "dmg": [
+     115,
+     35,
+     30
+    ],
+    "range": 50,
+    "rpm": 600,
+    "auto": true,
+    "mag": 24,
+    "reserve": 72,
+    "reload": 2.5,
+    "equip": 0.9,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 1.1,
+     "run": 5,
+     "jump": 8.5,
+     "crouchMul": 0.72,
+     "spray": 0.11,
+     "sprayMax": 1.3
+    },
+    "recoil": {
+     "rv": [
+      0.217,
+      0.217,
+      0.5201885845336076,
+      0.5501172453703704,
+      0.6709090749314128,
+      0.646162628600823,
+      0.4994653077846365,
+      0.5636843964334705,
+      0.6814279192386832,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999
+     ],
+     "rh": [
+      -0.014897955246913579,
+      -0.015568518518518518,
+      0.01201396604938272,
+      -0.0009128086419753096,
+      0,
+      0.01477143778056998,
+      -0.13670208418991184,
+      -0.31497752805978574,
+      -0.28094212455877016,
+      0.0491359030572329,
+      0.34579986030999427,
+      0.4073082562507215,
+      0.19183330830056097,
+      -0.1540947556552647,
+      -0.3952331915040405,
+      -0.36759973451873096,
+      -0.08998606692427283,
+      0.24882115944973443,
+      0.4184216100770427,
+      0.30348126160007666,
+      -0.01783657458111964,
+      -0.32702493880779554,
+      -0.4138253212133056,
+      -0.21921053587464676
+     ],
+     "v": 0.62,
+     "h": 0.42,
+     "n": 24,
+     "seed": 21
+    },
+    "pen": 2,
+    "penMul": 0.55,
+    "ads": {
+     "zoom": 1.25,
+     "spreadMul": 0.9,
+     "rpmMul": 1,
+     "moveMul": 0.76
+    },
+    "sound": {
+     "g": 0.75,
+     "p": 1,
+     "d": 0.18,
+     "lp": 4600,
+     "boom": 120
+    },
+    "desc": "性价比步枪，可开镜。"
+   },
+   "guardian": {
+    "id": "guardian",
+    "name": "戍卫",
+    "en": "Guardian",
+    "cls": "rifle",
+    "cost": 2250,
+    "dmg": [
+     195,
+     65,
+     49
+    ],
+    "range": 50,
+    "rpm": 315,
+    "auto": true,
+    "mag": 12,
+    "reserve": 36,
+    "reload": 2.5,
+    "equip": 0.9,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 1.4,
+     "run": 5.5,
+     "jump": 9,
+     "crouchMul": 0.7,
+     "spray": 0.25,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.40249999999999997,
+      0.40249999999999997,
+      1.1379609375,
+      1.0713158543381345,
+      1.1334542073902605,
+      1.0401397033607682,
+      0.9119377250514403,
+      1.1128374699931411,
+      0.8738651727537722,
+      0.207,
+      0.207,
+      0.207,
+      0.207,
+      0.207
+     ],
+     "rh": [
+      0.022855549125514404,
+      0.018056777263374485,
+      0.0043677983539094625,
+      0.0022914737654320958,
+      0,
+      -0.08389484353668167,
+      -0.07338816031281548,
+      0.10637968386815544,
+      0.33399978307244393,
+      0.2990288766232328,
+      0.06070825433606224,
+      -0.21889602726743204,
+      -0.34964363173143226,
+      -0.24262178075008978
+     ],
+     "v": 1.15,
+     "h": 0.35,
+     "n": 14,
+     "seed": 23
+    },
+    "pen": 2,
+    "penMul": 0.6,
+    "ads": {
+     "zoom": 1.5,
+     "spreadMul": 0.85,
+     "rpmMul": 1,
+     "moveMul": 0.76
+    },
+    "sound": {
+     "g": 0.85,
+     "p": 0.92,
+     "d": 0.2,
+     "lp": 4300,
+     "boom": 110
+    },
+    "desc": "高伤害半自动步枪，一枪头。"
+   },
+   "phantom": {
+    "id": "phantom",
+    "name": "幻象",
+    "en": "Phantom",
+    "cls": "rifle",
+    "cost": 2900,
+    "dmg": [
+     156,
+     39,
+     33
+    ],
+    "falloff": [
+     [
+      0,
+      156,
+      39,
+      33
+     ],
+     [
+      15,
+      140,
+      35,
+      29
+     ],
+     [
+      30,
+      124,
+      31,
+      26
+     ]
+    ],
+    "range": 50,
+    "rpm": 660,
+    "auto": true,
+    "mag": 30,
+    "reserve": 90,
+    "reload": 2.5,
+    "equip": 0.9,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 1.1,
+     "run": 5,
+     "jump": 8.5,
+     "crouchMul": 0.72,
+     "spray": 0.11,
+     "sprayMax": 1.3
+    },
+    "recoil": {
+     "rv": [
+      0.217,
+      0.217,
+      0.4898301654663923,
+      0.6050407193072702,
+      0.5512502443415638,
+      0.47537931241426606,
+      0.4838414566186557,
+      0.6362447016460905,
+      0.47782670181755826,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999,
+      0.11159999999999999
+     ],
+     "rh": [
+      0.005786805555555558,
+      -0.0035101851851851843,
+      -0.0013125000000000014,
+      0.005496296296296294,
+      0,
+      0.05915891931120698,
+      0.1799988737142637,
+      0.17891191085545938,
+      -0.04512082539471448,
+      -0.298107183051808,
+      -0.34837060756816984,
+      -0.16173027598159903,
+      0.13489209491380633,
+      0.3397832942940573,
+      0.31361040006090346,
+      0.07417186253482776,
+      -0.21570604171713548,
+      -0.3588965665325716,
+      -0.2580253283378367,
+      0.01831183070375041,
+      0.28219632760738544,
+      0.35417780939927157,
+      0.18530644209258174,
+      -0.10957955218924172
+     ],
+     "v": 0.62,
+     "h": 0.36,
+     "n": 24,
+     "seed": 25
+    },
+    "pen": 2,
+    "penMul": 0.55,
+    "silenced": true,
+    "ads": {
+     "zoom": 1.25,
+     "spreadMul": 0.9,
+     "rpmMul": 0.9,
+     "moveMul": 0.76
+    },
+    "sound": {
+     "g": 0.42,
+     "p": 0.95,
+     "d": 0.11,
+     "lp": 2100,
+     "boom": 115
+    },
+    "desc": "消音步枪，射速快、距离衰减。"
+   },
+   "vandal": {
+    "id": "vandal",
+    "name": "暴徒",
+    "en": "Vandal",
+    "cls": "rifle",
+    "cost": 2900,
+    "dmg": [
+     160,
+     40,
+     34
+    ],
+    "range": 50,
+    "rpm": 585,
+    "auto": true,
+    "mag": 25,
+    "reserve": 75,
+    "reload": 2.5,
+    "equip": 0.9,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 1.1,
+     "run": 5,
+     "jump": 8.5,
+     "crouchMul": 0.72,
+     "spray": 0.11,
+     "sprayMax": 1.3
+    },
+    "recoil": {
+     "rv": [
+      0.252,
+      0.252,
+      0.677207561728395,
+      0.7345189814814815,
+      0.5706822530864197,
+      0.7048888888888888,
+      0.552808487654321,
+      0.7809966049382715,
+      0.5626754629629629,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296,
+      0.1296
+     ],
+     "rh": [
+      -0.014587165637860083,
+      -0.031280401234567906,
+      -0.008699279835390946,
+      0.010554681069958848,
+      0,
+      0.04528852144237456,
+      -0.09084406083291882,
+      -0.3157322114875538,
+      -0.3739863801869044,
+      -0.07267313344437476,
+      0.2780602937230294,
+      0.4397033482384284,
+      0.3023333043300875,
+      -0.04063357764328318,
+      -0.3559682571332389,
+      -0.4292325227126945,
+      -0.2106042041789026,
+      0.15124207229150155,
+      0.41023864150112316,
+      0.3902591060714829,
+      0.10489022356951251,
+      -0.2518075466235112,
+      -0.4372676971258401,
+      -0.3253710740624775
+     ],
+     "v": 0.72,
+     "h": 0.44,
+     "n": 24,
+     "seed": 27
+    },
+    "pen": 2,
+    "penMul": 0.55,
+    "ads": {
+     "zoom": 1.25,
+     "spreadMul": 0.9,
+     "rpmMul": 0.9,
+     "moveMul": 0.76
+    },
+    "sound": {
+     "g": 0.85,
+     "p": 0.95,
+     "d": 0.2,
+     "lp": 4500,
+     "boom": 115
+    },
+    "desc": "无距离衰减，任何距离一枪头。"
+   },
+   "marshal": {
+    "id": "marshal",
+    "name": "飞将",
+    "en": "Marshal",
+    "cls": "sniper",
+    "cost": 950,
+    "dmg": [
+     202,
+     101,
+     85
+    ],
+    "range": 50,
+    "rpm": 90,
+    "auto": false,
+    "mag": 5,
+    "reserve": 15,
+    "reload": 2.5,
+    "equip": 1,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 2.6,
+     "run": 7,
+     "jump": 10,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0,
+     "unscoped": 5.5
+    },
+    "recoil": {
+     "rv": [
+      1.1199999999999999,
+      1.1199999999999999,
+      3.4914670781893005,
+      3.4062668038408783
+     ],
+     "rh": [
+      0.02704809670781893,
+      0.007026748971193417,
+      -0.014358539094650204,
+      0.013083333333333332
+     ],
+     "v": 3.2,
+     "h": 0.4,
+     "n": 4,
+     "seed": 29
+    },
+    "pen": 2,
+    "penMul": 0.6,
+    "ads": {
+     "zoom": 2.5,
+     "spreadMul": 0,
+     "rpmMul": 1,
+     "moveMul": 0.76,
+     "scope": true
+    },
+    "sound": {
+     "g": 1,
+     "p": 0.8,
+     "d": 0.3,
+     "lp": 3800,
+     "boom": 90
+    },
+    "desc": "轻便狙击枪，打身一枪。"
+   },
+   "outlaw": {
+    "id": "outlaw",
+    "name": "莽侠",
+    "en": "Outlaw",
+    "cls": "sniper",
+    "cost": 2400,
+    "dmg": [
+     202,
+     101,
+     85
+    ],
+    "range": 50,
+    "rpm": 165,
+    "auto": false,
+    "mag": 2,
+    "reserve": 10,
+    "reload": 2.34,
+    "equip": 1,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 2.6,
+     "run": 7,
+     "jump": 10,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0,
+     "unscoped": 5.5
+    },
+    "recoil": {
+     "rv": [
+      1.19,
+      1.19,
+      3.031442944101509,
+      2.5797551011659805
+     ],
+     "rh": [
+      0.009196566358024688,
+      -0.0218872170781893,
+      -0.026010802469135803,
+      0.02071437757201646
+     ],
+     "v": 3.4,
+     "h": 0.5,
+     "n": 4,
+     "seed": 31
+    },
+    "pen": 2,
+    "penMul": 0.6,
+    "ads": {
+     "zoom": 2.5,
+     "spreadMul": 0,
+     "rpmMul": 1,
+     "moveMul": 0.76,
+     "scope": true
+    },
+    "sound": {
+     "g": 1.05,
+     "p": 0.74,
+     "d": 0.32,
+     "lp": 3600,
+     "boom": 85
+    },
+    "desc": "双发狙击枪，两连一气呵成。"
+   },
+   "operator": {
+    "id": "operator",
+    "name": "冥驹",
+    "en": "Operator",
+    "cls": "sniper",
+    "cost": 4700,
+    "dmg": [
+     255,
+     150,
+     127
+    ],
+    "range": 50,
+    "rpm": 45,
+    "auto": false,
+    "mag": 5,
+    "reserve": 10,
+    "reload": 3.7,
+    "equip": 1.2,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 2.6,
+     "run": 7,
+     "jump": 10,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0,
+     "unscoped": 5.5
+    },
+    "recoil": {
+     "rv": [
+      1.575,
+      1.575,
+      4.689532214506173,
+      3.613700810185185
+     ],
+     "rh": [
+      -0.015416988168724279,
+      0.022442129629629628,
+      -0.034073431069958846,
+      0.025074588477366256
+     ],
+     "v": 4.5,
+     "h": 0.5,
+     "n": 4,
+     "seed": 33
+    },
+    "pen": 3,
+    "penMul": 0.7,
+    "ads": {
+     "zoom": 2.5,
+     "zoom2": 5,
+     "spreadMul": 0,
+     "rpmMul": 1,
+     "moveMul": 0.76,
+     "scope": true
+    },
+    "sound": {
+     "g": 1.25,
+     "p": 0.62,
+     "d": 0.45,
+     "lp": 3200,
+     "boom": 70
+    },
+    "desc": "一击必杀的重型狙击枪。"
+   },
+   "ares": {
+    "id": "ares",
+    "name": "战神",
+    "en": "Ares",
+    "cls": "lmg",
+    "cost": 1600,
+    "dmg": [
+     30,
+     25,
+     20
+    ],
+    "range": 30,
+    "rpm": 600,
+    "rpmMax": 780,
+    "auto": true,
+    "mag": 50,
+    "reserve": 100,
+    "reload": 3.25,
+    "equip": 1,
+    "speed": 5.06,
+    "spread": {
+     "stand": 0,
+     "walk": 2.2,
+     "run": 6.5,
+     "jump": 9,
+     "crouchMul": 0.65,
+     "spray": 0.05,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.119,
+      0.119,
+      0.2864961291152264,
+      0.2880948345336077,
+      0.25725012431412897,
+      0.26455346364883403,
+      0.36291261574074074,
+      0.32938622256515776,
+      0.2804032964677641,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004,
+      0.061200000000000004
+     ],
+     "rh": [
+      0.029374344135802474,
+      -0.006911959876543208,
+      0.02760570987654321,
+      0.02472523148148148,
+      0,
+      -0.100959557075031,
+      -0.17660806374794133,
+      -0.04679636527797403,
+      0.2708566278368443,
+      0.41991677235108144,
+      0.28341935701542403,
+      -0.04581277465560509,
+      -0.3438906752932743,
+      -0.4081113247855293,
+      -0.19480251671320747,
+      0.15097856917214073,
+      0.39408913880009283,
+      0.36920580999663716,
+      0.09325008512109459,
+      -0.2461188409321126,
+      -0.41811865892097644,
+      -0.3057836948036383,
+      0.014494489207297147,
+      0.3249159319736961,
+      0.4143835886570038,
+      0.22205643691622112,
+      -0.12127657705705222,
+      -0.38213743061276867,
+      -0.3831319501753881,
+      -0.1235838289188323
+     ],
+     "v": 0.34,
+     "h": 0.42,
+     "n": 30,
+     "seed": 35
+    },
+    "pen": 2,
+    "penMul": 0.6,
+    "ads": {
+     "zoom": 1.25,
+     "spreadMul": 0.85,
+     "rpmMul": 1,
+     "moveMul": 0.76
+    },
+    "sound": {
+     "g": 0.7,
+     "p": 1.05,
+     "d": 0.15,
+     "lp": 4400,
+     "boom": 125
+    },
+    "desc": "弹匣大、越打越快，压制走廊。"
+   },
+   "odin": {
+    "id": "odin",
+    "name": "奥丁",
+    "en": "Odin",
+    "cls": "lmg",
+    "cost": 3200,
+    "dmg": [
+     38,
+     32,
+     25
+    ],
+    "range": 30,
+    "rpm": 720,
+    "rpmMax": 936,
+    "auto": true,
+    "mag": 100,
+    "reserve": 200,
+    "reload": 5,
+    "equip": 1.2,
+    "speed": 5.06,
+    "spread": {
+     "stand": 0,
+     "walk": 2.2,
+     "run": 6.5,
+     "jump": 9,
+     "crouchMul": 0.65,
+     "spray": 0.05,
+     "sprayMax": 1.6
+    },
+    "recoil": {
+     "rv": [
+      0.105,
+      0.105,
+      0.29794592335390946,
+      0.2674892618312757,
+      0.30303568672839504,
+      0.29711098251028806,
+      0.31643704989711935,
+      0.3081898148148148,
+      0.2506563143004115,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054,
+      0.054
+     ],
+     "rh": [
+      0.010355902777777775,
+      0.036100823045267495,
+      0.024801311728395063,
+      0.03379501028806584,
+      0,
+      0.01878953216195879,
+      0.21048763152307623,
+      0.3603862711815601,
+      0.21328837692228658,
+      -0.1989815602783355,
+      -0.4759373291734823,
+      -0.4292396712256858,
+      -0.0906445679348474,
+      0.30959189701963663,
+      0.49929543620588523,
+      0.3494612484067114,
+      -0.03801836802917678,
+      -0.3996442126733274,
+      -0.4894985214005649,
+      -0.2464773354466557,
+      0.1641567469257017,
+      0.4631587079551943,
+      0.4471971353148846,
+      0.12712643643654528,
+      -0.27939452442580814,
+      -0.4959177907837109,
+      -0.3752002428977193,
+      0.0006661174948161619,
+      0.37607949553723724,
+      0.49574613964018893
+     ],
+     "v": 0.3,
+     "h": 0.5,
+     "n": 30,
+     "seed": 37
+    },
+    "pen": 3,
+    "penMul": 0.75,
+    "ads": {
+     "zoom": 1.25,
+     "spreadMul": 0.85,
+     "rpmMul": 1,
+     "moveMul": 0.76
+    },
+    "sound": {
+     "g": 0.8,
+     "p": 0.9,
+     "d": 0.17,
+     "lp": 4000,
+     "boom": 110
+    },
+    "desc": "百发弹链，穿墙火力压制。"
+   },
+   "knives": {
+    "id": "knives",
+    "name": "飓刃",
+    "en": "Blade Storm",
+    "cls": "ult",
+    "cost": 0,
+    "dmg": [
+     150,
+     50,
+     50
+    ],
+    "range": 60,
+    "rpm": 170,
+    "auto": false,
+    "mag": 7,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.3,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 0.4,
+     "run": 1.6,
+     "jump": 3,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "recoil": {
+     "rv": [
+      0.105,
+      0.105,
+      0.28325636574074076,
+      0.2940651363168724
+     ],
+     "rh": [
+      0.014451517489711931,
+      -0.010096193415637859,
+      0.00347042181069959,
+      -0.012993827160493826
+     ],
+     "v": 0.3,
+     "h": 0.2,
+     "n": 4,
+     "seed": 41
+    },
+    "pen": 0,
+    "penMul": 0,
+    "ult": true,
+    "sound": {
+     "g": 0.5,
+     "p": 1.6,
+     "d": 0.08,
+     "lp": 6000,
+     "boom": 200
+    },
+    "desc": "捷风大招：飞刀。"
+   },
+   "rocket": {
+    "id": "rocket",
+    "name": "晚安焰火",
+    "en": "Showstopper",
+    "cls": "ult",
+    "cost": 0,
+    "dmg": [
+     150,
+     150,
+     150
+    ],
+    "range": 0,
+    "rpm": 60,
+    "auto": false,
+    "mag": 1,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.5,
+    "speed": 5.06,
+    "spread": {
+     "stand": 0,
+     "walk": 0,
+     "run": 0,
+     "jump": 0,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "recoil": {
+     "rv": [
+      0.7,
+      0.7
+     ],
+     "rh": [
+      0.011515239197530863,
+      0.01908886316872428
+     ],
+     "v": 2,
+     "h": 0.5,
+     "n": 2,
+     "seed": 43
+    },
+    "pen": 0,
+    "penMul": 0,
+    "ult": true,
+    "rocket": true,
+    "sound": null,
+    "desc": "雷兹大招：火箭筒。"
+   },
+   "fury": {
+    "id": "fury",
+    "name": "狩猎之怒",
+    "en": "Hunter's Fury",
+    "cls": "ult",
+    "cost": 0,
+    "dmg": [
+     80,
+     80,
+     80
+    ],
+    "range": 90,
+    "rpm": 100,
+    "auto": false,
+    "mag": 3,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.5,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 0,
+     "run": 0,
+     "jump": 0,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "recoil": {
+     "rv": [
+      0.35,
+      0.35,
+      0.8952226937585734
+     ],
+     "rh": [
+      -0.007858989197530865,
+      -0.006949074074074075,
+      -0.004469521604938272
+     ],
+     "v": 1,
+     "h": 0.3,
+     "n": 3,
+     "seed": 45
+    },
+    "pen": 3,
+    "penMul": 1,
+    "ult": true,
+    "beam": true,
+    "sound": null,
+    "desc": "猎枭大招：穿墙能量光束。"
+   },
+   "headhunter": {
+    "id": "headhunter",
+    "name": "猎头",
+    "en": "Headhunter",
+    "cls": "sidearm",
+    "cost": 0,
+    "dmg": [
+     150,
+     55,
+     46
+    ],
+    "range": 50,
+    "rpm": 400,
+    "auto": false,
+    "mag": 8,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.5,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 0.6,
+     "run": 2.4,
+     "jump": 6,
+     "crouchMul": 0.8,
+     "spray": 0.25,
+     "sprayMax": 1.2
+    },
+    "recoil": {
+     "rv": [
+      0.5599999999999999,
+      0.5599999999999999,
+      1.5890449245541838,
+      1.4266093964334705,
+      1.616190329218107,
+      1.5845919067215364,
+      1.68766426611797,
+      1.6436790123456788
+     ],
+     "rh": [
+      0.010355902777777775,
+      0.036100823045267495,
+      0.024801311728395063,
+      0.03379501028806584,
+      0,
+      0.01878953216195879,
+      0.21048763152307623,
+      0.3603862711815601
+     ],
+     "v": 1.6,
+     "h": 0.5,
+     "n": 8,
+     "seed": 37
+    },
+    "pen": 1,
+    "penMul": 0.6,
+    "sound": {
+     "g": 0.9,
+     "p": 0.9,
+     "d": 0.2,
+     "lp": 5200,
+     "boom": 100
+    },
+    "desc": "尚博勒的招牌重型手枪：爆头必杀，打空后消失。"
+   },
+   "tourdeforce": {
+    "id": "tourdeforce",
+    "name": "孤高火力",
+    "en": "Tour de Force",
+    "cls": "sniper",
+    "cost": 0,
+    "dmg": [
+     255,
+     150,
+     127
+    ],
+    "range": 50,
+    "rpm": 60,
+    "auto": false,
+    "mag": 5,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.6,
+    "speed": 5.4,
+    "spread": {
+     "stand": 0,
+     "walk": 2.6,
+     "run": 7,
+     "jump": 10,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0,
+     "unscoped": 5.5
+    },
+    "recoil": {
+     "rv": [
+      1.4,
+      1.4,
+      4.168473079561043,
+      3.2121784979423866
+     ],
+     "rh": [
+      -0.015416988168724279,
+      0.022442129629629628,
+      -0.034073431069958846,
+      0.025074588477366256
+     ],
+     "v": 4,
+     "h": 0.5,
+     "n": 4,
+     "seed": 33
+    },
+    "pen": 3,
+    "penMul": 0.7,
+    "ads": {
+     "zoom": 2.5,
+     "spreadMul": 0,
+     "rpmMul": 1,
+     "moveMul": 0.76,
+     "scope": true
+    },
+    "ult": true,
+    "sound": {
+     "g": 1.2,
+     "p": 0.62,
+     "d": 0.45,
+     "lp": 3200,
+     "boom": 70
+    },
+    "desc": "尚博勒大招：一击必杀的重型狙击枪。"
+   },
+   "knife": {
+    "id": "knife",
+    "name": "爪刀",
+    "en": "Melee",
+    "cls": "melee",
+    "cost": 0,
+    "dmg": [
+     50,
+     50,
+     50
+    ],
+    "range": 2.4,
+    "rpm": 150,
+    "auto": false,
+    "mag": 0,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.5,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 0,
+     "run": 0,
+     "jump": 0,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "recoil": {
+     "rv": [
+      0,
+      0
+     ],
+     "rh": [
+      0,
+      0
+     ],
+     "v": 0,
+     "h": 0,
+     "n": 2,
+     "seed": 1
+    },
+    "pen": 0,
+    "penMul": 0,
+    "melee": true,
+    "sound": null,
+    "desc": "近战武器。背刺双倍伤害，右键重击。"
+   },
+   "spike": {
+    "id": "spike",
+    "name": "爆能器",
+    "en": "Spike",
+    "cls": "spike",
+    "cost": 0,
+    "dmg": [
+     0,
+     0,
+     0
+    ],
+    "range": 0,
+    "rpm": 60,
+    "auto": false,
+    "mag": 0,
+    "reserve": 0,
+    "reload": 0,
+    "equip": 0.6,
+    "speed": 5.73,
+    "spread": {
+     "stand": 0,
+     "walk": 0,
+     "run": 0,
+     "jump": 0,
+     "crouchMul": 1,
+     "spray": 0,
+     "sprayMax": 0
+    },
+    "recoil": {
+     "rv": [
+      0,
+      0
+     ],
+     "rh": [
+      0,
+      0
+     ],
+     "v": 0,
+     "h": 0,
+     "n": 2,
+     "seed": 1
+    },
+    "pen": 0,
+    "penMul": 0,
+    "spike": true,
+    "sound": null,
+    "desc": "在包点按住左键安装。"
+   }
+  }
+ },
+ {
+  "name": "l0",
+  "line": 23987,
+  "unresolvedNotes": [],
+  "value": {
+   "sidearm": [
+    "classic",
+    "shorty",
+    "frenzy",
+    "ghost",
+    "sheriff"
+   ],
+   "smg": [
+    "stinger",
+    "spectre"
+   ],
+   "shotgun": [
+    "bucky",
+    "judge"
+   ],
+   "rifle": [
+    "bulldog",
+    "guardian",
+    "phantom",
+    "vandal"
+   ],
+   "sniper": [
+    "marshal",
+    "outlaw",
+    "operator"
+   ],
+   "lmg": [
+    "ares",
+    "odin"
+   ]
+  }
+ },
+ {
+  "name": "Fs",
+  "line": 23995,
+  "unresolvedNotes": [],
+  "value": {
+   "light": {
+    "id": "light",
+    "name": "轻型护甲",
+    "shield": 25,
+    "cost": 400
+   },
+   "heavy": {
+    "id": "heavy",
+    "name": "重型护甲",
+    "shield": 50,
+    "cost": 1000
+   }
+  }
+ },
+ {
+  "name": "bf",
+  "line": 24023,
+  "unresolvedNotes": [],
+  "value": 0.02
+ },
+ {
+  "name": "o0",
+  "line": 24024,
+  "unresolvedNotes": [],
+  "value": 0.57
+ },
+ {
+  "name": "rA",
+  "line": 24025,
+  "unresolvedNotes": [],
+  "value": 0.08
+ },
+ {
+  "name": "X2",
+  "line": 24026,
+  "unresolvedNotes": [],
+  "value": 0
+ },
+ {
+  "name": "yf",
+  "line": 24054,
+  "unresolvedNotes": [],
+  "value": 7.5
+ },
+ {
+  "name": "oA",
+  "line": 24055,
+  "unresolvedNotes": [],
+  "value": 2.5
+ },
+ {
+  "name": "lA",
+  "line": 24056,
+  "unresolvedNotes": [],
+  "value": 30
+ },
+ {
+  "name": "jr",
+  "line": 24057,
+  "unresolvedNotes": [],
+  "value": 15254378
+ },
+ {
+  "name": "hA",
+  "line": 24084,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "chamber",
+   "name": "尚博勒",
+   "en": "Chamber",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#e8c36a",
+   "desc": "来自法国的设计师，用招牌重型手枪、扫描陷阱和传送锚点把战场变成他的秀场。",
+   "abilities": {
+    "c": {
+     "name": "商标",
+     "en": "Trademark",
+     "cost": 200,
+     "max": 1,
+     "icon": "chamber_trap",
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 10,
+     "pvRadius": 1,
+     "desc": "在准星落点放一个扫描陷阱：敌人进入 7.5 米（有视线）即触发减速领域 2.5 秒，陷阱随之消耗。再按 C 可收回并返还充能。"
+    },
+    "q": {
+     "name": "猎头",
+     "en": "Headhunter",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "icon": "chamber_pistol",
+     "desc": "招牌技能。装备一把 8 发重型手枪（爆头必杀、身体 55、腿部 46）。打空后手枪消失，进入 45 秒冷却。"
+    },
+    "e": {
+     "name": "赴约",
+     "en": "Rendezvous",
+     "cost": 200,
+     "max": 2,
+     "icon": "chamber_tp",
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 0.8,
+     "desc": "放第一个传送锚点；再按 E 放第二个；两个都在时按 E 在两者之间传送（不消耗充能）。锚点 30 秒后消失。"
+    },
+    "x": {
+     "name": "孤高火力",
+     "en": "Tour de Force",
+     "ult": 8,
+     "icon": "chamber_ult",
+     "desc": "装备一把一击必杀的重型狙击枪（5 发，12 秒，可开镜）。用它击杀会在原地留下减速领域。"
+    }
+   }
+  }
+ },
+ {
+  "name": "$2",
+  "line": 24287,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1,
+   "w": 0.96,
+   "skin": 15255720,
+   "torso": 1843763,
+   "pelvis": 1382693,
+   "uarm": 1843763,
+   "farm": 1843763,
+   "hand": 15255720,
+   "thigh": 1382693,
+   "shin": 1382693,
+   "boot": 921622,
+   "sole": 921622,
+   "eye": 3824266,
+   "brow": 14270576,
+   "lips": 13209478,
+   "hair": 14270576
+  }
+ },
+ {
+  "name": "gA",
+  "line": 24305,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15255720,
+   "glove": 1843763,
+   "farm": 1843763,
+   "sleeve": 1843763,
+   "cuff": 15262420,
+   "fingerless": false,
+   "rings": [
+    14268506,
+    14268506
+   ],
+   "glowRing": 15254378
+  }
+ },
+ {
+  "name": "bA",
+  "line": 24491,
+  "unresolvedNotes": [],
+  "value": {
+   "chamber_trap": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M4 12a8 8 0 0 1 16 0M7 12a5 5 0 0 1 10 0M12 15v5\"/>",
+   "chamber_pistol": "<path d=\"M3 8h15v4h-9l-1 2H6l-1 5H3z\"/><path d=\"M18 9h3\"/>",
+   "chamber_tp": "<circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"12\" r=\"3\"/><path d=\"M9 12h6M13 9l3 3-3 3\"/>",
+   "chamber_ult": "<path d=\"M2 12h4l2-3h9l3 3-3 3h-9l-2-3z\"/><path d=\"M20 12h2M9 12h5\"/>"
+  }
+ },
+ {
+  "name": "Tf",
+  "line": 24514,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "ul",
+  "line": 24748,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "os",
+  "line": 24850,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "ta",
+  "line": 24888,
+  "unresolvedNotes": [],
+  "value": 16747068
+ },
+ {
+  "name": "EA",
+  "line": 24889,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "TA",
+  "line": 24890,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "breach",
+   "name": "铁臂",
+   "en": "Breach",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#ff8a3c",
+   "desc": "来自北欧的生化改造人，用定向爆破与动能冲击从敌阵中强行打开一条通道。",
+   "abilities": {
+    "c": {
+     "name": "剧震余波",
+     "en": "Aftershock",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 14,
+     "icon": "breach_aftershock",
+     "desc": "透过墙壁在准星落点连续引发两次延时爆破（0.55 秒 / 1.1 秒），每次 3.6 米内最高 60 伤害，无视墙体，敌我不分。"
+    },
+    "q": {
+     "name": "闪点爆破",
+     "en": "Flashpoint",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "breach_flash",
+     "desc": "在墙壁另一侧引发一次爆破，致盲所有看得到爆点的人（最长 2 秒）。"
+    },
+    "e": {
+     "name": "山崩地陷",
+     "en": "Fault Line",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 2,
+     "icon": "breach_fault",
+     "desc": "免费招牌技能。1.2 秒后沿准星方向 14 米、宽 4.6 米的直线爆裂，震荡范围内的敌人 2.5 秒。"
+    },
+    "x": {
+     "name": "惊雷卷地",
+     "en": "Rolling Thunder",
+     "ult": 9,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 26,
+     "pvRadius": 8,
+     "icon": "breach_thunder",
+     "desc": "向前方锥形范围依次推出三道地震波（每道 9 米），击飞并震荡敌人 3 秒。"
+    }
+   }
+  }
+ },
+ {
+  "name": "sg",
+  "line": 25023,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.06,
+   "w": 1.12,
+   "fem": false,
+   "skin": 14266508,
+   "torso": 6965806,
+   "pelvis": 2830136,
+   "uarm": 6965806,
+   "farm": 13208122,
+   "hand": 2830136,
+   "thigh": 3817286,
+   "shin": 2830136,
+   "boot": 1842982,
+   "sole": 1053206,
+   "eye": 9067050,
+   "brow": 3811870,
+   "lips": 11565670,
+   "hair": 3811870,
+   "faceW": 1.08,
+   "jaw": 1.1,
+   "browTilt": 0.2,
+   "browT": 0.2
+  }
+ },
+ {
+  "name": "CA",
+  "line": 25046,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 14266508,
+   "glove": 2830136,
+   "farm": 13208122,
+   "sleeve": 6965806,
+   "cuff": 16747068,
+   "fingerless": false,
+   "rings": [
+    16747068,
+    16747068
+   ],
+   "glowRing": 16747068,
+   "bracer": true
+  }
+ },
+ {
+  "name": "RA",
+  "line": 25083,
+  "unresolvedNotes": [],
+  "value": {
+   "breach_aftershock": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6\"/>",
+   "breach_flash": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2\"/>",
+   "breach_fault": "<path d=\"M3 20l5-6 3 3 4-7 6 10z\"/><path d=\"M4 9h6M14 6h6\"/>",
+   "breach_thunder": "<path d=\"M3 18h18M6 14h12M9 10h6\"/><path d=\"M12 3v5M9 6l3 3 3-3\"/>"
+  }
+ },
+ {
+  "name": "kf",
+  "line": 25097,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Vn",
+  "line": 25109,
+  "unresolvedNotes": [],
+  "value": 4881919
+ },
+ {
+  "name": "LA",
+  "line": 25110,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "DA",
+  "line": 25132,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "yoru",
+   "name": "夜露",
+   "en": "Yoru",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#4a7dff",
+   "desc": "来自东亚的决斗者，能够撕裂现实空间，用分身与传送制造混乱，在敌人反应过来之前突袭。",
+   "abilities": {
+    "c": {
+     "name": "出其不意",
+     "en": "Fakeout",
+     "cost": 100,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 1,
+     "icon": "yoru_fakeout",
+     "desc": "放出一个与你一模一样的回声镜像（60 生命），向前跑 12 米并发出脚步声。被敌人打掉时会朝对方放出一发锥形闪光。"
+    },
+    "q": {
+     "name": "攻其不备",
+     "en": "Blindside",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "yoru_blindside",
+     "desc": "掷出一块空间碎片，碰到坚硬表面后变成闪光弹，致盲所有看向它的人（最长 1.75 秒）。"
+    },
+    "e": {
+     "name": "不请自来",
+     "en": "Gatecrash",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 0.8,
+     "icon": "yoru_gatecrash",
+     "desc": "免费招牌技能。射出裂隙锚索，碰到墙或飞满 20 米后停住（存在 15 秒）；再按 E 传送到锚点位置。"
+    },
+    "x": {
+     "name": "神鬼不觉",
+     "en": "Dimensional Drift",
+     "ult": 7,
+     "icon": "yoru_drift",
+     "desc": "进入夜露的位面 8 秒：不会被敌人看见，也不会受到任何伤害（期间不能开枪）。"
+    }
+   }
+  }
+ },
+ {
+  "name": "rg",
+  "line": 25343,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1,
+   "w": 0.98,
+   "fem": false,
+   "skin": 15123620,
+   "torso": 1845834,
+   "pelvis": 1317936,
+   "uarm": 1845834,
+   "farm": 1317936,
+   "hand": 1053727,
+   "thigh": 1317936,
+   "shin": 1845834,
+   "boot": 922144,
+   "sole": 658452,
+   "eye": 4881919,
+   "brow": 1712696,
+   "lips": 12159610,
+   "hair": 1714770,
+   "faceW": 0.98,
+   "jaw": 0.95,
+   "browTilt": 0.18,
+   "browT": 0.16
+  }
+ },
+ {
+  "name": "FA",
+  "line": 25366,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15123620,
+   "glove": 1053727,
+   "farm": 1317936,
+   "sleeve": 1845834,
+   "cuff": 15909434,
+   "fingerless": false,
+   "rings": [
+    4881919,
+    15909434
+   ],
+   "glowRing": 4881919
+  }
+ },
+ {
+  "name": "GA",
+  "line": 25387,
+  "unresolvedNotes": [],
+  "value": {
+   "yoru_fakeout": "<circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M4 20v-5a5 5 0 0 1 10 0v5\"/><path d=\"M16 8h5M18 5l3 3-3 3\"/>",
+   "yoru_blindside": "<path d=\"M12 2l2.5 6L21 9l-5 4 2 7-6-4-6 4 2-7-5-4 6.5-1z\"/>",
+   "yoru_gatecrash": "<circle cx=\"18\" cy=\"6\" r=\"3\"/><path d=\"M4 20l8-9M8 11h4v4\"/><path d=\"M14 14l3 3\"/>",
+   "yoru_drift": "<path d=\"M4 12a8 8 0 0 1 16 0\"/><path d=\"M7 12a5 5 0 0 1 10 0\"/><circle cx=\"12\" cy=\"15\" r=\"2\"/><path d=\"M12 17v4\"/>"
+  }
+ },
+ {
+  "name": "Cf",
+  "line": 25404,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "cs",
+  "line": 25406,
+  "unresolvedNotes": [],
+  "value": 10120447
+ },
+ {
+  "name": "Ua",
+  "line": 25407,
+  "unresolvedNotes": [],
+  "value": 15909434
+ },
+ {
+  "name": "ml",
+  "line": 25408,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "WA",
+  "line": 25424,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "astra",
+   "name": "星礈",
+   "en": "Astra",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#9a6cff",
+   "desc": "来自非洲大陆的控场者，操控宇宙能量重塑战场：引力陷阱、震荡脉冲、全图烟雾与一道挡子弹的宇宙裂隙。",
+   "abilities": {
+    "c": {
+     "name": "重力之阱",
+     "en": "Gravity Well",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 5.5,
+     "icon": "astra_gravity",
+     "desc": "在落点放一颗星体，0.9 秒后把 5.5 米内的敌人拉向中心，随后引爆并施加【易伤】3 秒（受到伤害翻倍）。"
+    },
+    "q": {
+     "name": "新星脉冲",
+     "en": "Nova Pulse",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "astra_nova",
+     "desc": "在落点放一颗星体，1.1 秒后爆发，震荡 6 米内的所有敌人 2.5 秒。"
+    },
+    "e": {
+     "name": "星云",
+     "en": "Nebula",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "recharge": 30,
+     "icon": "astra_nebula",
+     "desc": "招牌技能：每回合第一团免费，第二团 150，冷却 30 秒。透过墙体在 30 米外投射一团烟雾（15 秒）。"
+    },
+    "x": {
+     "name": "宇宙分裂",
+     "en": "Cosmic Divide",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 20,
+     "icon": "astra_divide",
+     "desc": "在准星方向撕开一道 20 米长的宇宙裂隙（12 秒）：挡子弹、挡视线，但人可以穿过。"
+    }
+   }
+  }
+ },
+ {
+  "name": "dg",
+  "line": 25541,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1,
+   "w": 0.95,
+   "fem": true,
+   "skin": 8014388,
+   "torso": 3811930,
+   "pelvis": 2366010,
+   "uarm": 3811930,
+   "farm": 8014388,
+   "hand": 2366010,
+   "thigh": 2366010,
+   "shin": 3811930,
+   "boot": 1577514,
+   "sole": 920088,
+   "eye": 15909434,
+   "brow": 1708576,
+   "lips": 9062980,
+   "hair": 1708576,
+   "faceW": 0.97,
+   "jaw": 0.9,
+   "browTilt": 0.14,
+   "browT": 0.13,
+   "eyeScale": 1.04,
+   "lash": 1314330
+  }
+ },
+ {
+  "name": "XA",
+  "line": 25566,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 8014388,
+   "glove": 2366010,
+   "farm": 8014388,
+   "sleeve": 3811930,
+   "cuff": 15909434,
+   "fingerless": true,
+   "rings": [
+    15909434,
+    10120447
+   ],
+   "glowRing": 10120447,
+   "bracer": true
+  }
+ },
+ {
+  "name": "KA",
+  "line": 25587,
+  "unresolvedNotes": [],
+  "value": {
+   "astra_gravity": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3a9 9 0 0 1 9 9M12 21a9 9 0 0 1-9-9\"/><path d=\"M12 6v3M12 15v3M6 12h3M15 12h3\"/>",
+   "astra_nova": "<circle cx=\"12\" cy=\"12\" r=\"2.5\"/><path d=\"M12 2v5M12 17v5M2 12h5M17 12h5M5 5l3.5 3.5M15.5 15.5L19 19M5 19l3.5-3.5M15.5 8.5L19 5\"/>",
+   "astra_nebula": "<circle cx=\"8\" cy=\"13\" r=\"5\"/><circle cx=\"15\" cy=\"11\" r=\"6\"/><circle cx=\"13\" cy=\"16\" r=\"4\"/>",
+   "astra_divide": "<path d=\"M12 2v20\"/><path d=\"M8 5l-3 7 3 7M16 5l3 7-3 7\"/>"
+  }
+ },
+ {
+  "name": "zf",
+  "line": 25605,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Bi",
+  "line": 25607,
+  "unresolvedNotes": [],
+  "value": 4905215
+ },
+ {
+  "name": "u0",
+  "line": 25608,
+  "unresolvedNotes": [],
+  "value": 15913530
+ },
+ {
+  "name": "jA",
+  "line": 25609,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "JA",
+  "line": 25610,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "neon",
+   "name": "霓虹",
+   "en": "Neon",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#4ad8ff",
+   "desc": "来自西太平洋群岛的决斗者，拥有惊人的速度：奔跑、滑行、静电墙与一道精准的闪电光束。",
+   "abilities": {
+    "c": {
+     "name": "高速通道",
+     "en": "Fast Lane",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 1.6,
+     "icon": "neon_lane",
+     "desc": "向前发射两道 14 米长的静电墙（5.5 秒），阻挡视线。"
+    },
+    "q": {
+     "name": "闪电弹球",
+     "en": "Relay Bolt",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "neon_bolt",
+     "desc": "掷出一枚可反弹一次的能量箭，每次击中表面都会震荡 4.5 米内的敌人 1.5 秒。"
+    },
+    "e": {
+     "name": "充能疾驰",
+     "en": "High Gear",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "icon": "neon_gear",
+     "desc": "免费招牌技能。6 秒内移动速度提升 35%、射速提升 10%。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "超限暴走",
+     "en": "Overdrive",
+     "ult": 7,
+     "icon": "neon_overdrive",
+     "desc": "蓄力 0.5 秒后沿准星射出一道 32 米的闪电光束，命中造成 150 伤害；随后 3 秒内移速提升 20%。"
+    }
+   }
+  }
+ },
+ {
+  "name": "hg",
+  "line": 25741,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.96,
+   "w": 0.9,
+   "fem": true,
+   "skin": 13209450,
+   "torso": 2771594,
+   "pelvis": 1712696,
+   "uarm": 15913530,
+   "farm": 2771594,
+   "hand": 1712696,
+   "thigh": 1712696,
+   "shin": 2771594,
+   "boot": 15913530,
+   "sole": 1317418,
+   "eye": 4905215,
+   "brow": 1714762,
+   "lips": 11560026,
+   "hair": 2779864,
+   "faceW": 0.95,
+   "jaw": 0.86,
+   "browTilt": 0.16,
+   "browT": 0.12,
+   "eyeScale": 1.06,
+   "lash": 1318970
+  }
+ },
+ {
+  "name": "t6",
+  "line": 25766,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 13209450,
+   "glove": 1712696,
+   "farm": 13209450,
+   "sleeve": 2771594,
+   "cuff": 15913530,
+   "fingerless": true,
+   "rings": [
+    4905215,
+    15913530
+   ],
+   "glowRing": 4905215,
+   "bracer": true
+  }
+ },
+ {
+  "name": "i6",
+  "line": 25796,
+  "unresolvedNotes": [],
+  "value": {
+   "neon_lane": "<path d=\"M5 21V5M19 21V5\"/><path d=\"M9 20L7 14l3-4-2-5M15 20l-2-6 3-4-2-5\"/>",
+   "neon_bolt": "<path d=\"M13 2L5 13h6l-2 9 9-12h-6z\"/>",
+   "neon_gear": "<path d=\"M3 12h6M15 12h6\"/><path d=\"M8 7l-4 5 4 5M16 7l4 5-4 5\"/>",
+   "neon_overdrive": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v6M12 16v6M2 12h6M16 12h6\"/><path d=\"M12 9l2 3-2 3-2-3z\"/>"
+  }
+ },
+ {
+  "name": "Rf",
+  "line": 25810,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "ds",
+  "line": 25822,
+  "unresolvedNotes": [],
+  "value": 3856592
+ },
+ {
+  "name": "Qr",
+  "line": 25823,
+  "unresolvedNotes": [],
+  "value": 15254378
+ },
+ {
+  "name": "eo",
+  "line": 25824,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "to",
+  "line": 25825,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "r6",
+  "line": 25832,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "harbor",
+   "name": "海神",
+   "en": "Harbor",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#3ad8d0",
+   "desc": "来自印度洋沿岸的控场者，借助古代科技操控水的形态：激流、水盾、水墙与喷泉。",
+   "abilities": {
+    "c": {
+     "name": "瀑流",
+     "en": "Cascade",
+     "cost": 150,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 2.2,
+     "icon": "harbor_cascade",
+     "desc": "向前推出一道可以穿墙的波浪（18 米），被命中的敌人减速 50%，持续 2.5 秒。"
+    },
+    "q": {
+     "name": "海盾",
+     "en": "Cove",
+     "cost": 350,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 3,
+     "icon": "harbor_cove",
+     "desc": "掷出护盾水球，落地后生成一道 6 米宽的水盾（8 秒，500 生命）：挡子弹，但人可以穿过。"
+    },
+    "e": {
+     "name": "狂潮",
+     "en": "High Tide",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "wall",
+     "pvLen": 16,
+     "icon": "harbor_tide",
+     "desc": "免费招牌技能。向前铺出一道 16 米长的水墙（7 秒），阻挡视线并减速穿过的敌人。"
+    },
+    "x": {
+     "name": "爆泉",
+     "en": "Geyser",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "harbor_geyser",
+     "desc": "在落点召唤一片喷泉领域（12 秒，半径 6 米），每 2.2 秒喷发一次，震荡范围内的敌人 1.5 秒。"
+    }
+   }
+  }
+ },
+ {
+  "name": "pg",
+  "line": 25992,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.02,
+   "w": 1,
+   "fem": false,
+   "skin": 10119752,
+   "torso": 2058872,
+   "pelvis": 1326150,
+   "uarm": 2058872,
+   "farm": 10119752,
+   "hand": 1326150,
+   "thigh": 1326150,
+   "shin": 2058872,
+   "boot": 928304,
+   "sole": 530974,
+   "eye": 3856592,
+   "brow": 1710626,
+   "lips": 9067082,
+   "hair": 1710626,
+   "faceW": 1,
+   "jaw": 1,
+   "browTilt": 0.14,
+   "browT": 0.17
+  }
+ },
+ {
+  "name": "d6",
+  "line": 26015,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 10119752,
+   "glove": 1326150,
+   "farm": 10119752,
+   "sleeve": 2058872,
+   "cuff": 15254378,
+   "fingerless": true,
+   "rings": [
+    15254378,
+    3856592
+   ],
+   "glowRing": 3856592,
+   "bracer": true
+  }
+ },
+ {
+  "name": "p6",
+  "line": 26034,
+  "unresolvedNotes": [],
+  "value": {
+   "harbor_cascade": "<path d=\"M3 16c3-6 6-6 9 0s6 6 9 0\"/><path d=\"M3 10c3-5 6-5 9 0s6 5 9 0\"/>",
+   "harbor_cove": "<path d=\"M4 20V11a8 8 0 0 1 16 0v9z\"/><path d=\"M9 20v-6a3 3 0 0 1 6 0v6\"/>",
+   "harbor_tide": "<path d=\"M3 8c3-4 6-4 9 0s6 4 9 0M3 14c3-4 6-4 9 0s6 4 9 0M3 20c3-4 6-4 9 0s6 4 9 0\"/>",
+   "harbor_geyser": "<path d=\"M12 21v-9\"/><path d=\"M12 12c-1-4-4-6-7-6M12 12c1-4 4-6 7-6M12 12V3\"/><path d=\"M6 21h12\"/>"
+  }
+ },
+ {
+  "name": "Pf",
+  "line": 26048,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "na",
+  "line": 26060,
+  "unresolvedNotes": [],
+  "value": 10354522
+ },
+ {
+  "name": "u6",
+  "line": 26061,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "m6",
+  "line": 26119,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "gekko",
+   "name": "盖可",
+   "en": "Gekko",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#9dff5a",
+   "desc": "来自西海岸的先锋，带着一群调皮的小怪兽冲在战斗最前方：爆炸、震荡、闪光与一头会束缚敌人的鲨鱼。",
+   "abilities": {
+    "c": {
+     "name": "嗨爆全场",
+     "en": "Mosh Pit",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 6,
+     "icon": "gekko_mosh",
+     "desc": "掷出嗨宝，落地 1.3 秒后在一大片区域（6 米）内爆炸，中心 75 伤害并向外衰减。"
+    },
+    "q": {
+     "name": "顽皮搭档",
+     "en": "Wingman",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 1,
+     "icon": "gekko_wingman",
+     "desc": "派出皮蛋（80 生命）向前搜寻敌人，碰到第一个敌人时震荡 3 秒并造成 30 伤害。再按 Q 可提前收回。"
+    },
+    "e": {
+     "name": "炫晕光波",
+     "en": "Dizzy",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 45,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 16,
+     "icon": "gekko_dizzy",
+     "desc": "免费招牌技能，冷却 45 秒。丢丢飞向天空，0.9 秒后对视线范围内的所有人放出电浆闪光（最长 2 秒）。"
+    },
+    "x": {
+     "name": "无敌超鲨",
+     "en": "Thrash",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 5,
+     "icon": "gekko_thrash",
+     "desc": "放出鲨鲨向前冲刺（可追击 14 米内的敌人），碰到敌人或再按 X 时爆炸：束缚 5 米内的敌人 3 秒并造成 40 伤害。"
+    }
+   }
+  }
+ },
+ {
+  "name": "mg",
+  "line": 26262,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.95,
+   "w": 0.94,
+   "fem": false,
+   "skin": 12618338,
+   "torso": 14271034,
+   "pelvis": 2767402,
+   "uarm": 14271034,
+   "farm": 12618338,
+   "hand": 2767402,
+   "thigh": 2767402,
+   "shin": 3824170,
+   "boot": 15921894,
+   "sole": 1711642,
+   "eye": 6965802,
+   "brow": 1710618,
+   "lips": 11037272,
+   "hair": 1845788,
+   "faceW": 0.98,
+   "jaw": 0.92,
+   "browTilt": 0.1,
+   "browT": 0.16,
+   "eyeScale": 1.05
+  }
+ },
+ {
+  "name": "y6",
+  "line": 26286,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 12618338,
+   "glove": 2767402,
+   "farm": 12618338,
+   "sleeve": 14271034,
+   "cuff": 3824170,
+   "fingerless": true,
+   "rings": [
+    10354522,
+    14271034
+   ],
+   "glowRing": 10354522
+  }
+ },
+ {
+  "name": "w6",
+  "line": 26316,
+  "unresolvedNotes": [],
+  "value": {
+   "gekko_mosh": "<circle cx=\"12\" cy=\"13\" r=\"6\"/><path d=\"M9 12h.01M15 12h.01M9.5 16a3.5 3.5 0 0 0 5 0\"/><path d=\"M8 7L6 4M16 7l2-3\"/>",
+   "gekko_wingman": "<circle cx=\"12\" cy=\"12\" r=\"6\"/><path d=\"M9 11h.01M15 11h.01\"/><path d=\"M8 6l-2-3M16 6l2-3\"/><path d=\"M12 18v3\"/>",
+   "gekko_dizzy": "<circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/><path d=\"M10 12h.01M14 12h.01\"/>",
+   "gekko_thrash": "<path d=\"M3 14c4-7 12-8 18-3-3 6-11 8-18 3z\"/><path d=\"M6 12l3-3M6 12l3 3\"/><path d=\"M15 9v5\"/>"
+  }
+ },
+ {
+  "name": "Lf",
+  "line": 26332,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "vn",
+  "line": 26344,
+  "unresolvedNotes": [],
+  "value": 10475775
+ },
+ {
+  "name": "A6",
+  "line": 26345,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "Hs",
+  "line": 26346,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "E6",
+  "line": 26356,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "deadlock",
+   "name": "钢锁",
+   "en": "Deadlock",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#9fd8ff",
+   "desc": "来自北欧的哨卫，用纳米纤维武器监听战场、阻碍对手移动，并把命中的敌人裹进茧里拖走。",
+   "abilities": {
+    "c": {
+     "name": "重力捕网",
+     "en": "GravNet",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 6,
+     "icon": "deadlock_net",
+     "desc": "掷出重力捕网，落地后强制 6 米内的敌人蹲下并减速 3 秒。"
+    },
+    "q": {
+     "name": "声感陷阱",
+     "en": "Sonic Sensor",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 1,
+     "icon": "deadlock_sensor",
+     "desc": "部署声感陷阱（40 生命）。12 米内有敌人跑动或开枪时触发，震荡 8 米内的所有敌人 2.5 秒。"
+    },
+    "e": {
+     "name": "阻域屏障",
+     "en": "Barrier Mesh",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 3.4,
+     "icon": "deadlock_mesh",
+     "desc": "免费招牌技能。掷出屏障网生成器，在落点周围生成一圈无法摧毁的屏障（12 秒），阻挡所有角色移动。"
+    },
+    "x": {
+     "name": "断魂索道",
+     "en": "Annihilation",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "deadlock_ult",
+     "desc": "发出一道纳米纤维脉冲，把命中的首个敌人裹进茧里（束缚 6 秒）。茧有 150 生命，6 秒内没被打掉则直接击败目标。"
+    }
+   }
+  }
+ },
+ {
+  "name": "gg",
+  "line": 26578,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.99,
+   "w": 0.93,
+   "fem": true,
+   "skin": 15783100,
+   "torso": 3820122,
+   "pelvis": 2305080,
+   "uarm": 3820122,
+   "farm": 2305080,
+   "hand": 2305080,
+   "thigh": 2305080,
+   "shin": 3820122,
+   "boot": 1712169,
+   "sole": 1053722,
+   "eye": 8370408,
+   "brow": 13225686,
+   "lips": 12618372,
+   "hair": 14278116,
+   "faceW": 0.96,
+   "jaw": 0.88,
+   "browTilt": 0.12,
+   "browT": 0.12,
+   "eyeScale": 1.03,
+   "lash": 9080984
+  }
+ },
+ {
+  "name": "C6",
+  "line": 26603,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15783100,
+   "glove": 2305080,
+   "farm": 2305080,
+   "sleeve": 3820122,
+   "cuff": 10475775,
+   "fingerless": false,
+   "rings": [
+    10475775,
+    9083304
+   ],
+   "glowRing": 10475775,
+   "bracer": true
+  }
+ },
+ {
+  "name": "R6",
+  "line": 26632,
+  "unresolvedNotes": [],
+  "value": {
+   "deadlock_net": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><path d=\"M12 4v16M4 12h16M6.5 6.5l11 11M17.5 6.5l-11 11\"/>",
+   "deadlock_sensor": "<circle cx=\"12\" cy=\"8\" r=\"3\"/><path d=\"M6 14a8 8 0 0 0 12 0\"/><path d=\"M3 17a12 12 0 0 0 18 0\"/><path d=\"M12 11v8\"/>",
+   "deadlock_mesh": "<rect x=\"4\" y=\"4\" width=\"16\" height=\"16\" rx=\"2\"/><path d=\"M4 10h16M4 15h16M10 4v16M15 4v16\"/>",
+   "deadlock_ult": "<path d=\"M4 12h8\"/><circle cx=\"16\" cy=\"12\" r=\"5\"/><path d=\"M14 10l4 4M18 10l-4 4\"/>"
+  }
+ },
+ {
+  "name": "Nf",
+  "line": 26646,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "g0",
+  "line": 26987,
+  "unresolvedNotes": [],
+  "value": null
+ },
+ {
+  "name": "D6",
+  "line": 27040,
+  "unresolvedNotes": [],
+  "value": [
+   [
+    0.012,
+    0.02,
+    -0.056,
+    -0.036,
+    2,
+    2
+   ],
+   [
+    0.02,
+    0.034,
+    -0.081,
+    -0.022,
+    2.1,
+    2
+   ],
+   [
+    0.032,
+    0.051,
+    -0.0945,
+    -0.002,
+    2.3,
+    2
+   ],
+   [
+    0.048,
+    0.063,
+    -0.0935,
+    0.02,
+    2.5,
+    2.2
+   ],
+   [
+    0.066,
+    0.073,
+    -0.0995,
+    0.04,
+    2.7,
+    2.4
+   ],
+   [
+    0.084,
+    0.081,
+    -0.0985,
+    0.058,
+    2.7,
+    2.4
+   ],
+   [
+    0.102,
+    0.09,
+    -0.0975,
+    0.076,
+    2.6,
+    2.2
+   ],
+   [
+    0.12,
+    0.096,
+    -0.0985,
+    0.092,
+    2.4,
+    2
+   ],
+   [
+    0.138,
+    0.099,
+    -0.1,
+    0.104,
+    2.2,
+    2
+   ],
+   [
+    0.156,
+    0.102,
+    -0.104,
+    0.113,
+    2.1,
+    2
+   ],
+   [
+    0.174,
+    0.102,
+    -0.102,
+    0.115,
+    2,
+    2
+   ],
+   [
+    0.196,
+    0.096,
+    -0.096,
+    0.108,
+    2,
+    2
+   ],
+   [
+    0.218,
+    0.086,
+    -0.085,
+    0.097,
+    2,
+    2
+   ],
+   [
+    0.238,
+    0.07,
+    -0.069,
+    0.081,
+    2,
+    2
+   ],
+   [
+    0.254,
+    0.052,
+    -0.049,
+    0.061,
+    2,
+    2
+   ],
+   [
+    0.266,
+    0.026,
+    -0.022,
+    0.034,
+    2,
+    2
+   ],
+   [
+    0.27,
+    0.004,
+    -0.002,
+    0.014,
+    2,
+    2
+   ]
+  ]
+ },
+ {
+  "name": "N6",
+  "line": 27059,
+  "unresolvedNotes": [],
+  "value": [
+   0.058,
+   0.075,
+   0.111,
+   0.147,
+   0.165
+  ]
+ },
+ {
+  "name": "gl",
+  "line": 27060,
+  "unresolvedNotes": [],
+  "value": {
+   "cy": 0.146,
+   "cz": 0.006,
+   "rx": 0.105,
+   "ry": 0.1239,
+   "rz": 0.1113
+  }
+ },
+ {
+  "name": "wg",
+  "line": 27061,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15255720,
+   "fem": false,
+   "faceW": 1,
+   "jaw": 1,
+   "chin": 1,
+   "scale": 1,
+   "eye": 3824266,
+   "eyeScale": 1,
+   "eyeTilt": 0.05,
+   "brow": 2760218,
+   "browT": 0.5,
+   "browTilt": 0.1,
+   "lash": null,
+   "lips": null,
+   "lipFull": 1,
+   "noseW": 1,
+   "noseOut": 0.82,
+   "ear": 1,
+   "mask": false,
+   "seg": 24
+  }
+ },
+ {
+  "name": "Pn",
+  "line": 27596,
+  "unresolvedNotes": [],
+  "value": 11832575
+ },
+ {
+  "name": "F6",
+  "line": 27597,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "Tg",
+  "line": 27598,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "H6",
+  "line": 27599,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "iso",
+   "name": "壹决",
+   "en": "Iso",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#b48cff",
+   "desc": "来自华夏的决斗者，枪斗的艺术家：重构环境中的能量挡住子弹，进入心流后用护盾与对手一决高下。",
+   "abilities": {
+    "c": {
+     "name": "绝对屏障",
+     "en": "Contingency",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 6,
+     "pvRadius": 4,
+     "icon": "iso_wall",
+     "desc": "向前推出一道 8 米宽的能量墙（6 秒），阻挡所有子弹，但人可以穿过。"
+    },
+    "q": {
+     "name": "稳态剥离",
+     "en": "Undercut",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "iso_undercut",
+     "desc": "掷出一支可穿墙的能量箭，碰到的所有敌人被施加【易伤】4 秒（受到伤害翻倍）。"
+    },
+    "e": {
+     "name": "战斗心流",
+     "en": "Double Tap",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "icon": "iso_flow",
+     "desc": "招牌技能：每回合第一次免费。12 秒内被你击败的敌人会留下一颗能量球，靠近或射击它即可获得一道护盾，抵消下一次受到的伤害。"
+    },
+    "x": {
+     "name": "决斗通牒",
+     "en": "Kill Contract",
+     "ult": 7,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 25,
+     "icon": "iso_ult",
+     "desc": "发出一道能量矩阵，把命中的首名敌人拉到你面前 7 米处决斗：目标被揭露 8 秒，你获得 8 秒的射速与移速加成。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Bg",
+  "line": 27797,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.01,
+   "w": 0.98,
+   "fem": false,
+   "skin": 14860188,
+   "torso": 2763320,
+   "pelvis": 1842214,
+   "uarm": 2763320,
+   "farm": 1842214,
+   "hand": 1315868,
+   "thigh": 1842214,
+   "shin": 2763320,
+   "boot": 1052696,
+   "sole": 657936,
+   "eye": 6965898,
+   "brow": 1447452,
+   "lips": 12159610,
+   "hair": 1447452,
+   "faceW": 0.98,
+   "jaw": 0.94,
+   "browTilt": 0.16,
+   "browT": 0.16
+  }
+ },
+ {
+  "name": "Y6",
+  "line": 27820,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 14860188,
+   "glove": 1315868,
+   "farm": 1842214,
+   "sleeve": 2763320,
+   "cuff": 11832575,
+   "fingerless": false,
+   "rings": [
+    11832575,
+    15909434
+   ],
+   "glowRing": 11832575,
+   "bracer": true
+  }
+ },
+ {
+  "name": "$6",
+  "line": 27862,
+  "unresolvedNotes": [],
+  "value": {
+   "iso_wall": "<path d=\"M4 5l8-2 8 2v14l-8 2-8-2z\"/><path d=\"M12 3v18\"/>",
+   "iso_undercut": "<path d=\"M4 20L20 4\"/><path d=\"M12 4h8v8\"/><path d=\"M4 14l6 6\"/>",
+   "iso_flow": "<circle cx=\"12\" cy=\"12\" r=\"8\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 4v3M12 17v3M4 12h3M17 12h3\"/>",
+   "iso_ult": "<path d=\"M4 4l7 7M20 4l-7 7M4 20l7-7M20 20l-7-7\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/>"
+  }
+ },
+ {
+  "name": "Uf",
+  "line": 27876,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "ii",
+  "line": 27888,
+  "unresolvedNotes": [],
+  "value": 16743096
+ },
+ {
+  "name": "_0",
+  "line": 27889,
+  "unresolvedNotes": [],
+  "value": 6982360
+ },
+ {
+  "name": "j6",
+  "line": 27890,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "clove",
+   "name": "暮蝶",
+   "en": "Clove",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#ff7ab8",
+   "desc": "来自不列颠群岛北部的永生者，用恶作剧捉弄敌人；即便被击败，也能返场再战。",
+   "abilities": {
+    "c": {
+     "name": "虹吸",
+     "en": "Pick-Me-Up",
+     "cost": 200,
+     "max": 1,
+     "icon": "clove_siphon",
+     "desc": "吸收被你造成伤害的敌人的生命能量：获得 50 点过量治疗与 15% 移速加成，持续 10 秒。"
+    },
+    "q": {
+     "name": "整蛊",
+     "en": "Meddle",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 4,
+     "icon": "clove_meddle",
+     "desc": "掷出一块不朽精华碎片，触地 0.75 秒后爆炸：4 米内的敌人被施加【腐坏】，5 秒内损失最多 90 点生命（不会致死）。"
+    },
+    "e": {
+     "name": "霞染",
+     "en": "Ruse",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "recharge": 40,
+     "icon": "clove_ruse",
+     "desc": "招牌技能：每回合第一团免费，第二团 150，冷却 40 秒。透过墙体在 30 米外投射一团烟雾（13.5 秒）。"
+    },
+    "x": {
+     "name": "化蝶",
+     "en": "Not Dead Yet",
+     "ult": 8,
+     "icon": "clove_ult",
+     "desc": "大招点数充满时若被击败，1.5 秒后原地满血复活；复活后必须在 10 秒内完成一次击杀或助攻，否则再次倒下。"
+    }
+   }
+  }
+ },
+ {
+  "name": "kg",
+  "line": 28045,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.97,
+   "w": 0.92,
+   "fem": true,
+   "skin": 15782592,
+   "torso": 2761784,
+   "pelvis": 1841190,
+   "uarm": 2761784,
+   "farm": 1841190,
+   "hand": 1841190,
+   "thigh": 1841190,
+   "shin": 2761784,
+   "boot": 1314844,
+   "sole": 789010,
+   "eye": 9079464,
+   "brow": 6965882,
+   "lips": 12610186,
+   "hair": 14183080,
+   "faceW": 0.94,
+   "jaw": 0.85,
+   "browTilt": 0.1,
+   "browT": 0.11,
+   "eyeScale": 1.06,
+   "lash": 3811908
+  }
+ },
+ {
+  "name": "tS",
+  "line": 28070,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15782592,
+   "glove": 1841190,
+   "farm": 1841190,
+   "sleeve": 2761784,
+   "cuff": 16743096,
+   "fingerless": true,
+   "rings": [
+    16743096,
+    6982360
+   ],
+   "glowRing": 16743096
+  }
+ },
+ {
+  "name": "iS",
+  "line": 28092,
+  "unresolvedNotes": [],
+  "value": {
+   "clove_siphon": "<path d=\"M12 21s-7-5-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5-7 10-7 10z\"/><path d=\"M12 13v-4M10 11l2-2 2 2\"/>",
+   "clove_meddle": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 3v4M12 17v4M3 12h4M17 12h4\"/><path d=\"M7 7l2 2M15 15l2 2M7 17l2-2M15 9l2-2\"/>",
+   "clove_ruse": "<circle cx=\"9\" cy=\"13\" r=\"5\"/><circle cx=\"15\" cy=\"11\" r=\"6\"/><circle cx=\"13\" cy=\"17\" r=\"4\"/>",
+   "clove_ult": "<path d=\"M12 12c-4-6-9-5-9-1s5 5 9 1zM12 12c4-6 9-5 9-1s-5 5-9 1z\"/><path d=\"M12 8v10\"/>"
+  }
+ },
+ {
+  "name": "Hf",
+  "line": 28105,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "zi",
+  "line": 28117,
+  "unresolvedNotes": [],
+  "value": 13160668
+ },
+ {
+  "name": "_l",
+  "line": 28118,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "sS",
+  "line": 28129,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "vyse",
+   "name": "维斯",
+   "en": "Vyse",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#c8d0dc",
+   "desc": "高智商的金属能力者，自由操纵液态金属：隐形陷阱、升起金属墙、藏起来的闪光，以及让敌人只能拿手枪的荆棘领域。",
+   "abilities": {
+    "c": {
+     "name": "剃刀藤蔓",
+     "en": "Razorvine",
+     "cost": 150,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 5,
+     "icon": "vyse_vine",
+     "desc": "掷出一个落地后隐形的陷阱（20 生命）。敌人进入 3 米时自动激活，6 秒内对 5 米范围内穿行的敌人每秒造成 8 伤害并减速 15%。"
+    },
+    "q": {
+     "name": "裁断",
+     "en": "Shear",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 12,
+     "pvRadius": 2.5,
+     "icon": "vyse_shear",
+     "desc": "布置一道隐藏的隔断陷阱。敌人经过后，其身后会升起一道无法摧毁的金属墙（6 秒）。"
+    },
+    "e": {
+     "name": "弧光玫瑰",
+     "en": "Arc Rose",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "recharge": 20,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 14,
+     "icon": "vyse_rose",
+     "desc": "免费招牌技能，冷却 20 秒。把弧光玫瑰贴在准星指向的墙面上；再按 E 即可致盲所有看向它的人（2 秒）。"
+    },
+    "x": {
+     "name": "铁棘禁园",
+     "en": "Steel Garden",
+     "ult": 8,
+     "icon": "vyse_ult",
+     "desc": "蓄力 2.5 秒后向四周展开荆棘领域：28 米内的所有敌人 8 秒内无法使用主武器。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Cg",
+  "line": 28348,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.98,
+   "w": 0.93,
+   "fem": true,
+   "skin": 15125944,
+   "torso": 2764344,
+   "pelvis": 1843240,
+   "uarm": 2764344,
+   "farm": 9082024,
+   "hand": 1843240,
+   "thigh": 1843240,
+   "shin": 2764344,
+   "boot": 1316380,
+   "sole": 790034,
+   "eye": 15254378,
+   "brow": 5923444,
+   "lips": 11565168,
+   "hair": 9082024,
+   "faceW": 0.95,
+   "jaw": 0.87,
+   "browTilt": 0.16,
+   "browT": 0.12,
+   "eyeScale": 1.04,
+   "lash": 3818064
+  }
+ },
+ {
+  "name": "cS",
+  "line": 28373,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15125944,
+   "glove": 1843240,
+   "farm": 9082024,
+   "sleeve": 2764344,
+   "cuff": 13160668,
+   "fingerless": false,
+   "rings": [
+    13160668,
+    16747192
+   ],
+   "glowRing": 13160668,
+   "bracer": true
+  }
+ },
+ {
+  "name": "hS",
+  "line": 28397,
+  "unresolvedNotes": [],
+  "value": {
+   "vyse_vine": "<path d=\"M4 20c2-6 4-8 8-8s6 2 8-8\"/><path d=\"M4 14c3 0 5-2 6-5M14 19c0-3 2-5 5-5\"/><path d=\"M7 11l-2-2M12 8l1-3M17 12l3-1\"/>",
+   "vyse_shear": "<path d=\"M4 20V8M20 20V8\"/><path d=\"M4 12h16M4 16h16\"/><path d=\"M8 4l4 4 4-4\"/>",
+   "vyse_rose": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 4a4 4 0 0 1 3 6 4 4 0 0 1-3 6 4 4 0 0 1-3-6 4 4 0 0 1 3-6z\"/><path d=\"M12 15v6\"/>",
+   "vyse_ult": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 3v18M3 12h18M6 6l12 12M18 6L6 18\"/>"
+  }
+ },
+ {
+  "name": "Gf",
+  "line": 28412,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "ai",
+  "line": 28424,
+  "unresolvedNotes": [],
+  "value": 16747068
+ },
+ {
+  "name": "fS",
+  "line": 28425,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "mS",
+  "line": 28439,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "tejo",
+   "name": "钛狐",
+   "en": "Tejo",
+   "role": "先锋",
+   "roleEn": "Initiator",
+   "color": "#ff8a3c",
+   "desc": "来自南美洲的资深情报顾问，用弹道制导系统向敌人施压：侦察爬虫、震荡榴弹、制导导弹与地毯式空袭。",
+   "abilities": {
+    "c": {
+     "name": "潜袭爬虫",
+     "en": "Stealth Drone",
+     "cost": 400,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 1,
+     "icon": "tejo_drone",
+     "desc": "放出潜袭爬虫（150 生命）沿地面向前爬行 15 秒。存在期间再按 C 释放脉冲：16 米内视线可及的敌人被揭露 3 秒并被压制 6 秒（无法使用技能）。"
+    },
+    "q": {
+     "name": "特快专递",
+     "en": "Special Delivery",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 18,
+     "icon": "tejo_grenade",
+     "desc": "发射粘性榴弹，碰到任意表面后爆炸：5 米内造成 20–35 伤害并震荡 2.5 秒。"
+    },
+    "e": {
+     "name": "精准投放",
+     "en": "Guided Salvo",
+     "free": true,
+     "freeMax": 1,
+     "cost": 150,
+     "max": 2,
+     "icon": "tejo_salvo",
+     "desc": "招牌技能：每回合第一发免费。向 45 米外的目标点发射制导导弹，1.6 秒内连续爆炸 3 次，每次 5 米内最高 60 伤害。"
+    },
+    "x": {
+     "name": "末日审判",
+     "en": "Armageddon",
+     "ult": 9,
+     "icon": "tejo_ult",
+     "desc": "沿准星方向 30 米进行地毯式空袭：每 2.5 米一次爆炸（半径 4 米，最高 60 伤害），持续约 2 秒。"
+    }
+   }
+  }
+ },
+ {
+  "name": "zg",
+  "line": 28583,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.02,
+   "w": 1.02,
+   "fem": false,
+   "skin": 12618338,
+   "torso": 3820084,
+   "pelvis": 2764838,
+   "uarm": 3820084,
+   "farm": 12618338,
+   "hand": 2764838,
+   "thigh": 2764838,
+   "shin": 3820084,
+   "boot": 1711640,
+   "sole": 1053198,
+   "eye": 5913122,
+   "brow": 1710616,
+   "lips": 10119764,
+   "hair": 1710616,
+   "faceW": 1.02,
+   "jaw": 1.04,
+   "browTilt": 0.18,
+   "browT": 0.2
+  }
+ },
+ {
+  "name": "_S",
+  "line": 28606,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 12618338,
+   "glove": 2764838,
+   "farm": 12618338,
+   "sleeve": 3820084,
+   "cuff": 16747068,
+   "fingerless": true,
+   "rings": [
+    16747068,
+    9082024
+   ],
+   "glowRing": 16747068,
+   "device": true
+  }
+ },
+ {
+  "name": "vS",
+  "line": 28680,
+  "unresolvedNotes": [],
+  "value": {
+   "tejo_drone": "<rect x=\"5\" y=\"12\" width=\"14\" height=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"15\" r=\"1.5\"/><path d=\"M7 18v3M17 18v3M5 9a9 9 0 0 1 14 0\"/>",
+   "tejo_grenade": "<circle cx=\"12\" cy=\"14\" r=\"6\"/><path d=\"M10 8h4v-3h-4z\"/><path d=\"M12 5V2\"/>",
+   "tejo_salvo": "<path d=\"M4 20l6-6M10 14l8-10\"/><path d=\"M14 4h4v4\"/><circle cx=\"6\" cy=\"18\" r=\"2\"/>",
+   "tejo_ult": "<path d=\"M3 20h18\"/><path d=\"M5 20v-6M9 20v-9M13 20v-6M17 20v-9M21 20v-5\"/><path d=\"M12 3v3M10 5l2 2 2-2\"/>"
+  }
+ },
+ {
+  "name": "Vf",
+  "line": 28695,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Wn",
+  "line": 28707,
+  "unresolvedNotes": [],
+  "value": 8050943
+ },
+ {
+  "name": "yl",
+  "line": 28708,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "MS",
+  "line": 28709,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "waylay",
+   "name": "幻棱",
+   "en": "Waylay",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#7ad8ff",
+   "desc": "来自暹罗湾北岸的决斗者，拥有棱晶能力：把自己变成光在战场上穿梭，用棱光碎片击倒敌人后迅速撤回安全区。",
+   "abilities": {
+    "c": {
+     "name": "光棱闪爆",
+     "en": "Saturate",
+     "cost": 300,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 5,
+     "icon": "waylay_refract",
+     "desc": "投出一道光簇，触地爆炸：5 米内造成 50 伤害，并【干扰】敌人 3 秒（移动与武器速度大幅降低）。"
+    },
+    "q": {
+     "name": "光速飞跃",
+     "en": "Lightspeed",
+     "cost": 300,
+     "max": 1,
+     "icon": "waylay_dash",
+     "desc": "向前冲刺两次（第一次会升空），每次约 7 米。"
+    },
+    "e": {
+     "name": "溯流回光",
+     "en": "Refract",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "icon": "waylay_return",
+     "desc": "免费招牌技能。在脚下留下一道光束（8 秒）；再按 E 立即化光回到光束位置。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "时光修罗场",
+     "en": "Convergent Paths",
+     "ult": 8,
+     "icon": "waylay_ult",
+     "desc": "获得 7 秒加速（移速 +15%），同时向前展开一片光域：6 秒内 12 米范围内的敌人被持续干扰（减速 50%）。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Rg",
+  "line": 28876,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.97,
+   "w": 0.92,
+   "fem": true,
+   "skin": 14264450,
+   "torso": 15265010,
+   "pelvis": 2765892,
+   "uarm": 15265010,
+   "farm": 2765892,
+   "hand": 2765892,
+   "thigh": 2765892,
+   "shin": 15265010,
+   "boot": 1844272,
+   "sole": 1053724,
+   "eye": 8018490,
+   "brow": 6975608,
+   "lips": 12085864,
+   "hair": 10133674,
+   "faceW": 0.95,
+   "jaw": 0.87,
+   "browTilt": 0.14,
+   "browT": 0.12,
+   "eyeScale": 1.05,
+   "lash": 4870232
+  }
+ },
+ {
+  "name": "TS",
+  "line": 28901,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 14264450,
+   "glove": 2765892,
+   "farm": 2765892,
+   "sleeve": 15265010,
+   "cuff": 8050943,
+   "fingerless": true,
+   "rings": [
+    8050943,
+    16777215
+   ],
+   "glowRing": 8050943
+  }
+ },
+ {
+  "name": "kS",
+  "line": 28925,
+  "unresolvedNotes": [],
+  "value": {
+   "waylay_refract": "<path d=\"M12 2l7 10-7 10-7-10z\"/><path d=\"M5 12h14\"/>",
+   "waylay_dash": "<path d=\"M3 8h8M3 12h6M3 16h8\"/><path d=\"M13 6l8 6-8 6z\"/>",
+   "waylay_return": "<circle cx=\"12\" cy=\"18\" r=\"3\"/><path d=\"M12 15V5M8 9l4-4 4 4\"/>",
+   "waylay_ult": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4\"/><path d=\"M6 6l3 3M18 6l-3 3M6 18l3-3M18 18l-3-3\"/>"
+  }
+ },
+ {
+  "name": "Wf",
+  "line": 28940,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "gn",
+  "line": 28952,
+  "unresolvedNotes": [],
+  "value": 5963674
+ },
+ {
+  "name": "Vs",
+  "line": 28953,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "zS",
+  "line": 28957,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "veto",
+   "name": "禁灭",
+   "en": "Veto",
+   "role": "哨卫",
+   "roleEn": "Sentinel",
+   "color": "#5aff9a",
+   "desc": "来自西非的压制型哨卫，因基因突变获得超凡力量：传送、困住敌人、摧毁敌方的一切装置，并在进化形态下百毒不侵。",
+   "abilities": {
+    "c": {
+     "name": "涡流折跃",
+     "en": "Vortex",
+     "cost": 150,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 0.8,
+     "icon": "veto_vortex",
+     "desc": "在落点放一个漩涡能量球（20 生命）。站在 15 米内再按 C 即可传送到最近的能量球位置（消耗它）。"
+    },
+    "q": {
+     "name": "裂变残片",
+     "en": "Fission",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 14,
+     "pvRadius": 3,
+     "icon": "veto_fission",
+     "desc": "掷出一块粘液碎片，落地后变为隐形陷阱。敌人进入 3 米时触发：束缚 3 秒、致聋，并施加【腐坏】4.5 秒内损失 75 点生命。"
+    },
+    "e": {
+     "name": "噬源体",
+     "en": "Phage",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 16,
+     "pvRadius": 1,
+     "icon": "veto_phage",
+     "desc": "免费招牌技能。在落点部署噬源体（20 生命）；再按 E 激活 9 秒：摧毁 15 米内视线可及的敌方装置、陷阱与飞行道具。"
+    },
+    "x": {
+     "name": "完全进化",
+     "en": "Complete Evolution",
+     "ult": 7,
+     "icon": "veto_ult",
+     "desc": "进入完全变异形态 40 秒：免疫所有减益状态，射速与移速提升 10%，脱战 2 秒后每秒回复 35 点生命。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Pg",
+  "line": 29238,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1.04,
+   "w": 1.04,
+   "fem": false,
+   "skin": 5913130,
+   "torso": 2764586,
+   "pelvis": 1843228,
+   "uarm": 2764586,
+   "farm": 5913130,
+   "hand": 1843228,
+   "thigh": 1843228,
+   "shin": 2764586,
+   "boot": 1316372,
+   "sole": 790028,
+   "eye": 5963674,
+   "brow": 1710616,
+   "lips": 6963252,
+   "hair": 1710616,
+   "faceW": 1.02,
+   "jaw": 1.04,
+   "browTilt": 0.2,
+   "browT": 0.19
+  }
+ },
+ {
+  "name": "IS",
+  "line": 29261,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 5913130,
+   "glove": 1843228,
+   "farm": 5913130,
+   "sleeve": 2764586,
+   "cuff": 5963674,
+   "fingerless": true,
+   "rings": [
+    5963674,
+    5963674
+   ],
+   "glowRing": 5963674,
+   "bracer": true
+  }
+ },
+ {
+  "name": "NS",
+  "line": 29300,
+  "unresolvedNotes": [],
+  "value": {
+   "veto_vortex": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 3a9 9 0 0 1 9 9 6 6 0 0 1-6 6 3 3 0 0 1-3-3\"/><path d=\"M12 21a9 9 0 0 1-9-9 6 6 0 0 1 6-6\"/>",
+   "veto_fission": "<circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"8\" cy=\"9\" r=\"2\"/><circle cx=\"16\" cy=\"10\" r=\"2\"/><circle cx=\"13\" cy=\"16\" r=\"2\"/>",
+   "veto_phage": "<circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4\"/><path d=\"M12 9v6M9 12h6\"/>",
+   "veto_ult": "<path d=\"M12 2l3 6 6 1-4.5 4.5L18 21l-6-3.5L6 21l1.5-7.5L3 9l6-1z\"/>"
+  }
+ },
+ {
+  "name": "qf",
+  "line": 29317,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "ui",
+  "line": 29330,
+  "unresolvedNotes": [],
+  "value": 5953791
+ },
+ {
+  "name": "Lg",
+  "line": 29331,
+  "unresolvedNotes": [],
+  "value": {
+   "x": 0,
+   "y": 0,
+   "z": 0
+  }
+ },
+ {
+  "name": "OS",
+  "line": 29332,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "miks",
+   "name": "迷核",
+   "en": "Miks",
+   "role": "控场",
+   "roleEn": "Controller",
+   "color": "#5ad8ff",
+   "desc": "来自克罗地亚的控场者，操控纯粹的声波能量：震荡或治疗队友、给队友上增益、投放烟雾，并用一道音波击退敌人。",
+   "abilities": {
+    "c": {
+     "name": "电音脉冲",
+     "en": "Pulse",
+     "cost": 250,
+     "max": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 6,
+     "icon": "miks_pulse",
+     "desc": "掷出电音脉冲，落地后每 2 秒放出一次声波（共 3 次），6 米内敌我不分。施放时准星对准队友 = 治疗模式（每次 20 生命），否则为震荡模式（每次 2 秒）。"
+    },
+    "q": {
+     "name": "共振谐律",
+     "en": "Harmonize",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "miks_harmony",
+     "desc": "为一名队友（准星指向；没有队友时为自己）和你同时激活【作战强化】8 秒：移速、射速、换弹全面提升 10%，击杀后刷新。"
+    },
+    "e": {
+     "name": "声波帷幕",
+     "en": "Wavefront",
+     "cost": 100,
+     "max": 2,
+     "icon": "miks_wave",
+     "desc": "透过墙体在 30 米外投射一团声波烟雾（16.75 秒）。"
+    },
+    "x": {
+     "name": "音脉强袭",
+     "en": "Subsonic",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 18,
+     "pvRadius": 8,
+     "icon": "miks_ult",
+     "desc": "向前释放一道扇形音波（18 米）：击退敌人，并使其减速 40%、视野收缩 2 秒。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Ig",
+  "line": 29499,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 1,
+   "w": 0.98,
+   "fem": false,
+   "skin": 14860188,
+   "torso": 2767434,
+   "pelvis": 1844784,
+   "uarm": 2767434,
+   "farm": 1844784,
+   "hand": 1317410,
+   "thigh": 1844784,
+   "shin": 2767434,
+   "boot": 15921894,
+   "sole": 1711652,
+   "eye": 5913122,
+   "brow": 2760216,
+   "lips": 11565670,
+   "hair": 3811874,
+   "faceW": 0.99,
+   "jaw": 0.95,
+   "browTilt": 0.1,
+   "browT": 0.15,
+   "eyeScale": 1.04
+  }
+ },
+ {
+  "name": "WS",
+  "line": 29523,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 14860188,
+   "glove": 1317410,
+   "farm": 1844784,
+   "sleeve": 2767434,
+   "cuff": 5953791,
+   "fingerless": true,
+   "rings": [
+    5953791,
+    16734936
+   ],
+   "glowRing": 5953791,
+   "device": true
+  }
+ },
+ {
+  "name": "XS",
+  "line": 29547,
+  "unresolvedNotes": [],
+  "value": {
+   "miks_pulse": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M6 8a8 8 0 0 0 0 8M18 8a8 8 0 0 1 0 8M3 5a12 12 0 0 0 0 14M21 5a12 12 0 0 1 0 14\"/>",
+   "miks_harmony": "<path d=\"M4 12h3l2-6 3 12 3-9 2 3h3\"/>",
+   "miks_wave": "<circle cx=\"9\" cy=\"13\" r=\"5\"/><circle cx=\"15\" cy=\"11\" r=\"6\"/><circle cx=\"13\" cy=\"17\" r=\"4\"/>",
+   "miks_ult": "<path d=\"M3 12h4l3-7 4 14 3-7h4\"/>"
+  }
+ },
+ {
+  "name": "Xf",
+  "line": 29561,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "qn",
+  "line": 29573,
+  "unresolvedNotes": [],
+  "value": 16743096
+ },
+ {
+  "name": "$S",
+  "line": 29580,
+  "unresolvedNotes": [],
+  "value": {
+   "id": "hush",
+   "name": "遐思",
+   "en": "Hush",
+   "role": "决斗",
+   "roleEn": "Duelist",
+   "color": "#ff7ab8",
+   "desc": "来自岭南的决斗者，身怀念力异能：让道具在半空中转向，把敌人从掩体里拉出来，甚至令对手悬空失去抵抗。",
+   "abilities": {
+    "c": {
+     "name": "身随念动",
+     "en": "Flow",
+     "cost": 200,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 25,
+     "icon": "hush_flow",
+     "desc": "在准星落点（25 米内）创造一个锚点，0.75 秒后朝它飞过去；空中使用时先在原地悬浮片刻。"
+    },
+    "q": {
+     "name": "灵光一念",
+     "en": "Flashbulb",
+     "cost": 250,
+     "max": 1,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "hush_flash",
+     "desc": "掷出灵光一念，碰到任何表面或 3 秒后爆炸，致盲所有看向它的人（1.5 秒）。"
+    },
+    "e": {
+     "name": "念落星移",
+     "en": "Displacement",
+     "free": true,
+     "freeMax": 1,
+     "cost": 0,
+     "max": 1,
+     "killRefresh": 2,
+     "cast": "fire",
+     "pv": "ground",
+     "pvRange": 20,
+     "pvRadius": 6,
+     "icon": "hush_displace",
+     "desc": "免费招牌技能。掷出念落星移，爆炸时把 6 米内的敌人拉向中心并震荡 1.4 秒。击杀 2 人后重新充能。"
+    },
+    "x": {
+     "name": "万念皆空",
+     "en": "Suspension",
+     "ult": 8,
+     "cast": "fire",
+     "pv": "point",
+     "pvRange": 20,
+     "icon": "hush_ult",
+     "desc": "放出一枚可引导的念力球（最多 2 秒）；再按 X 或它停下时引爆：6 米内的所有敌人悬浮 4 秒（无法移动）。"
+    }
+   }
+  }
+ },
+ {
+  "name": "Dg",
+  "line": 29740,
+  "unresolvedNotes": [],
+  "value": {
+   "h": 0.95,
+   "w": 0.9,
+   "fem": true,
+   "skin": 15914172,
+   "torso": 1842212,
+   "pelvis": 1315866,
+   "uarm": 1842212,
+   "farm": 15921910,
+   "hand": 15921910,
+   "thigh": 1315866,
+   "shin": 1315866,
+   "boot": 1052692,
+   "sole": 526348,
+   "eye": 16743096,
+   "brow": 9075368,
+   "lips": 13658762,
+   "hair": 13150448,
+   "faceW": 0.94,
+   "jaw": 0.84,
+   "browTilt": 0.08,
+   "browT": 0.1,
+   "eyeScale": 1.08,
+   "lash": 4864602
+  }
+ },
+ {
+  "name": "e8",
+  "line": 29765,
+  "unresolvedNotes": [],
+  "value": {
+   "skin": 15914172,
+   "glove": 15921910,
+   "farm": 15921910,
+   "sleeve": 1842212,
+   "cuff": 16743096,
+   "fingerless": false,
+   "rings": [
+    16743096,
+    13150448
+   ],
+   "glowRing": 16743096
+  }
+ },
+ {
+  "name": "n8",
+  "line": 29793,
+  "unresolvedNotes": [],
+  "value": {
+   "hush_flow": "<circle cx=\"18\" cy=\"6\" r=\"3\"/><path d=\"M4 20l9-9\"/><path d=\"M13 6v5h5\"/>",
+   "hush_flash": "<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v4M12 18v4M2 12h4M18 12h4\"/><path d=\"M6 6l2 2M16 16l2 2M6 18l2-2M16 8l2-2\"/>",
+   "hush_displace": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M4 12h4M16 12h4M12 4v4M12 16v4\"/><path d=\"M7 7l2 2M17 7l-2 2M7 17l2-2M17 17l-2-2\"/>",
+   "hush_ult": "<rect x=\"8\" y=\"8\" width=\"8\" height=\"8\" rx=\"1\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/><circle cx=\"12\" cy=\"12\" r=\"1.2\"/>"
+  }
+ },
+ {
+  "name": "a8",
+  "line": 29808,
+  "unresolvedNotes": [],
+  "value": [
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {},
+   {}
+  ]
+ },
+ {
+  "name": "Yf",
+  "line": 29809,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Kf",
+  "line": 29810,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "$f",
+  "line": 29811,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Zf",
+  "line": 29812,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "jf",
+  "line": 29813,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Jf",
+  "line": 29814,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "Qf",
+  "line": 29815,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "eu",
+  "line": 29816,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "tu",
+  "line": 29817,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "nu",
+  "line": 29818,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "y0",
+  "line": 29819,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "v0",
+  "line": 29820,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "cn",
+  "line": 29844,
+  "unresolvedNotes": [],
+  "value": {
+   "jett": {
+    "id": "jett",
+    "name": "捷风",
+    "en": "Jett",
+    "role": "决斗",
+    "roleEn": "Duelist",
+    "color": "#8fd8ff",
+    "desc": "敏捷的决斗者，能够利用风的力量打乱敌人节奏、抢占枪线。",
+    "look": {
+     "skin": 15255720,
+     "hair": 15659250,
+     "hairStyle": "bun",
+     "top": 2832981,
+     "bottom": 2304570,
+     "accent": 8378111
+    },
+    "abilities": {
+     "c": {
+      "name": "瞬云",
+      "en": "Cloudburst",
+      "cost": 200,
+      "max": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 3.2,
+      "icon": "smoke",
+      "desc": "投掷一枚云雾弹，触碰后展开成阻挡视线的烟雾（2.5 秒）。"
+     },
+     "q": {
+      "name": "凌空",
+      "en": "Updraft",
+      "cost": 150,
+      "max": 1,
+      "icon": "updraft",
+      "desc": "乘风而起，瞬间把自己推向空中。"
+     },
+     "e": {
+      "name": "逐风",
+      "en": "Tailwind",
+      "free": true,
+      "freeMax": 1,
+      "cost": 0,
+      "max": 1,
+      "killRefresh": 2,
+      "icon": "dash",
+      "desc": "免费招牌技能。按下后蓄风 1 秒，之后 7.5 秒内再按一次向移动方向突进。击杀 2 人后重新充能。"
+     },
+     "x": {
+      "name": "飓刃",
+      "en": "Blade Storm",
+      "ult": 8,
+      "icon": "knives",
+      "desc": "装备 5 把飞刀，爆头 150、身体 50、腿部 42。击杀后飞刀全部恢复。"
+     }
+    }
+   },
+   "phoenix": {
+    "id": "phoenix",
+    "name": "不死鸟",
+    "en": "Phoenix",
+    "role": "决斗",
+    "roleEn": "Duelist",
+    "color": "#ff9a3c",
+    "desc": "依靠火焰战斗的决斗者，可以自愈、致盲敌人，甚至死而复生。",
+    "look": {
+     "skin": 9067068,
+     "hair": 1710618,
+     "hairStyle": "short",
+     "top": 14246954,
+     "bottom": 2763310,
+     "accent": 16761402
+    },
+    "abilities": {
+     "c": {
+      "name": "火冒三丈",
+      "en": "Blaze",
+      "cost": 150,
+      "max": 1,
+      "cast": "fire",
+      "pv": "wall",
+      "pvLen": 10,
+      "icon": "firewall",
+      "desc": "向前铺出一道火墙（8 秒），阻挡视野并每秒造成 30 点伤害；不死鸟自己站在火里会回血（每个技能最多回 50）。"
+     },
+     "q": {
+      "name": "火热手感",
+      "en": "Hot Hands",
+      "cost": 200,
+      "max": 1,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 18,
+      "pvRadius": 4.5,
+      "icon": "molly",
+      "desc": "投掷火球，落地后燃烧约 4 秒，每秒造成 60 点伤害；自己站在火里会回血（最多 50）。"
+     },
+     "e": {
+      "name": "闪光曲球",
+      "en": "Curveball",
+      "free": true,
+      "freeMax": 1,
+      "cost": 250,
+      "max": 2,
+      "killRefresh": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "icon": "flash",
+      "desc": "招牌技能：每回合第一枚免费，第二枚 250。装备后左键投出左曲球（按住右键再点左键为右曲球），爆炸时所有看向它的人被致盲（最长 1.5 秒）。击杀 2 人后重新充能。"
+     },
+     "x": {
+      "name": "再火一回",
+      "en": "Run It Back",
+      "ult": 7,
+      "icon": "phoenix",
+      "desc": "标记当前位置。10 秒内若被击杀或计时结束，将在该位置以满血重生。"
+     }
+    }
+   },
+   "raze": {
+    "id": "raze",
+    "name": "雷兹",
+    "en": "Raze",
+    "role": "决斗",
+    "roleEn": "Duelist",
+    "color": "#ffb52e",
+    "desc": "火力凶猛的决斗者，用爆炸物把敌人赶出掩体。",
+    "look": {
+     "skin": 12157530,
+     "hair": 14710314,
+     "hairStyle": "cap",
+     "hair2": 2759188,
+     "top": 14246954,
+     "bottom": 4864554,
+     "accent": 16765498
+    },
+    "abilities": {
+     "c": {
+      "name": "花车巡游",
+      "en": "Boom Bot",
+      "cost": 300,
+      "max": 1,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "icon": "bot",
+      "desc": "放出机器人（60 生命，5 秒），它会追踪最近的敌人并在接触时爆炸：2 米内 80 伤害，6 米处衰减到 30。"
+     },
+     "q": {
+      "name": "惊喜翻腾",
+      "en": "Blast Pack",
+      "cost": 200,
+      "max": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 5,
+      "icon": "satchel",
+      "desc": "投出炸药包，部署 1.5 秒后再按一次 Q 引爆（20–50 伤害并把范围内的人炸飞，自己不受伤害）。部署完成前引爆只有击退没有伤害——可以立刻用来弹跳。5 秒后自动爆炸。"
+     },
+     "e": {
+      "name": "彩雷飞溅",
+      "en": "Paint Shells",
+      "free": true,
+      "freeMax": 1,
+      "cost": 0,
+      "max": 1,
+      "killRefresh": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 5.5,
+      "icon": "grenade",
+      "desc": "免费招牌技能。投掷手雷，爆炸后分裂出 4 颗子弹雷，范围伤害（合计最高约 55）。击杀 2 人后重新充能。"
+     },
+     "x": {
+      "name": "晚安焰火",
+      "en": "Showstopper",
+      "ult": 8,
+      "icon": "rocket",
+      "desc": "装备火箭发射器 10 秒，一发火箭造成大范围爆炸伤害：4 米内 150，7 米处衰减到 30。"
+     }
+    }
+   },
+   "sage": {
+    "id": "sage",
+    "name": "贤者",
+    "en": "Sage",
+    "role": "哨卫",
+    "roleEn": "Sentinel",
+    "color": "#7fe3c4",
+    "desc": "团队的守护者，能治疗队友、筑起冰墙，也能让倒下的队友复活。",
+    "look": {
+     "skin": 15255720,
+     "hair": 1842210,
+     "hairStyle": "long",
+     "top": 4165498,
+     "bottom": 3104597,
+     "accent": 12580320
+    },
+    "abilities": {
+     "c": {
+      "name": "玉城",
+      "en": "Barrier Orb",
+      "cost": 300,
+      "max": 1,
+      "cast": "fire",
+      "pv": "wall",
+      "pvLen": 9,
+      "icon": "wall",
+      "desc": "在准星落点（15 米内）横着升起一道冰墙（40 秒），阻挡移动与子弹。每段立起时 400 生命，约 2 秒后加固到 600。"
+     },
+     "q": {
+      "name": "薄冰",
+      "en": "Slow Orb",
+      "cost": 200,
+      "max": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 6,
+      "icon": "slow",
+      "desc": "投出冰霜宝珠，落地后形成减速区域（7 秒）：范围内所有人移动速度降低 50%，跳跃高度也降低。"
+     },
+     "e": {
+      "name": "逢春",
+      "en": "Healing Orb",
+      "free": true,
+      "freeMax": 1,
+      "cost": 0,
+      "max": 1,
+      "recharge": 45,
+      "cast": "fire",
+      "pv": "point",
+      "pvRange": 12,
+      "icon": "heal",
+      "desc": "免费招牌技能。为准星指向的队友（或自己）5 秒内恢复 100 点生命，受伤会中断。冷却 45 秒。"
+     },
+     "x": {
+      "name": "再起",
+      "en": "Resurrection",
+      "ult": 7,
+      "cast": "fire",
+      "pv": "point",
+      "pvRange": 12,
+      "icon": "revive",
+      "desc": "引导约 3 秒，让一名阵亡的队友在原地满血复活。"
+     }
+    }
+   },
+   "killjoy": {
+    "id": "killjoy",
+    "name": "奇乐",
+    "en": "Killjoy",
+    "role": "哨卫",
+    "roleEn": "Sentinel",
+    "color": "#f2d544",
+    "desc": "用炮台、警报机器人和纳米蜂群守住关键位置的天才工程师。",
+    "look": {
+     "skin": 15255720,
+     "hair": 15254842,
+     "hairStyle": "beanie",
+     "hair2": 6962986,
+     "top": 14266938,
+     "bottom": 3817286,
+     "accent": 8380576
+    },
+    "abilities": {
+     "c": {
+      "name": "纳米蜂群",
+      "en": "Nanoswarm",
+      "cost": 200,
+      "max": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 4,
+      "icon": "swarm",
+      "desc": "投掷纳米蜂群，释放后 5 秒内对范围内敌人每秒造成 45 点伤害。"
+     },
+     "q": {
+      "name": "自动哨兵",
+      "en": "Alarmbot",
+      "cost": 200,
+      "max": 1,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 12,
+      "pvRadius": 1,
+      "icon": "alarm",
+      "desc": "放出机器人（20 生命）高速追踪敌人，靠近后爆炸并施加【易伤】4 秒（受到伤害翻倍）。场上已有哨兵时再按 Q 收回：返还充能，20 秒后才能重新部署。"
+     },
+     "e": {
+      "name": "哨戒炮台",
+      "en": "Turret",
+      "free": true,
+      "freeMax": 1,
+      "cost": 0,
+      "max": 1,
+      "recharge": 45,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 12,
+      "pvRadius": 1,
+      "icon": "turret",
+      "desc": "免费招牌技能。部署自动炮台（100 生命），自动三连发射击视野内的敌人。场上已有炮台时再按 E 收回（不限距离）：返还充能，20 秒后才能重新部署；被摧毁后 45 秒回充。"
+     },
+     "x": {
+      "name": "全面封锁",
+      "en": "Lockdown",
+      "ult": 9,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 8,
+      "icon": "lockdown",
+      "desc": "部署封锁装置（200 生命），13 秒后范围内的所有敌人将被禁锢 8 秒。装置可被摧毁。"
+     }
+    }
+   },
+   "sova": {
+    "id": "sova",
+    "name": "猎枭",
+    "en": "Sova",
+    "role": "先锋",
+    "roleEn": "Initiator",
+    "color": "#6fb6ff",
+    "desc": "来自北方的猎手，用侦察箭和电击箭为团队撕开防线。",
+    "look": {
+     "skin": 14727316,
+     "hair": 14270576,
+     "hairStyle": "long",
+     "top": 3099258,
+     "bottom": 2764602,
+     "accent": 7321343,
+     "cape": 2374240
+    },
+    "abilities": {
+     "c": {
+      "name": "枭型无人机",
+      "en": "Owl Drone",
+      "cost": 400,
+      "max": 1,
+      "icon": "drone",
+      "desc": "放出侦察无人机（100 生命，续航 7 秒）并进入它的第一人称视角：WASD 沿视线飞行，持续揭露它看到的敌人；左键发射标记镖（无人机周围 30 米内视线可及的敌人被标记 2 次，镖冷却 5 秒）；再按 C 或右键收回无人机。操控期间你的本体留在原地，会被击杀。"
+     },
+     "q": {
+      "name": "雷击箭",
+      "en": "Shock Bolt",
+      "cost": 150,
+      "max": 2,
+      "cast": "fire",
+      "pv": "point",
+      "pvRange": 40,
+      "icon": "shock",
+      "desc": "射出电击箭，命中后爆炸：中心 1.5 米内 75 伤害，向外衰减到 4 米处的 1 点。"
+     },
+     "e": {
+      "name": "寻敌箭",
+      "en": "Recon Bolt",
+      "free": true,
+      "freeMax": 1,
+      "cost": 0,
+      "max": 1,
+      "recharge": 50,
+      "cast": "fire",
+      "pv": "point",
+      "pvRange": 40,
+      "icon": "recon",
+      "desc": "免费招牌技能。射出寻敌箭，命中后发出 2 次声波，标记 30 米内视线可及的敌人。冷却 50 秒。"
+     },
+     "x": {
+      "name": "狂猎之怒",
+      "en": "Hunter's Fury",
+      "ult": 8,
+      "icon": "fury",
+      "desc": "射出 3 道可穿墙的能量光束，每道 80 伤害，并标记被命中的敌人。6 秒内可再按 X 提前结束。"
+     }
+    }
+   },
+   "omen": {
+    "id": "omen",
+    "name": "幽影",
+    "en": "Omen",
+    "role": "控场",
+    "roleEn": "Controller",
+    "color": "#9a7cff",
+    "desc": "行走在阴影中的控场者，能在地图各处投射烟雾并瞬移。",
+    "look": {
+     "skin": 1711138,
+     "hair": 1447965,
+     "hairStyle": "hood",
+     "top": 2303533,
+     "bottom": 1711138,
+     "accent": 8019199,
+     "glow": true
+    },
+    "abilities": {
+     "c": {
+      "name": "践影",
+      "en": "Shrouded Step",
+      "cost": 100,
+      "max": 2,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "icon": "teleport",
+      "desc": "短暂引导后，瞬移到准星所指的位置（约 15 米）。"
+     },
+     "q": {
+      "name": "暗魇",
+      "en": "Paranoia",
+      "cost": 250,
+      "max": 1,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 25,
+      "icon": "paranoia",
+      "desc": "向前放出一团穿墙的暗影（飞行 25 米），7 米内的敌人视野收缩并致聋 2 秒。"
+     },
+     "e": {
+      "name": "黑瘴",
+      "en": "Dark Cover",
+      "free": true,
+      "freeMax": 1,
+      "cost": 150,
+      "max": 2,
+      "recharge": 40,
+      "icon": "darkcover",
+      "desc": "招牌技能：每回合第一团免费，第二团 150。打开战术地图，在任意位置投射一团烟雾（15 秒，可穿墙）。冷却 40 秒。"
+     },
+     "x": {
+      "name": "离魂",
+      "en": "From the Shadows",
+      "ult": 7,
+      "icon": "shadow",
+      "desc": "打开战术地图选点，引导 1.5 秒后瞬移到该位置，并使落点附近的敌人视野收缩。落点会留下一团可被打掉的影子 2.5 秒：影子被打掉，或你在 2.5 秒内再按一次 X，都会被拉回原地。"
+     }
+    }
+   },
+   "brimstone": {
+    "id": "brimstone",
+    "name": "布雷姆",
+    "en": "Brimstone",
+    "role": "控场",
+    "roleEn": "Controller",
+    "color": "#ff8a3c",
+    "desc": "经验老到的控场者，精准投放烟雾、燃烧弹和轨道打击。",
+    "look": {
+     "skin": 13146740,
+     "hair": 14246954,
+     "hairStyle": "beret",
+     "hair2": 5913122,
+     "top": 13197866,
+     "bottom": 3817286,
+     "accent": 16753210
+    },
+    "abilities": {
+     "c": {
+      "name": "振奋信标",
+      "en": "Stim Beacon",
+      "cost": 200,
+      "max": 1,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 6,
+      "icon": "stim",
+      "desc": "放置信标（12 秒），范围内的友军移动速度与射速提升 10%。"
+     },
+     "q": {
+      "name": "燃烧榴弹",
+      "en": "Incendiary",
+      "cost": 250,
+      "max": 1,
+      "cast": "fire",
+      "pv": "ground",
+      "pvRange": 20,
+      "pvRadius": 3.5,
+      "icon": "molly",
+      "desc": "投掷燃烧榴弹，落地后形成燃烧区域：7 秒，每秒 60 伤害。"
+     },
+     "e": {
+      "name": "空投烟幕",
+      "en": "Sky Smoke",
+      "free": true,
+      "freeMax": 1,
+      "cost": 100,
+      "max": 3,
+      "icon": "skysmoke",
+      "desc": "招牌技能：每回合第一团免费，另外两团各 100。打开战术地图，在 55 米内的任意位置投放烟雾（19 秒，可穿墙）。"
+     },
+     "x": {
+      "name": "天基光束",
+      "en": "Orbital Strike",
+      "ult": 8,
+      "icon": "orbital",
+      "desc": "呼叫轨道光束，短暂延迟后对范围内敌人造成持续高额伤害。"
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "ut",
+  "line": 30289,
+  "unresolvedNotes": [],
+  "value": -70
+ },
+ {
+  "name": "mt",
+  "line": 30290,
+  "unresolvedNotes": [],
+  "value": -85
+ },
+ {
+  "name": "Ce",
+  "line": 30291,
+  "unresolvedNotes": [],
+  "value": 140
+ },
+ {
+  "name": "Bt",
+  "line": 30292,
+  "unresolvedNotes": [],
+  "value": 175
+ },
+ {
+  "name": "Xn",
+  "line": 30293,
+  "unresolvedNotes": [],
+  "value": 7.5
+ },
+ {
+  "name": "hs",
+  "line": 30294,
+  "unresolvedNotes": [],
+  "value": 1
+ },
+ {
+  "name": "Fa",
+  "line": 30295,
+  "unresolvedNotes": [],
+  "value": []
+ },
+ {
+  "name": "Ng",
+  "line": 30296,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "iu",
+  "line": 30297,
+  "unresolvedNotes": [],
+  "value": {
+   "atk": [],
+   "def": []
+  }
+ },
+ {
+  "name": "Ft",
+  "line": 30298,
+  "unresolvedNotes": [],
+  "value": {}
+ },
+ {
+  "name": "w0",
+  "line": 30299,
+  "unresolvedNotes": [],
+  "value": null
+ }
+]
