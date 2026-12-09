@@ -128,4 +128,4 @@ node tools/hunk-report.js tokens-new.txt tokdiff.txt changes.txt
 
 ## 许可与声明
 
-游戏是致敬《无畏契约》的同人作品，地图布局、特工设计和武器设计来自 Riot Games 的知识产权。代码以 MIT 许可开源，版权归作者 yuan 所有，见仓库根目录的 `LICENSE` 与 `README.md`。
+游戏是致敬《无畏契约》的同人作品，地图布局、特工设计和武器设计来自 Riot Games 的知识产权。代码以 MIT 许可开源，版权归作者 yuan 所有，开源仓库：<https://github.com/WuZihang-bit/ContractWarzone>，见仓库根目录的 `LICENSE` 与 `README.md`。

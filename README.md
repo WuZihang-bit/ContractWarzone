@@ -2,7 +2,7 @@
 
 网页端的 5V5 像素风战术射击游戏：单机人机对战、训练场、联机大厅。全部美术与音效由代码在运行时生成，没有外部资源文件，也无需安装任何依赖。
 
-**作者：yuan** · 许可：[MIT](LICENSE)
+**作者：yuan** · 许可：[MIT](LICENSE) · 开源仓库：[WuZihang-bit/ContractWarzone](https://github.com/WuZihang-bit/ContractWarzone)
 
 > 非官方同人作品，致敬《无畏契约》（VALORANT）。本项目与 Riot Games 无关联，VALORANT 及相关名称、设计归 Riot Games 所有。
 
