@@ -677,6 +677,20 @@ body:has(#rangePanel:not(.hidden)) #toast {
   color: #fff;
 }
 
+.bm-skip-btn.is-ready,
+#skipBuyHud.is-ready {
+  background: linear-gradient(135deg, rgba(255, 210, 122, 0.28), rgba(0, 245, 212, 0.16));
+  border-color: var(--gold);
+  color: var(--gold);
+  box-shadow: 0 0 14px rgba(255, 210, 122, 0.35);
+}
+
+.bm-skip-btn.is-ready small,
+#skipBuyHud.is-ready small {
+  background: rgba(255, 210, 122, 0.25);
+  border-color: var(--gold);
+}
+
 body.piloting #skipBuyHud,
 body:has(#buyMenu:not(.hidden)) #skipBuyHud,
 body:has(#scoreboard:not(.hidden)) #skipBuyHud {

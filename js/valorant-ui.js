@@ -11,17 +11,39 @@
   window.__CW_PIXEL_ART = localStorage.getItem(PIXEL_KEY) !== "0";
   window.__CW_DYN_XHAIR = localStorage.getItem(DYN_XHAIR_KEY) !== "0";
 
-  function canSkipBuy(g) {
+  function getSkipBuyState(g) {
+    if (g && typeof g.getBuyReadyInfo === "function") return g.getBuyReadyInfo();
     const m = g && g.match;
-    return !!(g && g.state === "playing" && m && m.mode !== "range" && m.state === "buy" && !g.isNetMatch && !g.fromLobby);
+    const ok = !!(g && g.state === "playing" && m && m.mode !== "range" && m.state === "buy" && !g.isNetMatch && !g.fromLobby);
+    return { canSkip: ok, isOnline: false, myReady: false, readyCount: 0, totalHumans: 1 };
   }
 
   function skipBuyPhase() {
     const g = window.__game;
-    if (!canSkipBuy(g)) return false;
+    if (!g) return false;
+    if (typeof g.requestBuyReady === "function") return g.requestBuyReady();
+    const st = getSkipBuyState(g);
+    if (!st.canSkip) return false;
     if (g.hud && g.hud.buyOpen) g.hud.toggleBuy(false);
     g.match.timer = 0.01;
     return true;
+  }
+
+  function syncSkipButtonDOM(btn, st) {
+    if (!btn) return;
+    btn.classList.toggle("hidden", !st.canSkip);
+    if (!st.canSkip) return;
+    btn.classList.toggle("is-ready", !!st.myReady);
+    const label =
+      st.isOnline && st.totalHumans > 1
+        ? st.myReady
+          ? `✓ 已准备 (${st.readyCount}/${st.totalHumans}) · 等待全员 <small>N</small>`
+          : `准备提前开战 (${st.readyCount}/${st.totalHumans}) <small>N</small>`
+        : `跳过买枪 · 立即开战 <small>N</small>`;
+    if (btn._lastHtml !== label) {
+      btn._lastHtml = label;
+      btn.innerHTML = label;
+    }
   }
 
   // 角色分类颜色与像素特征
@@ -224,7 +246,7 @@
             head.insertAdjacentElement("afterend", strip);
           }
           const skipBtn = strip && strip.querySelector("#bmSkipBuy");
-          if (skipBtn) skipBtn.classList.toggle("hidden", !canSkipBuy(g));
+          syncSkipButtonDOM(skipBtn, getSkipBuyState(g));
         }
 
         // 武器卡片属性条
@@ -358,7 +380,9 @@
       const g = window.__game;
       const m = g && g.match;
       const p = m && m.player;
-      if (skipHudBtn) skipHudBtn.classList.toggle("hidden", !canSkipBuy(g));
+      const buySt = getSkipBuyState(g);
+      syncSkipButtonDOM(skipHudBtn, buySt);
+      syncSkipButtonDOM(document.getElementById("bmSkipBuy"), buySt);
       if (!m || !p || g.state !== "playing") {
         if (mpBadge) mpBadge.classList.add("hidden");
         return;

@@ -23738,22 +23738,23 @@ void main() {
         en: "Outlaw",
         cls: "sniper",
         cost: 2400,
-        dmg: [202, 101, 85],
+        dmg: [238, 140, 119],
         range: 50,
         rpm: 165,
         auto: !1,
         mag: 2,
         reserve: 10,
-        reload: 2.34,
-        equip: 1,
+        reload: 2.3,
+        reloadEmpty: 3.8,
+        equip: 1.25,
         speed: 5.4,
         spread: r0,
         recoil: qt(3.4, 0.5, 4, 31),
-        pen: 2,
-        penMul: 0.6,
-        ads: { zoom: 2.5, spreadMul: 0, rpmMul: 1, moveMul: 0.76, scope: !0 },
+        pen: 3,
+        penMul: 0.7,
+        ads: { zoom: 3.5, spreadMul: 0, rpmMul: 1, moveMul: 0.76, scope: !0 },
         sound: { g: 1.05, p: 0.74, d: 0.32, lp: 3600, boom: 85 },
-        desc: "双发狙击枪，两连一气呵成。",
+        desc: "高穿透双发半自动狙击，半甲打身一枪毙命。",
       },
       operator: {
         id: "operator",
@@ -38291,6 +38292,7 @@ transformed += onormal * uW;`,
       DROP: "drop",
       PICKUP: "pickup",
       INSPECT: "inspect",
+      READY_BUY: "readyBuy",
     };
   var Mx = 4,
     Pl = 5;
@@ -38358,7 +38360,9 @@ transformed += onormal * uW;`,
       SPIKE_CARRIER: 14,
       RESULT: 15,
       SIDE0: 16,
-      LEN: 17,
+      BUY_READY_MASK: 17,
+      HUMAN_MASK: 18,
+      LEN: 19,
     },
     vu = ["flash", "near", "slow", "vuln", "stim", "root", "heal", "reveal", "suppress"];
   var Xs = (i, e = "玩家") =>
@@ -49029,7 +49033,7 @@ outgoingLight += uRim * rimF + diffuseColor.rgb * rimF * 0.6;
           let c = un[l],
             d = this.buyCardState(n, "weapon", l),
             h = c.dmg,
-            p = c.rpmMax ? `${Math.round(c.rpm / 60)}~${Math.round(c.rpmMax / 60)}` : (c.rpm / 60).toFixed(1);
+            p = c.rpmMax ? `${Math.round(c.rpm / 60)}~${Math.round(c.rpmMax / 60)}` : Number((c.rpm / 60).toFixed(2));
           return `<div class="card ${d.no ? "no" : ""} ${d.own ? "own" : ""}" data-kind="weapon" data-id="${l}"><div class="n">${c.name}${d.refund ? ' <span class="rf">右键退回</span>' : ""}</div><div class="e">${c.en.toUpperCase()}</div><div class="p num">${c.cost}</div>
         <div class="st">伤害 <b>${h[0]}</b>/${h[1]}/${h[2]}<br>射速 <b>${p}</b>/秒 \xB7 弹匣 <b>${c.mag}</b><br>穿透 ${["无", "低", "中", "高"][c.pen]}${c.ads ? " \xB7 可开镜" : ""}</div></div>`;
         },
@@ -51518,21 +51522,19 @@ void main(){
     }
     startReload() {
       let e = this.weapon();
-      !e ||
-        e.def.melee ||
-        e.def.spike ||
-        e.reloading > 0 ||
-        e.ammo >= e.def.mag ||
-        e.reserve <= 0 ||
-        ((e.reloading = e.def.reload),
-        (e.reloadTotal = e.def.reload),
+      if (!e || e.def.melee || e.def.spike || e.reloading > 0 || e.ammo >= e.def.mag || e.reserve <= 0) return;
+      let t = e.ammo <= 0 && e.def.reloadEmpty ? e.def.reloadEmpty : e.def.reload;
+      ((e.reloading = t),
+        (e.reloadTotal = t),
         (e.burstLeft = 0),
-        this.isPlayer && (this.game.audio.play("reload_out", { vol: 0.7 }), this.game.audio.play("reload_in", { vol: 0.7, delay: e.def.reload * 0.55 })));
+        (this.autoReloadAt = 0),
+        this.isPlayer && (this.game.audio.play("reload_out", { vol: 0.7 }), this.game.audio.play("reload_in", { vol: 0.7, delay: t * 0.55 })));
     }
     updateWeapon(e, t) {
       let n = this.weapon();
       if (!n) return;
       let a = n.def;
+      this.autoReloadAt && t >= this.autoReloadAt && ((this.autoReloadAt = 0), n.ammo <= 0 && n.reserve > 0 && this.startReload());
       if (((n.equipT += e), n.reloading > 0 && ((n.reloading -= e), n.reloading <= 0))) {
         n.reloading = 0;
         let o = a.mag - n.ammo,
@@ -51616,7 +51618,12 @@ void main(){
       (this.char.revive(),
         this.char.setGun(this.weapon() ? this.weapon().id : "knife", this.skinFn && this.weapon() ? this.skinFn(this.weapon().id) : null),
         (this.char.root.visible = !0),
-        this.unstick());
+        this.unstick(),
+        (this._tpSeq = (this._tpSeq || 0) + 1),
+        this.game &&
+          this.game.isHostSim &&
+          this.game._netEvents &&
+          this.game._netEvents.push({ k: "game", m: "tp", a: [this.id, ci(this.pos.x), ci(this.pos.y), ci(this.pos.z), ci(this.yaw), this._tpSeq] }));
     }
     unstick() {
       let e = this.game,
@@ -51667,6 +51674,11 @@ void main(){
             (this.pos.y = n.y),
             (this.pos.z = n.z),
             (this.vel.x = this.vel.y = this.vel.z = 0),
+            (this._tpSeq = (this._tpSeq || 0) + 1),
+            (this._midTpUntil = this.game.time + 0.4),
+            this.game.isHostSim &&
+              this.game._netEvents &&
+              this.game._netEvents.push({ k: "game", m: "tp", a: [this.id, ci(this.pos.x), ci(this.pos.y), ci(this.pos.z), ci(this.yaw), this._tpSeq] }),
             this.game.fx.sphere(this.pos, 0.3, 1.6, 16742954, 0.5, 0.8),
             this.game.audio.play("teleport", { pos: this.pos, vol: 0.8 }),
             this.game.hud.feed(`\u{1F525} ${this.name} 从浴火中重生`, this.relation));
@@ -52830,7 +52842,16 @@ void main(){
       s.burst && n.burst && (a.burstLeft = Math.max(0, a.burstLeft - 1)),
       e.char.fire(),
       e.isPlayer
-        ? (i.audio.play("shot_" + s.id, { vol: 0.9, jitter: 0.04, reverb: 0.22 }), i.player.onFire(a))
+        ? (i.audio.play("shot_" + s.id, { vol: 0.9, jitter: 0.04, reverb: 0.22 }),
+          i.player.onFire(a),
+          i.isHostSim &&
+            i._netEvents &&
+            (i._netEvents.push({
+              k: "snd",
+              m: "play",
+              a: ["shot_" + s.id, { pos: { x: ci(e.pos.x), y: ci(e.pos.y), z: ci(e.pos.z) }, vol: s.silenced ? 0.55 : 1, ref: 6, reverb: 0.25 }],
+            }),
+            i._netEvents.push({ k: "fx", m: "flash", a: [ci(Hl.x), ci(Hl.y), ci(Hl.z), 16767392, 4, 0.05, 8] })))
         : (i.audio.play("shot_" + s.id, { pos: e.pos, vol: s.silenced ? 0.55 : 1, ref: 6, reverb: 0.25 }), i.fx.flash(Hl.x, Hl.y, Hl.z, 16767392, 4, 0.05, 8)),
       i.emitNoise(e, s.silenced ? 22 : 48, "shot"),
       a.ammo <= 0 && a.reserve > 0 && !s.melee && (e.autoReloadAt = t + 0.25),
@@ -53999,6 +54020,7 @@ void main(){
       updateTeleporters() {
         if (!(!this.teleporters || !this.teleporters.length || !this.match)) {
           for (let e of this.tpGroup.children) e.userData.spin && (e.rotation.z = this.time * 0.9);
+          if (this.isNetMatch) return;
           for (let e of this.match.actors)
             if (!(!e.alive || this.time < (e.tpCool || 0))) {
               for (let t of this.teleporters)
@@ -54009,9 +54031,18 @@ void main(){
                     (e.pos.y = 0),
                     (e.vel.x = e.vel.y = e.vel.z = 0),
                     (e.tpCool = this.time + 2),
+                    (e._tpSeq = (e._tpSeq || 0) + 1),
+                    (e._midTpUntil = this.time + 0.4),
+                    this.isHostSim &&
+                      this._netEvents &&
+                      (this._netEvents.push({ k: "game", m: "tp", a: [e.id, ci(e.pos.x), ci(e.pos.y), ci(e.pos.z), ci(e.yaw), e._tpSeq] }),
+                      this._netEvents.push({ k: "game", m: "teleport", a: [e.id, t.name] })),
                     this.fx.sphere({ x: e.pos.x, y: 1, z: e.pos.z }, 0.3, 2.4, 8382719, 0.45, 0.8),
                     e.isPlayer
-                      ? ((this.player.camY = e.eyeY()), this.audio.play("teleport", { vol: 0.9 }), this.hud.feed(`传送：${t.name}`, "self"))
+                      ? ((this.player.camY = e.eyeY()),
+                        this.audio.play("teleport", { vol: 0.9 }),
+                        this.isHostSim && this._netEvents && this._netEvents.push({ k: "snd", m: "play", a: ["teleport", { pos: { x: ci(e.pos.x), y: 0, z: ci(e.pos.z) }, vol: 0.8 }] }),
+                        this.hud.feed(`传送：${t.name}`, "self"))
                       : (this.audio.play("teleport", { pos: e.pos, vol: 0.8 }), e.bot && e.bot.goal && (e.bot.path = null)));
                   break;
                 }
@@ -54563,6 +54594,11 @@ void main(){
         (this._netEvents = []),
         (this._snapAcc = 0),
         (this._hostEndSent = !1),
+        (this._dropSeq = 0),
+        (this._roundSynced = 0),
+        (this._tpAck = 0),
+        (this._buyReady = new Set()),
+        (this._buyReadyRound = -1),
         (this.myId = -1),
         (this.isSpectator = !1),
         (this.specActor = null),
@@ -54577,17 +54613,148 @@ void main(){
         (this.lastReloading = !1),
         (this.pendingCast = null),
         (this._st = { t: "state" }),
+        this._installHostEventHooks(),
         (this._subs = [
           e.on("snap", (n) => this.onSnap(n)),
           e.on("cast", (n) => this.onCast(n)),
           e.on("end", (n) => this.onEnd(n)),
           e.on("peerState", (n) => this.onPeerState(n)),
           e.on("peerAct", (n) => this.onPeerAct(n)),
+          e.on("peerLeft", (n) => this.onPeerLeft(n)),
           e.on("err", (n) => this.hud.toast(n.msg, 2.6)),
         ]),
         this.hud.showScreen(null),
         this.hud.setHud(!1),
         (this.state = "menu"));
+    }
+    _installHostEventHooks() {
+      let ser = (v) =>
+        v && typeof v === "object"
+          ? Array.isArray(v)
+            ? v.map(ser)
+            : "x" in v && "z" in v
+              ? { x: ci(v.x), y: ci(v.y || 0), z: ci(v.z) }
+              : v
+          : typeof v == "number"
+            ? ci(v)
+            : v;
+      for (let m of ["tracer", "flash", "sphere", "fireball", "ring", "beam", "hitSpark", "explosion", "impact", "sparks", "puff"]) {
+        let orig = this.fx[m];
+        if (typeof orig !== "function") continue;
+        this.fx[m] = (...args) => {
+          let was = this._inFxNet;
+          this._inFxNet = !0;
+          try {
+            if (!was && this.isHostSim && this._netEvents && this._netEvents.length < 96) this._netEvents.push({ k: "fx", m, a: args.map(ser) });
+            return orig.apply(this.fx, args);
+          } finally {
+            this._inFxNet = was;
+          }
+        };
+      }
+      let origPlay = this.audio.play.bind(this.audio);
+      this.audio.play = (name, opts) => {
+        let was = this._inSndNet;
+        this._inSndNet = !0;
+        try {
+          if (!was && this.isHostSim && this._netEvents && this._netEvents.length < 96) {
+            if (opts && opts.pos) {
+              let o2 = { ...opts, pos: { x: ci(opts.pos.x), y: ci(opts.pos.y || 0), z: ci(opts.pos.z) } };
+              this._netEvents.push({ k: "snd", m: "play", a: [name, o2] });
+            } else if (!opts?.pos && (name === "round_start" || name === "beep")) {
+              this._netEvents.push({ k: "snd", m: "play", a: [name, opts || {}] });
+            }
+          }
+          return origPlay(name, opts);
+        } finally {
+          this._inSndNet = was;
+        }
+      };
+      let origAnn = this.hud.announce.bind(this.hud);
+      this.hud.announce = (title, sub, kind) => {
+        this.isHostSim && !this._inRoundEndAnnounce && this._netEvents && this._netEvents.length < 96 && this._netEvents.push({ k: "hud", m: "announce", a: [title, sub, kind] });
+        return origAnn(title, sub, kind);
+      };
+      let origFeed = this.hud.feed.bind(this.hud);
+      this.hud.feed = (text, rel) => {
+        this.isHostSim && rel && rel !== "self" && this._netEvents && this._netEvents.length < 96 && this._netEvents.push({ k: "hud", m: "feed", a: [text, rel] });
+        return origFeed(text, rel);
+      };
+    }
+    onRoundEnd(e, t, n) {
+      let a = this.match && this.match.player,
+        s = this.isSpectator || !a ? !0 : a.team === e;
+      ((this._inRoundEndAnnounce = !0),
+        this.isSpectator || !a
+          ? this.hud.announce(e === "atk" ? "进攻方回合胜利" : "防守方回合胜利", t, "info")
+          : (this.hud.announce(s ? "回合胜利" : "回合失败", t, s ? "win" : "lose"), this.audio.play(s ? "win" : "lose", { vol: 0.8 })),
+        (this._inRoundEndAnnounce = !1),
+        this.isHostSim && this._netEvents && this._netEvents.push({ k: "game", m: "roundEnd", a: [e, t] }));
+    }
+    onPeerLeft(e) {
+      if (!this.isHostSim || !this.match || !e || e.actorId == null || e.actorId < 0) return;
+      let a = this.match.actors[e.actorId];
+      a && ((a._peerLeft = !0), this._buyReady.delete(a.id), this.match.state === "buy" && this._checkBuyReadyComplete());
+    }
+    _checkBuyReadyComplete(e = null) {
+      let t = this.match;
+      if (!t || t.state !== "buy") return !1;
+      let humans = t.actors.filter((a) => !a.isBot && !a._peerLeft),
+        total = humans.length,
+        readyCount = humans.filter((a) => this._buyReady.has(a.id)).length;
+      if (total > 0 && readyCount >= total)
+        return (
+          this._buyReady.clear(),
+          this.hud && this.hud.buyOpen && this.hud.toggleBuy(!1),
+          (t.timer = 0.01),
+          total > 1 && this.hud.feed("全员准备完毕 · 提前进入战斗！", "info"),
+          !0
+        );
+      if (e) {
+        let on = this._buyReady.has(e.id);
+        this.hud.feed(on ? `${e.name} 已准备 (${readyCount}/${total}) · 按 N 提前开战` : `${e.name} 取消了准备 (${readyCount}/${total})`, "info");
+      }
+      return !1;
+    }
+    toggleBuyReady(e) {
+      if (!this.isHostSim || !this.match || this.match.state !== "buy" || this.match.mode === "range") return !1;
+      let t = this.match;
+      this._buyReadyRound !== t.round && (this._buyReady.clear(), (this._buyReadyRound = t.round));
+      let a = t.actors[e];
+      if (!a || a.isBot || a._peerLeft) return !1;
+      return (this._buyReady.has(a.id) ? this._buyReady.delete(a.id) : this._buyReady.add(a.id), this._checkBuyReadyComplete(a), !0);
+    }
+    requestBuyReady() {
+      let t = this.match;
+      if (!t || this.state !== "playing" || t.state !== "buy" || t.mode === "range" || this.isSpectator) return !1;
+      if (!this.isNetMatch && !this.isHostSim && !this.fromLobby) {
+        return (this.hud && this.hud.buyOpen && this.hud.toggleBuy(!1), (t.timer = 0.01), !0);
+      }
+      if (this.isHostSim) return this.toggleBuyReady(this.myId);
+      if (this.isNetMatch && this.myId >= 0) {
+        return ((t.buyReadyMask = (t.buyReadyMask || 0) ^ (1 << this.myId)), this.net.send({ t: "act", a: ri.READY_BUY }), !0);
+      }
+      return !1;
+    }
+    getBuyReadyInfo() {
+      let t = this.match,
+        canSkip = !!(this.state === "playing" && t && t.mode !== "range" && t.state === "buy" && !this.isSpectator);
+      if (!canSkip) return { canSkip: !1, isOnline: !1, myReady: !1, readyCount: 0, totalHumans: 0 };
+      if (!this.isNetMatch && !this.isHostSim && !this.fromLobby) return { canSkip: !0, isOnline: !1, myReady: !1, readyCount: 0, totalHumans: 1 };
+      if (this.isHostSim) {
+        this._buyReadyRound !== t.round && (this._buyReady.clear(), (this._buyReadyRound = t.round));
+        let humans = t.actors.filter((a) => !a.isBot && !a._peerLeft),
+          readyCount = humans.filter((a) => this._buyReady.has(a.id)).length;
+        return { canSkip: !0, isOnline: !0, myReady: this._buyReady.has(this.myId), readyCount, totalHumans: humans.length };
+      }
+      let rm = t.buyReadyMask || 0,
+        hm = t.humanMask || 0,
+        pop = (v) => {
+          let c = 0;
+          for (; v; v &= v - 1) c++;
+          return c;
+        };
+      return { canSkip: !0, isOnline: !0, myReady: !!(this.myId >= 0 && rm & (1 << this.myId)), readyCount: pop(rm & hm), totalHumans: Math.max(1, pop(hm)) };
     }
     startMatch(e) {
       ((this.isNetMatch = !1),
@@ -54611,13 +54778,21 @@ void main(){
           (this.visualOnly = !1),
           (this._netEvents = []),
           (this._snapAcc = 0),
-          (this._hostEndSent = !1));
+          (this._hostEndSent = !1),
+          (this._dropSeq = 0),
+          (this._buyReady = new Set()),
+          (this._buyReadyRound = -1));
         let t = e.actors.map((a) => ({ name: a.name, agent: a.agent, team: a.team, isBot: !!a.isBot, remote: !a.isBot && !a.isMe, netId: null }));
         ((this.match = new Ho(this, { roster: t, localId: e.you >= 0 ? e.you : null, roundsToWin: e.roundsToWin, difficulty: e.difficulty, mode: "standard" })),
           (this.abilities = new Fo(this)),
           (this.bots = []),
           (this.myId = e.you),
           (this.isSpectator = e.you < 0));
+        let origKillDep = this.abilities.killDeployable.bind(this.abilities);
+        this.abilities.killDeployable = (d) => {
+          origKillDep(d);
+          this.isHostSim && this._netEvents && d && this._netEvents.push({ k: "game", m: "depKill", a: [d.owner ? d.owner.id : -1, d.slot || null] });
+        };
         for (let a of this.match.actors) a.isBot && ((a.bot = new Rd(this, a, e.difficulty)), this.bots.push(a.bot));
         let n = this.match.player;
         n
@@ -54651,12 +54826,22 @@ void main(){
         (this.myId = e.you),
         (this.isSpectator = e.you < 0));
       for (let a of this.match.actors) this.wrapActor(a);
+      let sc = { atk: 0, def: 0 };
+      for (let a of this.match.actors) {
+        let sp = iu && iu[a.team];
+        if (sp && sp.length) {
+          let pt = sp[sc[a.team]++ % sp.length];
+          ((a.pos.x = pt[0]), (a.pos.y = 0), (a.pos.z = pt[1]), (a.yaw = a.team === "atk" ? 0 : Math.PI), (a.alive = !0));
+        }
+      }
       let n = this.match.player;
       n
-        ? ((n.skinFn = (a) => this.skinFor(a)), this.player.setActor(n))
+        ? ((n.skinFn = (a) => this.skinFor(a)), this.player.setActor(n), (n.char.root.visible = !1), (this.player.camY = n.eyeY()))
         : ((this.specActor = this.makeSpectatorActor()), (this.match.player = this.specActor), this.player.setActor(this.specActor));
       for (let a of this.match.actors) this.match.applySide(a);
-      ((this.match.buy = (a, s, r) => this.netBuy(a, s, r)),
+      ((this._roundSynced = 0),
+        (this._tpAck = 0),
+        (this.match.buy = (a, s, r) => this.netBuy(a, s, r)),
         (this.botSmokePoint = (a) => {
           let s = this.abilities.aimPoint(a, 46);
           return { x: s.x, z: s.z };
@@ -54834,8 +55019,14 @@ void main(){
         this.player.onMelee(!!n.heavy, !1);
       else {
         this.audio.play("shot_" + r.id, { vol: 0.9, jitter: 0.04, reverb: 0.22 });
-        let l = this.player.vm.muzzleWorld(this.gs.camera, UT);
-        this.fx.flash(l.x, l.y, l.z, 16767392, 4, 0.05, 8);
+        s.ammo = Math.max(0, s.ammo - 1);
+        let l = this.player.vm.muzzleWorld(this.gs.camera, UT),
+          dir = e.aimDir(O5),
+          hit = this.physics.raycast(e.pos.x, e.eyeY(), e.pos.z, dir.x, dir.y, dir.z, 150, !0),
+          endPt = hit
+            ? { x: e.pos.x + dir.x * hit.t, y: e.eyeY() + dir.y * hit.t, z: e.pos.z + dir.z * hit.t }
+            : { x: e.pos.x + dir.x * 150, y: e.eyeY() + dir.y * 150, z: e.pos.z + dir.z * 150 };
+        (this.fx.flash(l.x, l.y, l.z, 16767392, 4, 0.05, 8), this.tracer(e, l, endPt, r));
       }
       return ((this.lastShotAt = t), this.net.send({ t: "act", a: ri.FIRE, heavy: !!n.heavy, burst: !!n.burst }), !0);
     }
@@ -54862,10 +55053,15 @@ void main(){
       return (this.net.send({ t: "act", a: ri.BUY, kind: t, id: n }), { ok: !0 });
     }
     dropWeapon(e, t, n, a) {
-      return this.isNetMatch ? (e === this.match.player && !this.isSpectator && this.net.send({ t: "act", a: ri.DROP }), null) : super.dropWeapon(e, t, n, a);
+      if (this.isNetMatch) return (e === this.match.player && !this.isSpectator && this.net.send({ t: "act", a: ri.DROP }), null);
+      let r = super.dropWeapon(e, t, n, a);
+      return (r && this.isHostSim && ((r.netId = ++this._dropSeq), this._netEvents && this._netEvents.push({ k: "game", m: "dropAdd", a: [r.netId, t.id, ci(n), ci(a)] })), r);
     }
     takeDropped(e, t) {
-      return this.isNetMatch ? (e === this.match.player && !this.isSpectator && this.net.send({ t: "act", a: ri.PICKUP }), null) : super.takeDropped(e, t);
+      if (this.isNetMatch) return (e === this.match.player && !this.isSpectator && this.net.send({ t: "act", a: ri.PICKUP }), null);
+      let id = t && t.netId,
+        r = super.takeDropped(e, t);
+      return (id != null && this.isHostSim && this._netEvents && this._netEvents.push({ k: "game", m: "dropDel", a: [id] }), r);
     }
     addDropped(e, t, n, a) {
       let s = Oi(t),
@@ -54903,7 +55099,8 @@ void main(){
       if (!t || this.state !== "playing") return;
       let n = e.m,
         a = e.s;
-      if ((this._timeSynced || ((this.net.serverTimeOffset = a - performance.now() / 1e3), (this._timeSynced = !0)), n[dn.ROUND] !== this.lastRound)) {
+      let roundChanged = n[dn.ROUND] !== this.lastRound;
+      if ((this._timeSynced || ((this.net.serverTimeOffset = a - performance.now() / 1e3), (this._timeSynced = !0)), roundChanged)) {
         if (this.lastRound !== -1) {
           (this.abilities.clearRound(), this.fx.clearRound(), this.clearDropped());
           for (let d in this.loops)
@@ -54924,7 +55121,9 @@ void main(){
         (t.round = n[dn.ROUND]),
         (t.score[0] = n[dn.SCORE_A]),
         (t.score[1] = n[dn.SCORE_B]),
-        (t.result = n[dn.RESULT] || null));
+        (t.result = n[dn.RESULT] || null),
+        (t.buyReadyMask = n[dn.BUY_READY_MASK] || 0),
+        (t.humanMask = n[dn.HUMAN_MASK] || 0));
       let s = !!n[dn.BARRIERS];
       s !== t.barriersOn && t.setBarriers(s);
       let r = t.spike;
@@ -54944,11 +55143,12 @@ void main(){
       for (let d = 0; d < c.length; d++) {
         let h = c[d],
           p = t.actors[d];
-        !p || p.id !== h[je.ID] || this.applyActor(p, h, a);
+        !p || p.id !== h[je.ID] || this.applyActor(p, h, a, roundChanged);
       }
+      roundChanged && (this._roundSynced = n[dn.ROUND]);
       e.e && e.e.length && this.replayEvents(e.e);
     }
-    applyActor(e, t, n) {
+    applyActor(e, t, n, roundChanged = !1) {
       let a = this.match.player,
         s = !this.isSpectator && e === a,
         r = !!t[je.ALIVE];
@@ -54975,7 +55175,7 @@ void main(){
           ((u.equipT = 1), (e.slots[p] = u));
         }
       }
-      if ((!s || this.time - this.lastEquipAt > 0.3) && t[je.CUR] !== e.cur) {
+      if ((!s || roundChanged || this.time - this.lastEquipAt > 0.3) && t[je.CUR] !== e.cur) {
         e.cur = t[je.CUR];
         let p = e.weapon();
         p && e.char.setGun(p.id, s ? this.skinFor(p.id) : null);
@@ -54985,10 +55185,10 @@ void main(){
         (d &&
           !d.def.melee &&
           !d.def.spike &&
-          ((d.ammo = t[je.AMMO]),
+          ((!s || roundChanged || this.time - this.lastShotAt > 0.22 || t[je.AMMO] <= d.ammo || t[je.AMMO] >= d.def.mag) && (d.ammo = t[je.AMMO]),
           (d.reserve = t[je.RESERVE]),
           (d.reloading = t[je.RELOADING] ? Math.max(0.001, t[je.RELOAD]) : 0),
-          (d.reloadTotal = d.def.reload),
+          (d.reloadTotal = d.ammo <= 0 && d.def.reloadEmpty ? d.def.reloadEmpty : d.def.reload),
           (d.ads = t[je.ADS])),
         (e.ultW = t[je.ULTW] ? e.ultW || { prev: null, t: 5, id: c[0] } : null),
         (e.abilityState.c.charges = t[je.AB_C]),
@@ -54999,6 +55199,16 @@ void main(){
         (e.defusing = t[je.DEFUSING]),
         s)
       ) {
+        if (roundChanged) {
+          ((e.pos.x = t[je.X]),
+            (e.pos.y = t[je.Y]),
+            (e.pos.z = t[je.Z]),
+            (e.vel.x = e.vel.y = e.vel.z = 0),
+            (e.yaw = t[je.YAW]),
+            (e.pitch = 0),
+            (e.recoil.p = e.recoil.y = 0),
+            (this.player.camY = e.eyeY()));
+        }
         ((this.lastCur = e.cur), (this.lastPrimed = e.primed || null));
         let p = e.weapon();
         this.lastReloading = !!(p && p.reloading > 0);
@@ -55060,7 +55270,11 @@ void main(){
               ((s = this.fx[l[0]]), (r = l[1]));
             }
             let o = s && s[r];
-            if (!o || (n.m === "flash" && this.time - this.lastShotAt < 0.12 && t && !this.isSpectator && Math.hypot(a[0] - t.pos.x, a[2] - t.pos.z) < 1.6))
+            if (
+              !o ||
+              (n.m === "flash" && this.time - this.lastShotAt < 0.12 && t && !this.isSpectator && Math.hypot(a[0] - t.pos.x, a[2] - t.pos.z) < 1.6) ||
+              (n.m === "tracer" && this.time - this.lastShotAt < 0.18 && t && !this.isSpectator && a[0] && Math.hypot(a[0].x - t.pos.x, a[0].z - t.pos.z) < 1.8)
+            )
               continue;
             o.apply(s, a);
           } else if (n.k === "snd") {
@@ -55150,7 +55364,7 @@ void main(){
             (r.pitch = 0),
             (r.recoil.p = r.recoil.y = 0),
             (r.net.buf.length = 0),
-            !s && r === a && (this.player.camY = r.eyeY()));
+            !s && r === a && ((this.player.camY = r.eyeY()), t[5] != null && (this._tpAck = t[5])));
           break;
         }
         case "dropAdd":
@@ -55221,7 +55435,7 @@ void main(){
         (t.defusing = e.defusing > 0 ? 1 : 0),
         (t.primed = e.primed || ""));
       let n = e.weapon();
-      ((t.ads = n && n.def.ads && n.ads > 0.5 ? 1 : 0), (t.seq = ++this.stateSeq));
+      ((t.ads = n && n.def.ads && n.ads > 0.5 ? 1 : 0), (t.r = this._roundSynced || 0), (t.tp = this._tpAck || 0), (t.seq = ++this.stateSeq));
       let a = this.player.pilot;
       ((t.pd = a && !a.dead ? { x: ci(a.pos.x), y: ci(a.pos.y), z: ci(a.pos.z), yaw: ci(a.yaw), pitch: ci(a.pitch) } : null), this.net.send(t));
     }
@@ -55240,10 +55454,17 @@ void main(){
         ((this._hostEndSent = !0), this.net.send({ t: "hostEnd", result: t.result || (t.score[0] >= t.score[1] ? t.side[0] : t.side[1]) }));
         return;
       }
-      if (((this._snapAcc += e), this._snapAcc < 0.05)) return;
+      t.state !== "buy"
+        ? this._buyReady.size && this._buyReady.clear()
+        : this._buyReadyRound !== t.round && (this._buyReady.clear(), (this._buyReadyRound = t.round));
+      if (((this._snapAcc += e), this._snapAcc < 0.05 && (!this._netEvents || !this._netEvents.length))) return;
       this._snapAcc = 0;
       let sp = t.spike,
-        m = new Array(dn.LEN);
+        m = new Array(dn.LEN),
+        readyMask = 0,
+        humanMask = 0;
+      for (let o of t.actors)
+        !o.isBot && !o._peerLeft && ((humanMask |= 1 << o.id), t.state === "buy" && this._buyReady.has(o.id) && (readyMask |= 1 << o.id));
       ((m[dn.STATE] = t.state),
         (m[dn.TIMER] = ci(t.timer)),
         (m[dn.ROUND] = t.round),
@@ -55260,7 +55481,9 @@ void main(){
         (m[dn.SPIKE_HALF] = sp.half ? 1 : 0),
         (m[dn.SPIKE_CARRIER] = sp.carrier ? sp.carrier.id : -1),
         (m[dn.RESULT] = t.result || ""),
-        (m[dn.SIDE0] = t.side[0]));
+        (m[dn.SIDE0] = t.side[0]),
+        (m[dn.BUY_READY_MASK] = readyMask),
+        (m[dn.HUMAN_MASK] = humanMask));
       let a = t.actors.map((o) => {
         let r = new Array(je.LEN),
           w = o.weapon(),
@@ -55317,6 +55540,8 @@ void main(){
       let t = this.match.actors[e.actorId],
         s = e.state;
       if (!t || !t.alive || !t.remote || !s) return;
+      if (!s.r || s.r !== this.match.round) return;
+      if (this.time < (t._midTpUntil || 0) && (s.tp || 0) < (t._tpSeq || 0)) return;
       ((t.pos.x = s.x),
         (t.pos.y = s.y),
         (t.pos.z = s.z),
@@ -55329,6 +55554,8 @@ void main(){
         (t.crouchT = s.crouch ? 1 : 0),
         (t.walking = !!s.walk),
         (t.grounded = !!s.grounded),
+        (t.wantADS = !!s.ads),
+        typeof s.cur == "number" && s.cur !== t.cur && t.slots[s.cur] && t.equip(s.cur),
         (t.planting = s.planting ? Math.max(t.planting, 0.001) : 0),
         (t.defusing = s.defusing ? Math.max(t.defusing, this.match.spike.half ? 3.5 : 0.001) : 0),
         (t.primed = s.primed || null),
@@ -55340,9 +55567,12 @@ void main(){
         a = e.act;
       if (!t || !a) return;
       switch (a.a) {
-        case ri.FIRE:
+        case ri.FIRE: {
+          let w = t.weapon();
+          w && w.equipT < w.def.equip * 0.85 && (w.equipT = w.def.equip * 0.86);
           super.tryFire(t, this.time, { heavy: !!a.heavy, burst: !!a.burst });
           break;
+        }
         case ri.RELOAD:
           t.startReload();
           break;
@@ -55352,8 +55582,17 @@ void main(){
         case ri.BUY:
           this.match.buy(t, a.kind, a.id);
           break;
+        case ri.PRIME:
+          this.abilities && this.abilities.prime(t, a.slot);
+          break;
+        case ri.UNPRIME:
+          this.abilities && this.abilities.unprime(t);
+          break;
         case ri.ABILITY:
           this.abilities && this.abilities.cast(t, a.slot, a.opts || {}) && this.net.send({ t: "hostCast", id: t.id, slot: a.slot, opts: a.opts || null });
+          break;
+        case ri.READY_BUY:
+          this.toggleBuyReady(t.id);
           break;
         case ri.DROP: {
           let w = t.weapon();
@@ -55385,6 +55624,7 @@ void main(){
           else if (!(this.paused || this.softPause || this.input.blocked)) this.player.update(e);
           if (t.mode === "range" && window.__CW_RANGE) window.__CW_RANGE.tick(e, this);
           else for (let n of this.bots) n.update(e);
+          if (this.isHostSim) for (let n of t.actors) n.remote && n.alive && n.updateWeapon(e, this.time);
           (this.abilities.update(e), this.updateTeleporters(), this.updateDropped(), this.updateBarrierVision(), this.fx.update(e), this.hud.update(e));
           this.isHostSim && this.tickHostSync(e);
         }
@@ -55395,7 +55635,7 @@ void main(){
       this.impactBudget = 3;
       let n = t.player,
         a = this.paused || this.softPause || this.input.blocked;
-      (this.isSpectator ? this.updateSpectatorCam(e) : a || (this.player.update(e), n.alive && (this.sendState(n), this.detectActs(n))),
+      (this.isSpectator ? this.updateSpectatorCam(e) : a || (this.player.update(e), n.alive && this._roundSynced === t.round && (this.sendState(n), this.detectActs(n))),
         this.abilities.update(e),
         this.interpolate(e),
         this.updateTeleporters(),

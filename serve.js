@@ -202,6 +202,7 @@ function removeClientFromRoom(client) {
   if (!room) return;
   client.room = null;
   room.clients.delete(client);
+  const leftActorId = room.playing && room.seatToActor && room.seatToActor.has(client.id) ? room.seatToActor.get(client.id) : -1;
   const idx = room.seats.findIndex((s) => !s.isBot && s.id === client.id);
   const removedName = idx >= 0 ? room.seats[idx].name : client.name;
   if (idx >= 0) room.seats.splice(idx, 1);
@@ -226,6 +227,10 @@ function removeClientFromRoom(client) {
       return;
     }
   } else {
+    if (room.playing && leftActorId >= 0) {
+      const hostClient = getHostClient(room);
+      if (hostClient) wsSend(hostClient, { t: "peerLeft", actorId: leftActorId });
+    }
     sysChat(room, `${removedName} 离开了房间`);
   }
   broadcastRoom(room);
